@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T18:21:41.011Z",
+  "generatedAt": "2026-11-29T00:43:24.967Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -55,8 +55,8 @@
         "levelsGained": 15,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 18.73,
-        "levelsPerDay": 0.8
+        "daysTracked": 18.99,
+        "levelsPerDay": 0.79
       },
       "snapshots": [
         {
@@ -334,7 +334,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -389,7 +389,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 821,
@@ -2676,7 +2676,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -2721,8 +2721,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 18.69,
-        "levelsPerDay": 0.64
+        "daysTracked": 18.95,
+        "levelsPerDay": 0.63
       },
       "snapshots": [
         {
@@ -2889,7 +2889,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -2929,7 +2929,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 821,
@@ -4649,7 +4649,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -4694,7 +4694,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 18.69,
+        "daysTracked": 18.95,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -4725,7 +4725,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4735,7 +4735,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 95314,
@@ -5789,7 +5789,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -5834,8 +5834,8 @@
         "levelsGained": 12,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 18.69,
-        "levelsPerDay": 0.64
+        "daysTracked": 18.95,
+        "levelsPerDay": 0.63
       },
       "snapshots": [
         {
@@ -6003,7 +6003,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6048,7 +6048,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 97891,
@@ -7462,7 +7462,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -7470,7 +7470,7 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-11-28T15:15:16Z",
+        "lastUpdated": "2026-11-28T20:34:29Z",
         "professions": [
           {
             "name": "Skinning",
@@ -7479,7 +7479,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 79,
+            "skill": 80,
             "max": 150
           },
           {
@@ -7505,7 +7505,7 @@
       "stats": {
         "skillsGained": {
           "Skinning": 98,
-          "Herbalism": 75,
+          "Herbalism": 76,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
@@ -7513,8 +7513,8 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 504,
-        "daysTracked": 17.8,
-        "levelsPerDay": 1.01
+        "daysTracked": 18.06,
+        "levelsPerDay": 1
       },
       "snapshots": [
         {
@@ -7810,6 +7810,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-11-29T00:43:24.967Z",
+          "level": 34,
+          "itemLevel": null,
+          "honorableKills": 504,
+          "skills": {
+            "Skinning": 211,
+            "Herbalism": 80,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -7820,7 +7833,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7890,7 +7903,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 481,
@@ -10489,7 +10502,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -10534,8 +10547,8 @@
         "levelsGained": 12,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 17.5,
-        "levelsPerDay": 0.69
+        "daysTracked": 17.76,
+        "levelsPerDay": 0.68
       },
       "snapshots": [
         {
@@ -10679,7 +10692,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10734,7 +10747,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 481,
@@ -12436,7 +12449,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -12444,7 +12457,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "Normal",
-        "lastUpdated": "2026-11-28T17:43:51Z",
+        "lastUpdated": "2026-11-28T23:16:38Z",
         "professions": [
           {
             "name": "Mining",
@@ -12481,8 +12494,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 15.81,
-        "levelsPerDay": 0.89
+        "daysTracked": 16.07,
+        "levelsPerDay": 0.87
       },
       "snapshots": [
         {
@@ -12734,7 +12747,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -12794,7 +12807,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 94668,
@@ -12965,6 +12978,10 @@
             "name": "Camping 101: Cooking"
           },
           {
+            "id": 97182,
+            "name": "An Offering of Vengeance"
+          },
+          {
             "id": 96047,
             "name": "Camping 101: First Aid"
           },
@@ -13107,6 +13124,10 @@
           {
             "id": 1419,
             "name": "Coyote Thieves"
+          },
+          {
+            "id": 97184,
+            "name": "The Divination Scryer"
           },
           {
             "id": 95278,
@@ -13705,6 +13726,10 @@
             "name": "Frostmaw"
           },
           {
+            "id": 7644,
+            "name": "Blessed Arcanite Barding"
+          },
+          {
             "id": 232,
             "name": "Errand for Apothecary Zinge"
           },
@@ -13767,6 +13792,10 @@
           {
             "id": 94962,
             "name": "Bloodmaster's Ring"
+          },
+          {
+            "id": 7643,
+            "name": "Ancient Equine Spirit"
           },
           {
             "id": 5084,
@@ -14545,6 +14574,10 @@
             "name": "Serpentbloom"
           },
           {
+            "id": 7492,
+            "name": "Camp Mojache"
+          },
+          {
             "id": 4492,
             "name": "Lost!"
           },
@@ -15237,6 +15270,10 @@
             "name": "Crest of Lordaeron"
           },
           {
+            "id": 93030,
+            "name": "The Knight of Mourning"
+          },
+          {
             "id": 98094,
             "name": "Scout Support"
           },
@@ -15617,6 +15654,10 @@
             "name": "Where's the Key?"
           },
           {
+            "id": 98477,
+            "name": "Unstable Magic"
+          },
+          {
             "id": 187,
             "name": "Tiger Mastery"
           },
@@ -15841,6 +15882,10 @@
             "name": "Hammerfall"
           },
           {
+            "id": 97183,
+            "name": "Blessed Arcanite Barding"
+          },
+          {
             "id": 5281,
             "name": "The Restless Souls"
           },
@@ -15939,6 +15984,10 @@
           {
             "id": 192,
             "name": "Panther Mastery"
+          },
+          {
+            "id": 7461,
+            "name": "The Madness Within"
           },
           {
             "id": 7850,
@@ -16195,6 +16244,10 @@
           {
             "id": 568,
             "name": "The Defense of Grom'gol"
+          },
+          {
+            "id": 7646,
+            "name": "The Divination Scryer"
           },
           {
             "id": 95285,
@@ -20690,6 +20743,56 @@
             "id": 97176,
             "name": "Exorcising Terrordale",
             "firstSeen": "2026-11-28T18:21:41.011Z"
+          },
+          {
+            "id": 97182,
+            "name": "An Offering of Vengeance",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97184,
+            "name": "The Divination Scryer",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 7644,
+            "name": "Blessed Arcanite Barding",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 7643,
+            "name": "Ancient Equine Spirit",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 7492,
+            "name": "Camp Mojache",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 93030,
+            "name": "The Knight of Mourning",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 98477,
+            "name": "Unstable Magic",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97183,
+            "name": "Blessed Arcanite Barding",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 7461,
+            "name": "The Madness Within",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 7646,
+            "name": "The Divination Scryer",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
           }
         ]
       }
@@ -20697,7 +20800,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-11-28T18:21:41.011Z",
+      "lastSeen": "2026-11-29T00:43:24.967Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -20705,7 +20808,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-11-28T15:17:54Z",
+        "lastUpdated": "2026-11-28T20:28:41Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -20714,7 +20817,7 @@
           },
           {
             "name": "Enchanting",
-            "skill": 28,
+            "skill": 29,
             "max": 75
           },
           {
@@ -20724,26 +20827,26 @@
           },
           {
             "name": "First Aid",
-            "skill": 41,
+            "skill": 48,
             "max": 75
           }
         ],
-        "level": 10,
+        "level": 12,
         "itemLevel": null,
         "honorableKills": 0
       },
       "stats": {
         "skillsGained": {
           "Tailoring": 55,
-          "Enchanting": 15,
+          "Enchanting": 16,
           "Cooking": 0,
-          "First Aid": 36
+          "First Aid": 43
         },
-        "levelsGained": 0,
+        "levelsGained": 2,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 12.49,
-        "levelsPerDay": 0
+        "daysTracked": 12.75,
+        "levelsPerDay": 0.16
       },
       "snapshots": [
         {
@@ -20889,6 +20992,18 @@
             "Cooking": 1,
             "First Aid": 41
           }
+        },
+        {
+          "t": "2026-11-29T00:43:24.967Z",
+          "level": 12,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Tailoring": 125,
+            "Enchanting": 29,
+            "Cooking": 1,
+            "First Aid": 48
+          }
         }
       ],
       "person": "Dan",
@@ -20899,9 +21014,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-11-28T18:21:41.011Z",
+      "lastChecked": "2026-11-29T00:43:24.967Z",
       "questLog": {
-        "updatedAt": "2026-11-28T18:21:41.011Z",
+        "updatedAt": "2026-11-29T00:43:24.967Z",
         "completed": [
           {
             "id": 382,
@@ -20916,12 +21031,20 @@
             "name": "The Adventurer"
           },
           {
+            "id": 98284,
+            "name": "Camping 101: Enchanting"
+          },
+          {
             "id": 367,
             "name": "A New Plague"
           },
           {
             "id": 96626,
             "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid"
           },
           {
             "id": 96656,
@@ -20936,8 +21059,28 @@
             "name": "Doom Weed"
           },
           {
+            "id": 97931,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 356,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family"
+          },
+          {
             "id": 96646,
             "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 97942,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol"
           },
           {
             "id": 96655,
@@ -20954,6 +21097,10 @@
           {
             "id": 6395,
             "name": "Marla's Last Wish"
+          },
+          {
+            "id": 97955,
+            "name": "Camping 101: First Aid"
           },
           {
             "id": 364,
@@ -20984,6 +21131,14 @@
             "name": "Patience"
           },
           {
+            "id": 96898,
+            "name": "Remnants of War"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
             "id": 5481,
             "name": "Gordo's Task"
           },
@@ -21000,8 +21155,16 @@
             "name": "Garments of Darkness"
           },
           {
+            "id": 398,
+            "name": "WANTED: Maggot Eye"
+          },
+          {
             "id": 96628,
             "name": "The Adventurer"
+          },
+          {
+            "id": 97917,
+            "name": "Camping 101: Enchanting"
           },
           {
             "id": 96608,
@@ -21044,6 +21207,10 @@
             "name": "Camping 101: Tailoring"
           },
           {
+            "id": 372,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
             "id": 97973,
             "name": "Camping 101: Tailoring"
           },
@@ -21052,12 +21219,40 @@
             "name": "Rude Awakening"
           },
           {
+            "id": 97965,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96897,
+            "name": "The Cult of the Damned"
+          },
+          {
+            "id": 97903,
+            "name": "Camping 101: First Aid"
+          },
+          {
             "id": 3097,
             "name": "Hallowed Scroll"
           },
           {
             "id": 97937,
             "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 360,
+            "name": "Return to the Magistrate"
+          },
+          {
+            "id": 405,
+            "name": "The Prodigal Lich"
+          },
+          {
+            "id": 492,
+            "name": "A New Plague"
           },
           {
             "id": 5651,
@@ -21072,6 +21267,10 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 97901,
+            "name": "Camping 101: Enchanting"
+          },
+          {
             "id": 383,
             "name": "Vital Intelligence"
           },
@@ -21084,6 +21283,10 @@
             "name": "Proof of Demise"
           },
           {
+            "id": 96895,
+            "name": "The Argent Emissary"
+          },
+          {
             "id": 96057,
             "name": "Camping 101: Tailoring"
           },
@@ -21092,8 +21295,20 @@
             "name": "Camping 101: Tailoring"
           },
           {
+            "id": 99142,
+            "name": "Tomb Weed"
+          },
+          {
+            "id": 97953,
+            "name": "Camping 101: Enchanting"
+          },
+          {
             "id": 365,
             "name": "Fields of Grief"
+          },
+          {
+            "id": 97929,
+            "name": "Camping 101: Enchanting"
           },
           {
             "id": 96634,
@@ -21104,12 +21319,24 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 355,
+            "name": "Speak with Sevren"
+          },
+          {
             "id": 96629,
             "name": "Camping 101: Cooking"
           },
           {
             "id": 96630,
             "name": "The Adventurer"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun"
+          },
+          {
+            "id": 97940,
+            "name": "Camping 101: Enchanting"
           },
           {
             "id": 368,
@@ -21132,12 +21359,20 @@
             "name": "Camping 101: Cooking"
           },
           {
+            "id": 96059,
+            "name": "Camping 101: Enchanting"
+          },
+          {
             "id": 3902,
             "name": "Scavenging Deathknell"
           },
           {
             "id": 359,
             "name": "Forsaken Duties"
+          },
+          {
+            "id": 369,
+            "name": "A New Plague"
           },
           {
             "id": 96607,
@@ -21150,6 +21385,14 @@
           {
             "id": 404,
             "name": "A Putrid Task"
+          },
+          {
+            "id": 362,
+            "name": "The Haunted Mills"
+          },
+          {
+            "id": 98286,
+            "name": "Camping 101: Enchanting"
           }
         ],
         "history": [
@@ -21462,6 +21705,166 @@
             "id": 404,
             "name": "A Putrid Task",
             "firstSeen": null
+          },
+          {
+            "id": 98284,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97931,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 356,
+            "name": "Rear Guard Patrol",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97942,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97955,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 96898,
+            "name": "Remnants of War",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 398,
+            "name": "WANTED: Maggot Eye",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97917,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 372,
+            "name": "At War With The Scarlet Crusade",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97965,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 96897,
+            "name": "The Cult of the Damned",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97903,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 360,
+            "name": "Return to the Magistrate",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 405,
+            "name": "The Prodigal Lich",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 492,
+            "name": "A New Plague",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97901,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 96895,
+            "name": "The Argent Emissary",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 99142,
+            "name": "Tomb Weed",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97953,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97929,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 355,
+            "name": "Speak with Sevren",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 97940,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 96059,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 369,
+            "name": "A New Plague",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 362,
+            "name": "The Haunted Mills",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
+          },
+          {
+            "id": 98286,
+            "name": "Camping 101: Enchanting",
+            "firstSeen": "2026-11-29T00:43:24.967Z"
           }
         ]
       },
@@ -21470,6 +21873,11 @@
           "t": "2026-11-16T06:41:44.518Z",
           "level": 10,
           "path": "screenshots/vivamus-defenestrata_us/20261116_vivamus-defenestrata_LEVEL10.png"
+        },
+        {
+          "t": "2026-11-29T00:43:24.967Z",
+          "level": 12,
+          "path": "screenshots/vivamus-defenestrata_us/20261129_vivamus-defenestrata_LEVEL12.png"
         }
       ],
       "captureError": null
