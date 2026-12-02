@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T06:43:15.862Z",
+  "generatedAt": "2026-12-02T12:35:53.362Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -55,8 +55,8 @@
         "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 22.24,
-        "levelsPerDay": 0.72
+        "daysTracked": 22.49,
+        "levelsPerDay": 0.71
       },
       "snapshots": [
         {
@@ -360,7 +360,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -420,7 +420,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 372,
@@ -2761,7 +2761,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -2806,8 +2806,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 22.2,
-        "levelsPerDay": 0.54
+        "daysTracked": 22.45,
+        "levelsPerDay": 0.53
       },
       "snapshots": [
         {
@@ -2974,7 +2974,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3014,7 +3014,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 821,
@@ -4734,7 +4734,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -4779,7 +4779,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 22.2,
+        "daysTracked": 22.45,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -4810,7 +4810,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4820,7 +4820,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 95314,
@@ -5874,7 +5874,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -5882,11 +5882,11 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-01T04:58:21Z",
+        "lastUpdated": "2026-12-02T07:05:35Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 31,
+            "skill": 43,
             "max": 75
           },
           {
@@ -5905,22 +5905,22 @@
             "max": 75
           }
         ],
-        "level": 25,
+        "level": 26,
         "itemLevel": null,
         "honorableKills": 1
       },
       "stats": {
         "skillsGained": {
-          "Mining": 30,
+          "Mining": 42,
           "Blacksmithing": 0,
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 13,
+        "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 22.2,
-        "levelsPerDay": 0.59
+        "daysTracked": 22.45,
+        "levelsPerDay": 0.62
       },
       "snapshots": [
         {
@@ -6090,6 +6090,18 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-02T12:35:53.362Z",
+          "level": 26,
+          "itemLevel": null,
+          "honorableKills": 1,
+          "skills": {
+            "Mining": 43,
+            "Blacksmithing": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -6100,7 +6112,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6146,190 +6158,19 @@
           "t": "2026-12-01T06:40:41.845Z",
           "level": 25,
           "path": "screenshots/atlasian-nwen_us/20261201_atlasian-nwen_LEVEL25.png"
+        },
+        {
+          "t": "2026-12-02T12:35:53.362Z",
+          "level": 26,
+          "path": "screenshots/atlasian-nwen_us/20261202_atlasian-nwen_LEVEL26.png"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
-            "id": 97891,
-            "name": "Prompt Potion Runner"
-          },
-          {
-            "id": 819,
-            "name": "Chen's Empty Keg"
-          },
-          {
-            "id": 6421,
-            "name": "Boulderslide Ravine"
-          },
-          {
-            "id": 6283,
-            "name": "Bloodfury Bloodline"
-          },
-          {
-            "id": 382,
-            "name": "The Red Messenger"
-          },
-          {
-            "id": 98389,
-            "name": "A Light in the Darkness"
-          },
-          {
-            "id": 96652,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 902,
-            "name": "Samophlange"
-          },
-          {
-            "id": 1491,
-            "name": "Smart Drinks"
-          },
-          {
-            "id": 367,
-            "name": "A New Plague"
-          },
-          {
-            "id": 97538,
-            "name": "Pigments for Paints"
-          },
-          {
-            "id": 96656,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 96627,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 5482,
-            "name": "Doom Weed"
-          },
-          {
-            "id": 409,
-            "name": "Proving Allegiance"
-          },
-          {
-            "id": 1486,
-            "name": "Deviate Hides"
-          },
-          {
-            "id": 98545,
-            "name": "Leonid's Letter"
-          },
-          {
-            "id": 356,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 354,
-            "name": "Deaths in the Family"
-          },
-          {
-            "id": 95803,
-            "name": "A Token of Good Faith"
-          },
-          {
-            "id": 92422,
-            "name": "The Wrath of Rath'mael"
-          },
-          {
-            "id": 99156,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 358,
-            "name": "Graverobbers"
-          },
-          {
-            "id": 5725,
-            "name": "The Power to Destroy..."
-          },
-          {
-            "id": 8,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 5723,
-            "name": "Testing an Enemy's Strength"
-          },
-          {
-            "id": 892,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 79097,
-            "name": "Baxtan: On Destructive Magics"
-          },
-          {
-            "id": 6395,
-            "name": "Marla's Last Wish"
-          },
-          {
-            "id": 1064,
-            "name": "Forsaken Aid"
-          },
-          {
-            "id": 91282,
-            "name": "A Second Home"
-          },
-          {
-            "id": 364,
-            "name": "The Mindless Ones"
-          },
-          {
-            "id": 91209,
-            "name": "Continue Your Training"
-          },
-          {
-            "id": 427,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 6381,
-            "name": "New Life"
-          },
-          {
-            "id": 407,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 97003,
-            "name": "Chol'aruk the Ravener"
-          },
-          {
-            "id": 97558,
-            "name": "Hides for the Forsaken"
-          },
-          {
-            "id": 5727,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 1093,
-            "name": "Super Reaper 6000"
-          },
-          {
-            "id": 96604,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 1063,
-            "name": "The Elder Crone"
-          },
-          {
-            "id": 99141,
-            "name": "Patience"
-          },
-          {
-            "id": 96898,
-            "name": "Remnants of War"
-          },
-          {
-            "id": 371,
+            "id": 372,
             "name": "At War With The Scarlet Crusade"
           },
           {
@@ -6337,7 +6178,467 @@
             "name": "Gordo's Task"
           },
           {
+            "id": 91285,
+            "name": "Murlocs at the Gates"
+          },
+          {
+            "id": 6282,
+            "name": "Harpies Threaten"
+          },
+          {
+            "id": 357,
+            "name": "The Lich's Identity"
+          },
+          {
+            "id": 1093,
+            "name": "Super Reaper 6000"
+          },
+          {
+            "id": 358,
+            "name": "Graverobbers"
+          },
+          {
+            "id": 1061,
+            "name": "The Spirits of Stonetalon"
+          },
+          {
+            "id": 6541,
+            "name": "Report to Kadrak"
+          },
+          {
+            "id": 99153,
+            "name": "The One That Got Away"
+          },
+          {
+            "id": 6382,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 94441,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 5761,
+            "name": "Slaying the Beast"
+          },
+          {
+            "id": 895,
+            "name": "WANTED: Baron Longshore"
+          },
+          {
+            "id": 5722,
+            "name": "Searching for the Lost Satchel"
+          },
+          {
+            "id": 5482,
+            "name": "Doom Weed"
+          },
+          {
+            "id": 3901,
+            "name": "Rattling the Rattlecages"
+          },
+          {
+            "id": 97253,
+            "name": "Parts and Pieces"
+          },
+          {
+            "id": 235,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 94427,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 98601,
+            "name": "A Difficult Path"
+          },
+          {
+            "id": 96652,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 97275,
+            "name": "Whuut's the Rush"
+          },
+          {
+            "id": 900,
+            "name": "Samophlange"
+          },
+          {
+            "id": 887,
+            "name": "Southsea Freebooters"
+          },
+          {
+            "id": 97558,
+            "name": "Hides for the Forsaken"
+          },
+          {
+            "id": 97289,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 1068,
+            "name": "Shredding Machines"
+          },
+          {
+            "id": 408,
+            "name": "The Family Crypt"
+          },
+          {
+            "id": 94438,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 96630,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 1094,
+            "name": "Further Instructions"
+          },
+          {
+            "id": 867,
+            "name": "Harpy Raiders"
+          },
+          {
+            "id": 95803,
+            "name": "A Token of Good Faith"
+          },
+          {
+            "id": 96638,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 6381,
+            "name": "New Life"
+          },
+          {
+            "id": 1065,
+            "name": "Journey to Tarren Mill"
+          },
+          {
+            "id": 99141,
+            "name": "Patience"
+          },
+          {
+            "id": 872,
+            "name": "The Disruption Ends"
+          },
+          {
+            "id": 375,
+            "name": "The Chill of Death"
+          },
+          {
+            "id": 8,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 374,
+            "name": "Proof of Demise"
+          },
+          {
+            "id": 409,
+            "name": "Proving Allegiance"
+          },
+          {
+            "id": 381,
+            "name": "The Scarlet Crusade"
+          },
+          {
+            "id": 6393,
+            "name": "Elemental War"
+          },
+          {
+            "id": 844,
+            "name": "Plainstrider Menace"
+          },
+          {
+            "id": 380,
+            "name": "Night Web's Hollow"
+          },
+          {
+            "id": 1483,
+            "name": "Ziz Fizziks"
+          },
+          {
+            "id": 96607,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 865,
+            "name": "Raptor Horns"
+          },
+          {
+            "id": 382,
+            "name": "The Red Messenger"
+          },
+          {
             "id": 96606,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 365,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 97290,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 370,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 359,
+            "name": "Forsaken Duties"
+          },
+          {
+            "id": 890,
+            "name": "The Missing Shipment"
+          },
+          {
+            "id": 1087,
+            "name": "Cenarius' Legacy"
+          },
+          {
+            "id": 96895,
+            "name": "The Argent Emissary"
+          },
+          {
+            "id": 364,
+            "name": "The Mindless Ones"
+          },
+          {
+            "id": 832,
+            "name": "Burning Shadows"
+          },
+          {
+            "id": 742,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 96898,
+            "name": "Remnants of War"
+          },
+          {
+            "id": 96605,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97003,
+            "name": "Chol'aruk the Ravener"
+          },
+          {
+            "id": 1064,
+            "name": "Forsaken Aid"
+          },
+          {
+            "id": 903,
+            "name": "Prowlers of the Barrens"
+          },
+          {
+            "id": 1062,
+            "name": "Goblin Invaders"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 96656,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 363,
+            "name": "Rude Awakening"
+          },
+          {
+            "id": 94436,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 86784,
+            "name": "Sticks and Bones"
+          },
+          {
+            "id": 96608,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 899,
+            "name": "Consumed by Hatred"
+          },
+          {
+            "id": 3902,
+            "name": "Scavenging Deathknell"
+          },
+          {
+            "id": 6421,
+            "name": "Boulderslide Ravine"
+          },
+          {
+            "id": 835,
+            "name": "Securing the Lines"
+          },
+          {
+            "id": 6283,
+            "name": "Bloodfury Bloodline"
+          },
+          {
+            "id": 850,
+            "name": "Kolkar Leaders"
+          },
+          {
+            "id": 97291,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 360,
+            "name": "Return to the Magistrate"
+          },
+          {
+            "id": 1096,
+            "name": "Gerenzo Wrenchwhistle"
+          },
+          {
+            "id": 86576,
+            "name": "Bloodfury Trinkets"
+          },
+          {
+            "id": 383,
+            "name": "Vital Intelligence"
+          },
+          {
+            "id": 99134,
+            "name": "Discipline"
+          },
+          {
+            "id": 368,
+            "name": "A New Plague"
+          },
+          {
+            "id": 848,
+            "name": "Fungal Spores"
+          },
+          {
+            "id": 96897,
+            "name": "The Cult of the Damned"
+          },
+          {
+            "id": 97282,
+            "name": "Stormy Potential"
+          },
+          {
+            "id": 96101,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 94435,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 845,
+            "name": "The Zhevra"
+          },
+          {
+            "id": 494,
+            "name": "Time To Strike"
+          },
+          {
+            "id": 91209,
+            "name": "Continue Your Training"
+          },
+          {
+            "id": 1058,
+            "name": "Jin'Zil's Forest Magic"
+          },
+          {
+            "id": 92421,
+            "name": "Light's Justice"
+          },
+          {
+            "id": 356,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 405,
+            "name": "The Prodigal Lich"
+          },
+          {
+            "id": 91294,
+            "name": "Touring the Grounds"
+          },
+          {
+            "id": 97538,
+            "name": "Pigments for Paints"
+          },
+          {
+            "id": 962,
+            "name": "Serpentbloom"
+          },
+          {
+            "id": 5726,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 369,
+            "name": "A New Plague"
+          },
+          {
+            "id": 91317,
+            "name": "The Tarnished"
+          },
+          {
+            "id": 411,
+            "name": "The Prodigal Lich Returns"
+          },
+          {
+            "id": 959,
+            "name": "Trouble at the Docks"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun"
+          },
+          {
+            "id": 376,
+            "name": "The Damned"
+          },
+          {
+            "id": 1063,
+            "name": "The Elder Crone"
+          },
+          {
+            "id": 95998,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 6481,
+            "name": "Earthen Arise"
+          },
+          {
+            "id": 6548,
+            "name": "Avenge My Village"
+          },
+          {
+            "id": 96259,
+            "name": "Defending the Dead"
+          },
+          {
+            "id": 1491,
+            "name": "Smart Drinks"
+          },
+          {
+            "id": 6284,
+            "name": "Arachnophobia"
+          },
+          {
+            "id": 1486,
+            "name": "Deviate Hides"
+          },
+          {
+            "id": 96604,
             "name": "The Great Outdoors"
           },
           {
@@ -6345,472 +6646,240 @@
             "name": "A Simmering Storm"
           },
           {
-            "id": 357,
-            "name": "The Lich's Identity"
-          },
-          {
-            "id": 86784,
-            "name": "Sticks and Bones"
+            "id": 79097,
+            "name": "Baxtan: On Destructive Magics"
           },
           {
             "id": 97288,
             "name": "Unending Torment"
           },
           {
-            "id": 6481,
-            "name": "Earthen Arise"
-          },
-          {
-            "id": 900,
-            "name": "Samophlange"
-          },
-          {
-            "id": 5041,
-            "name": "Supplies for the Crossroads"
-          },
-          {
-            "id": 91294,
-            "name": "Touring the Grounds"
-          },
-          {
-            "id": 1068,
-            "name": "Shredding Machines"
-          },
-          {
-            "id": 894,
-            "name": "Samophlange"
-          },
-          {
-            "id": 97275,
-            "name": "Whuut's the Rush"
-          },
-          {
-            "id": 398,
-            "name": "WANTED: Maggot Eye"
-          },
-          {
-            "id": 959,
-            "name": "Trouble at the Docks"
-          },
-          {
-            "id": 850,
-            "name": "Kolkar Leaders"
-          },
-          {
             "id": 96628,
             "name": "The Adventurer"
-          },
-          {
-            "id": 881,
-            "name": "Echeyakee"
-          },
-          {
-            "id": 867,
-            "name": "Harpy Raiders"
-          },
-          {
-            "id": 94438,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 96608,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 96638,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 376,
-            "name": "The Damned"
-          },
-          {
-            "id": 86576,
-            "name": "Bloodfury Trinkets"
-          },
-          {
-            "id": 1487,
-            "name": "Deviate Eradication"
-          },
-          {
-            "id": 380,
-            "name": "Night Web's Hollow"
-          },
-          {
-            "id": 6301,
-            "name": "Cycle of Rebirth"
-          },
-          {
-            "id": 3901,
-            "name": "Rattling the Rattlecages"
-          },
-          {
-            "id": 903,
-            "name": "Prowlers of the Barrens"
-          },
-          {
-            "id": 871,
-            "name": "Disrupt the Attacks"
-          },
-          {
-            "id": 370,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 94441,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 92421,
-            "name": "Light's Justice"
-          },
-          {
-            "id": 6284,
-            "name": "Arachnophobia"
-          },
-          {
-            "id": 372,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 97289,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 1087,
-            "name": "Cenarius' Legacy"
-          },
-          {
-            "id": 962,
-            "name": "Serpentbloom"
-          },
-          {
-            "id": 363,
-            "name": "Rude Awakening"
-          },
-          {
-            "id": 895,
-            "name": "WANTED: Baron Longshore"
-          },
-          {
-            "id": 92401,
-            "name": "A Frightened Request"
-          },
-          {
-            "id": 411,
-            "name": "The Prodigal Lich Returns"
-          },
-          {
-            "id": 94427,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 96897,
-            "name": "The Cult of the Damned"
-          },
-          {
-            "id": 98601,
-            "name": "A Difficult Path"
-          },
-          {
-            "id": 408,
-            "name": "The Family Crypt"
-          },
-          {
-            "id": 5730,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 887,
-            "name": "Southsea Freebooters"
-          },
-          {
-            "id": 96899,
-            "name": "Bandarion Keep"
-          },
-          {
-            "id": 360,
-            "name": "Return to the Magistrate"
-          },
-          {
-            "id": 5722,
-            "name": "Searching for the Lost Satchel"
-          },
-          {
-            "id": 5724,
-            "name": "Returning the Lost Satchel"
-          },
-          {
-            "id": 405,
-            "name": "The Prodigal Lich"
-          },
-          {
-            "id": 1095,
-            "name": "Further Instructions"
-          },
-          {
-            "id": 891,
-            "name": "The Guns of Northwatch"
-          },
-          {
-            "id": 97282,
-            "name": "Stormy Potential"
-          },
-          {
-            "id": 94436,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 492,
-            "name": "A New Plague"
-          },
-          {
-            "id": 95998,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 96605,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 5729,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 383,
-            "name": "Vital Intelligence"
-          },
-          {
-            "id": 91285,
-            "name": "Murlocs at the Gates"
-          },
-          {
-            "id": 381,
-            "name": "The Scarlet Crusade"
-          },
-          {
-            "id": 374,
-            "name": "Proof of Demise"
-          },
-          {
-            "id": 96896,
-            "name": "A Righteous Cause"
-          },
-          {
-            "id": 890,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 1069,
-            "name": "Deepmoss Spider Eggs"
-          },
-          {
-            "id": 97290,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 96895,
-            "name": "The Argent Emissary"
-          },
-          {
-            "id": 1062,
-            "name": "Goblin Invaders"
-          },
-          {
-            "id": 869,
-            "name": "Raptor Thieves"
-          },
-          {
-            "id": 901,
-            "name": "Samophlange"
-          },
-          {
-            "id": 99142,
-            "name": "Tomb Weed"
-          },
-          {
-            "id": 94435,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 3281,
-            "name": "Stolen Silver"
-          },
-          {
-            "id": 365,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 6393,
-            "name": "Elemental War"
           },
           {
             "id": 834,
             "name": "Winds in the Desert"
           },
           {
-            "id": 848,
-            "name": "Fungal Spores"
+            "id": 398,
+            "name": "WANTED: Maggot Eye"
           },
           {
-            "id": 95314,
-            "name": "That Shadowvale Green Elixir"
+            "id": 871,
+            "name": "Disrupt the Attacks"
           },
           {
-            "id": 366,
-            "name": "Return the Book"
-          },
-          {
-            "id": 1094,
-            "name": "Further Instructions"
-          },
-          {
-            "id": 96101,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 355,
-            "name": "Speak with Sevren"
-          },
-          {
-            "id": 96630,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 426,
-            "name": "The Mills Overrun"
-          },
-          {
-            "id": 91317,
-            "name": "The Tarnished"
-          },
-          {
-            "id": 845,
-            "name": "The Zhevra"
-          },
-          {
-            "id": 368,
-            "name": "A New Plague"
-          },
-          {
-            "id": 1492,
-            "name": "Wharfmaster Dizzywig"
-          },
-          {
-            "id": 94440,
-            "name": "A Lesson in Divinity"
-          },
-          {
-            "id": 99134,
-            "name": "Discipline"
-          },
-          {
-            "id": 96659,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 375,
-            "name": "The Chill of Death"
-          },
-          {
-            "id": 99152,
-            "name": "As Above, So Below"
-          },
-          {
-            "id": 97291,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 3902,
-            "name": "Scavenging Deathknell"
-          },
-          {
-            "id": 844,
-            "name": "Plainstrider Menace"
-          },
-          {
-            "id": 97253,
-            "name": "Parts and Pieces"
-          },
-          {
-            "id": 6282,
-            "name": "Harpies Threaten"
-          },
-          {
-            "id": 832,
-            "name": "Burning Shadows"
-          },
-          {
-            "id": 1061,
-            "name": "The Spirits of Stonetalon"
-          },
-          {
-            "id": 872,
-            "name": "The Disruption Ends"
+            "id": 6395,
+            "name": "Marla's Last Wish"
           },
           {
             "id": 97242,
             "name": "Yelmak's Medley"
           },
           {
-            "id": 359,
-            "name": "Forsaken Duties"
+            "id": 427,
+            "name": "At War With The Scarlet Crusade"
           },
           {
-            "id": 369,
+            "id": 96241,
+            "name": "Talkin' bout Toxins, Mon"
+          },
+          {
+            "id": 96899,
+            "name": "Bandarion Keep"
+          },
+          {
+            "id": 902,
+            "name": "Samophlange"
+          },
+          {
+            "id": 492,
             "name": "A New Plague"
           },
           {
-            "id": 865,
-            "name": "Raptor Horns"
+            "id": 99152,
+            "name": "As Above, So Below"
           },
           {
-            "id": 5761,
-            "name": "Slaying the Beast"
+            "id": 869,
+            "name": "Raptor Thieves"
           },
           {
-            "id": 94434,
+            "id": 95314,
+            "name": "That Shadowvale Green Elixir"
+          },
+          {
+            "id": 94440,
             "name": "A Lesson in Divinity"
           },
           {
-            "id": 96607,
-            "name": "The Great Outdoors"
+            "id": 366,
+            "name": "Return the Book"
           },
           {
-            "id": 1096,
-            "name": "Gerenzo Wrenchwhistle"
+            "id": 892,
+            "name": "The Missing Shipment"
           },
           {
-            "id": 99153,
-            "name": "The One That Got Away"
+            "id": 96627,
+            "name": "The Adventurer"
           },
           {
-            "id": 5726,
-            "name": "Hidden Enemies"
+            "id": 355,
+            "name": "Speak with Sevren"
           },
           {
-            "id": 5728,
-            "name": "Hidden Enemies"
+            "id": 97891,
+            "name": "Prompt Potion Runner"
           },
           {
-            "id": 835,
-            "name": "Securing the Lines"
+            "id": 1492,
+            "name": "Wharfmaster Dizzywig"
           },
           {
-            "id": 404,
-            "name": "A Putrid Task"
+            "id": 98545,
+            "name": "Leonid's Letter"
+          },
+          {
+            "id": 5723,
+            "name": "Testing an Enemy's Strength"
+          },
+          {
+            "id": 3281,
+            "name": "Stolen Silver"
+          },
+          {
+            "id": 98389,
+            "name": "A Light in the Darkness"
+          },
+          {
+            "id": 881,
+            "name": "Echeyakee"
+          },
+          {
+            "id": 1487,
+            "name": "Deviate Eradication"
           },
           {
             "id": 362,
             "name": "The Haunted Mills"
           },
           {
+            "id": 5725,
+            "name": "The Power to Destroy..."
+          },
+          {
+            "id": 404,
+            "name": "A Putrid Task"
+          },
+          {
+            "id": 367,
+            "name": "A New Plague"
+          },
+          {
+            "id": 99142,
+            "name": "Tomb Weed"
+          },
+          {
+            "id": 6383,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 1069,
+            "name": "Deepmoss Spider Eggs"
+          },
+          {
+            "id": 96260,
+            "name": "Stronger than Steel"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family"
+          },
+          {
+            "id": 6301,
+            "name": "Cycle of Rebirth"
+          },
+          {
+            "id": 1095,
+            "name": "Further Instructions"
+          },
+          {
+            "id": 5724,
+            "name": "Returning the Lost Satchel"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
             "id": 91316,
             "name": "Making Repairs"
           },
           {
-            "id": 1483,
-            "name": "Ziz Fizziks"
+            "id": 5041,
+            "name": "Supplies for the Crossroads"
+          },
+          {
+            "id": 92401,
+            "name": "A Frightened Request"
+          },
+          {
+            "id": 819,
+            "name": "Chen's Empty Keg"
+          },
+          {
+            "id": 891,
+            "name": "The Guns of Northwatch"
+          },
+          {
+            "id": 5730,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 91282,
+            "name": "A Second Home"
+          },
+          {
+            "id": 96896,
+            "name": "A Righteous Cause"
+          },
+          {
+            "id": 5727,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 901,
+            "name": "Samophlange"
+          },
+          {
+            "id": 96659,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 92422,
+            "name": "The Wrath of Rath'mael"
+          },
+          {
+            "id": 894,
+            "name": "Samophlange"
+          },
+          {
+            "id": 407,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 94434,
+            "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 5729,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 5728,
+            "name": "Hidden Enemies"
           }
         ],
         "history": [
@@ -7638,6 +7707,71 @@
             "id": 6282,
             "name": "Harpies Threaten",
             "firstSeen": "2026-12-01T06:40:41.845Z"
+          },
+          {
+            "id": 6541,
+            "name": "Report to Kadrak",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 6382,
+            "name": "The Ashenvale Hunt",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 235,
+            "name": "The Ashenvale Hunt",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 1065,
+            "name": "Journey to Tarren Mill",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 742,
+            "name": "The Ashenvale Hunt",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 899,
+            "name": "Consumed by Hatred",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 494,
+            "name": "Time To Strike",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 1058,
+            "name": "Jin'Zil's Forest Magic",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 6548,
+            "name": "Avenge My Village",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 96259,
+            "name": "Defending the Dead",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 96241,
+            "name": "Talkin' bout Toxins, Mon",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 6383,
+            "name": "The Ashenvale Hunt",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
+          },
+          {
+            "id": 96260,
+            "name": "Stronger than Steel",
+            "firstSeen": "2026-12-02T12:35:53.362Z"
           }
         ]
       }
@@ -7645,7 +7779,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -7696,8 +7830,8 @@
         "levelsGained": 20,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 21.31,
-        "levelsPerDay": 0.94
+        "daysTracked": 21.56,
+        "levelsPerDay": 0.93
       },
       "snapshots": [
         {
@@ -8068,7 +8202,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -8148,7 +8282,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 372,
@@ -10945,7 +11079,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -10990,8 +11124,8 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 21.01,
-        "levelsPerDay": 0.62
+        "daysTracked": 21.26,
+        "levelsPerDay": 0.61
       },
       "snapshots": [
         {
@@ -11159,7 +11293,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -11219,7 +11353,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 481,
@@ -12993,7 +13127,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -13038,7 +13172,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 19.32,
+        "daysTracked": 19.57,
         "levelsPerDay": 0.72
       },
       "snapshots": [
@@ -13315,7 +13449,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -13375,7 +13509,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 94668,
@@ -21647,7 +21781,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-02T06:43:15.862Z",
+      "lastSeen": "2026-12-02T12:35:53.362Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -21692,8 +21826,8 @@
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 16,
-        "levelsPerDay": 0.19
+        "daysTracked": 16.25,
+        "levelsPerDay": 0.18
       },
       "snapshots": [
         {
@@ -21897,9 +22031,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T06:43:15.862Z",
+      "lastChecked": "2026-12-02T12:35:53.362Z",
       "questLog": {
-        "updatedAt": "2026-12-02T06:43:15.862Z",
+        "updatedAt": "2026-12-02T12:35:53.362Z",
         "completed": [
           {
             "id": 372,
