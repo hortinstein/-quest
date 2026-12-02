@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T00:51:23.486Z",
+  "generatedAt": "2026-12-02T05:06:40.642Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-01T04:21:37Z",
+        "lastUpdated": "2026-12-02T05:04:44Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -40,7 +40,7 @@
             "max": 150
           }
         ],
-        "level": 27,
+        "level": 28,
         "itemLevel": null,
         "honorableKills": 4
       },
@@ -52,11 +52,11 @@
           "Fishing": 49,
           "First Aid": 77
         },
-        "levelsGained": 15,
+        "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 22,
-        "levelsPerDay": 0.68
+        "daysTracked": 22.17,
+        "levelsPerDay": 0.72
       },
       "snapshots": [
         {
@@ -337,6 +337,19 @@
             "Fishing": 53,
             "First Aid": 79
           }
+        },
+        {
+          "t": "2026-12-02T05:06:40.642Z",
+          "level": 28,
+          "itemLevel": null,
+          "honorableKills": 4,
+          "skills": {
+            "Tailoring": 139,
+            "Enchanting": 89,
+            "Cooking": 34,
+            "Fishing": 53,
+            "First Aid": 79
+          }
         }
       ],
       "person": "Alex",
@@ -347,7 +360,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -398,991 +411,64 @@
           "t": "2026-11-25T04:06:56.742Z",
           "level": 27,
           "path": "screenshots/thè-demiurge_us/20261125_thè-demiurge_LEVEL27.png"
+        },
+        {
+          "t": "2026-12-02T05:06:40.642Z",
+          "level": 28,
+          "path": "screenshots/thè-demiurge_us/20261202_thè-demiurge_LEVEL28.png"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
-            "id": 821,
-            "name": "Chen's Empty Keg"
-          },
-          {
-            "id": 481,
-            "name": "Dalar's Analysis"
-          },
-          {
-            "id": 97891,
-            "name": "Prompt Potion Runner"
+            "id": 372,
+            "name": "At War With The Scarlet Crusade"
           },
           {
             "id": 95885,
             "name": "The Offering of Blood"
           },
           {
-            "id": 96050,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 819,
-            "name": "Chen's Empty Keg"
-          },
-          {
-            "id": 6421,
-            "name": "Boulderslide Ravine"
-          },
-          {
-            "id": 6283,
-            "name": "Bloodfury Bloodline"
-          },
-          {
-            "id": 97920,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 264,
-            "name": "Until Death Do Us Part"
-          },
-          {
-            "id": 382,
-            "name": "The Red Messenger"
-          },
-          {
-            "id": 98389,
-            "name": "A Light in the Darkness"
-          },
-          {
-            "id": 97246,
-            "name": "Meal Appeal"
-          },
-          {
-            "id": 96652,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 98284,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 902,
-            "name": "Samophlange"
-          },
-          {
-            "id": 516,
-            "name": "Beren's Peril"
-          },
-          {
-            "id": 1491,
-            "name": "Smart Drinks"
-          },
-          {
-            "id": 367,
-            "name": "A New Plague"
-          },
-          {
-            "id": 96626,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 97538,
-            "name": "Pigments for Paints"
-          },
-          {
-            "id": 96047,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 96656,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 96627,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 5482,
-            "name": "Doom Weed"
-          },
-          {
-            "id": 97292,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 97931,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 409,
-            "name": "Proving Allegiance"
-          },
-          {
-            "id": 1486,
-            "name": "Deviate Hides"
-          },
-          {
-            "id": 6523,
-            "name": "Protect Kaya"
-          },
-          {
-            "id": 98545,
-            "name": "Leonid's Letter"
-          },
-          {
-            "id": 356,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 853,
-            "name": "Apothecary Zamah"
-          },
-          {
-            "id": 896,
-            "name": "Miner's Fortune"
-          },
-          {
-            "id": 354,
-            "name": "Deaths in the Family"
-          },
-          {
-            "id": 2,
-            "name": "Sharptalon's Claw"
-          },
-          {
-            "id": 421,
-            "name": "Prove Your Worth"
-          },
-          {
-            "id": 96646,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 3369,
-            "name": "In Nightmares"
-          },
-          {
-            "id": 97942,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 92422,
-            "name": "The Wrath of Rath'mael"
-          },
-          {
-            "id": 99156,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 96655,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 358,
-            "name": "Graverobbers"
-          },
-          {
-            "id": 5725,
-            "name": "The Power to Destroy..."
-          },
-          {
-            "id": 8,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 97904,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 3366,
-            "name": "The Glowing Shard"
-          },
-          {
-            "id": 5723,
-            "name": "Testing an Enemy's Strength"
-          },
-          {
-            "id": 892,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 446,
-            "name": "Thule Ravenclaw"
-          },
-          {
-            "id": 79097,
-            "name": "Baxtan: On Destructive Magics"
-          },
-          {
-            "id": 6395,
-            "name": "Marla's Last Wish"
-          },
-          {
-            "id": 97955,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 364,
-            "name": "The Mindless Ones"
-          },
-          {
-            "id": 97949,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 427,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 6381,
-            "name": "New Life"
-          },
-          {
-            "id": 407,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 97003,
-            "name": "Chol'aruk the Ravener"
-          },
-          {
-            "id": 97558,
-            "name": "Hides for the Forsaken"
-          },
-          {
-            "id": 97961,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 97967,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 5727,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 96056,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 1093,
-            "name": "Super Reaper 6000"
-          },
-          {
-            "id": 96604,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 1063,
-            "name": "The Elder Crone"
-          },
-          {
-            "id": 851,
-            "name": "Verog the Dervish"
-          },
-          {
-            "id": 99141,
-            "name": "Patience"
-          },
-          {
-            "id": 95216,
-            "name": "The New Plague"
-          },
-          {
-            "id": 96898,
-            "name": "Remnants of War"
-          },
-          {
-            "id": 371,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 428,
-            "name": "Lost Deathstalkers"
-          },
-          {
-            "id": 441,
-            "name": "Raleigh and the Undercity"
-          },
-          {
             "id": 5481,
             "name": "Gordo's Task"
-          },
-          {
-            "id": 96606,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 97281,
-            "name": "A Simmering Storm"
-          },
-          {
-            "id": 357,
-            "name": "The Lich's Identity"
-          },
-          {
-            "id": 477,
-            "name": "Border Crossings"
-          },
-          {
-            "id": 86784,
-            "name": "Sticks and Bones"
-          },
-          {
-            "id": 97288,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 440,
-            "name": "The Engraved Ring"
-          },
-          {
-            "id": 6481,
-            "name": "Earthen Arise"
-          },
-          {
-            "id": 900,
-            "name": "Samophlange"
-          },
-          {
-            "id": 5041,
-            "name": "Supplies for the Crossroads"
-          },
-          {
-            "id": 1068,
-            "name": "Shredding Machines"
-          },
-          {
-            "id": 894,
-            "name": "Samophlange"
-          },
-          {
-            "id": 6548,
-            "name": "Avenge My Village"
-          },
-          {
-            "id": 5650,
-            "name": "Garments of Darkness"
-          },
-          {
-            "id": 97275,
-            "name": "Whuut's the Rush"
-          },
-          {
-            "id": 97960,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 398,
-            "name": "WANTED: Maggot Eye"
-          },
-          {
-            "id": 6383,
-            "name": "The Ashenvale Hunt"
-          },
-          {
-            "id": 959,
-            "name": "Trouble at the Docks"
-          },
-          {
-            "id": 850,
-            "name": "Kolkar Leaders"
-          },
-          {
-            "id": 96628,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 6504,
-            "name": "The Lost Pages"
-          },
-          {
-            "id": 97917,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 881,
-            "name": "Echeyakee"
-          },
-          {
-            "id": 867,
-            "name": "Harpy Raiders"
-          },
-          {
-            "id": 96608,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 590,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 96638,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 376,
-            "name": "The Damned"
-          },
-          {
-            "id": 97971,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 86576,
-            "name": "Bloodfury Trinkets"
-          },
-          {
-            "id": 97956,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 96658,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 478,
-            "name": "Maps and Runes"
-          },
-          {
-            "id": 1487,
-            "name": "Deviate Eradication"
-          },
-          {
-            "id": 380,
-            "name": "Night Web's Hollow"
-          },
-          {
-            "id": 97925,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 6301,
-            "name": "Cycle of Rebirth"
-          },
-          {
-            "id": 3901,
-            "name": "Rattling the Rattlecages"
-          },
-          {
-            "id": 6401,
-            "name": "Kaya's Alive"
-          },
-          {
-            "id": 903,
-            "name": "Prowlers of the Barrens"
-          },
-          {
-            "id": 871,
-            "name": "Disrupt the Attacks"
-          },
-          {
-            "id": 370,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 6503,
-            "name": "Ashenvale Outrunners"
-          },
-          {
-            "id": 97326,
-            "name": "Rocks to Rests"
-          },
-          {
-            "id": 92421,
-            "name": "Light's Justice"
-          },
-          {
-            "id": 96102,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 6284,
-            "name": "Arachnophobia"
-          },
-          {
-            "id": 97943,
-            "name": "Camping 101: Fishing"
-          },
-          {
-            "id": 372,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 97289,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 97973,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 1087,
-            "name": "Cenarius' Legacy"
-          },
-          {
-            "id": 962,
-            "name": "Serpentbloom"
-          },
-          {
-            "id": 363,
-            "name": "Rude Awakening"
-          },
-          {
-            "id": 895,
-            "name": "WANTED: Baron Longshore"
-          },
-          {
-            "id": 6441,
-            "name": "Satyr Horns"
-          },
-          {
-            "id": 92401,
-            "name": "A Frightened Request"
-          },
-          {
-            "id": 411,
-            "name": "The Prodigal Lich Returns"
-          },
-          {
-            "id": 97249,
-            "name": "Favorite Food"
-          },
-          {
-            "id": 97965,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 450,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 96897,
-            "name": "The Cult of the Damned"
-          },
-          {
-            "id": 97903,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 5644,
-            "name": "Dark Sacrifice"
-          },
-          {
-            "id": 3097,
-            "name": "Hallowed Scroll"
-          },
-          {
-            "id": 97924,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 451,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 97937,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 95981,
-            "name": "Watching the Roads"
-          },
-          {
-            "id": 97919,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 95204,
-            "name": "Crest of Lordaeron"
-          },
-          {
-            "id": 408,
-            "name": "The Family Crypt"
-          },
-          {
-            "id": 447,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 97908,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 5730,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 887,
-            "name": "Southsea Freebooters"
-          },
-          {
-            "id": 6629,
-            "name": "Kill Grundig Darkcloud"
-          },
-          {
-            "id": 96899,
-            "name": "Bandarion Keep"
-          },
-          {
-            "id": 360,
-            "name": "Return to the Magistrate"
-          },
-          {
-            "id": 97936,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 5722,
-            "name": "Searching for the Lost Satchel"
-          },
-          {
-            "id": 5724,
-            "name": "Returning the Lost Satchel"
-          },
-          {
-            "id": 405,
-            "name": "The Prodigal Lich"
-          },
-          {
-            "id": 899,
-            "name": "Consumed by Hatred"
-          },
-          {
-            "id": 1095,
-            "name": "Further Instructions"
-          },
-          {
-            "id": 891,
-            "name": "The Guns of Northwatch"
-          },
-          {
-            "id": 97282,
-            "name": "Stormy Potential"
-          },
-          {
-            "id": 492,
-            "name": "A New Plague"
-          },
-          {
-            "id": 5651,
-            "name": "In Favor of Darkness"
-          },
-          {
-            "id": 95998,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 96605,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 97901,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 5729,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 443,
-            "name": "Rot Hide Ichor"
-          },
-          {
-            "id": 742,
-            "name": "The Ashenvale Hunt"
-          },
-          {
-            "id": 383,
-            "name": "Vital Intelligence"
-          },
-          {
-            "id": 381,
-            "name": "The Scarlet Crusade"
-          },
-          {
-            "id": 374,
-            "name": "Proof of Demise"
-          },
-          {
-            "id": 96896,
-            "name": "A Righteous Cause"
-          },
-          {
-            "id": 95189,
-            "name": "Crest of Lordaeron"
-          },
-          {
-            "id": 890,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 5679,
-            "name": "Dark Sacrifice"
-          },
-          {
-            "id": 1069,
-            "name": "Deepmoss Spider Eggs"
-          },
-          {
-            "id": 97290,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 96895,
-            "name": "The Argent Emissary"
-          },
-          {
-            "id": 1062,
-            "name": "Goblin Invaders"
-          },
-          {
-            "id": 869,
-            "name": "Raptor Thieves"
-          },
-          {
-            "id": 96057,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 97972,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 901,
-            "name": "Samophlange"
-          },
-          {
-            "id": 95883,
-            "name": "The Tortured Soul"
-          },
-          {
-            "id": 99142,
-            "name": "Tomb Weed"
-          },
-          {
-            "id": 445,
-            "name": "Delivery to Silverpine Forest"
-          },
-          {
-            "id": 3281,
-            "name": "Stolen Silver"
-          },
-          {
-            "id": 92706,
-            "name": "WANTED: Bruuz"
-          },
-          {
-            "id": 235,
-            "name": "The Ashenvale Hunt"
-          },
-          {
-            "id": 97953,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 365,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 6393,
-            "name": "Elemental War"
-          },
-          {
-            "id": 97929,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 834,
-            "name": "Winds in the Desert"
-          },
-          {
-            "id": 848,
-            "name": "Fungal Spores"
-          },
-          {
-            "id": 95314,
-            "name": "That Shadowvale Green Elixir"
-          },
-          {
-            "id": 366,
-            "name": "Return the Book"
-          },
-          {
-            "id": 1094,
-            "name": "Further Instructions"
-          },
-          {
-            "id": 96634,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96101,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 355,
-            "name": "Speak with Sevren"
-          },
-          {
-            "id": 96629,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96630,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 426,
-            "name": "The Mills Overrun"
-          },
-          {
-            "id": 97940,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 845,
-            "name": "The Zhevra"
-          },
-          {
-            "id": 368,
-            "name": "A New Plague"
-          },
-          {
-            "id": 482,
-            "name": "Dalaran's Intentions"
-          },
-          {
-            "id": 438,
-            "name": "The Decrepit Ferry"
-          },
-          {
-            "id": 5646,
-            "name": "Dark Sacrifice"
-          },
-          {
-            "id": 1492,
-            "name": "Wharfmaster Dizzywig"
-          },
-          {
-            "id": 99134,
-            "name": "Discipline"
-          },
-          {
-            "id": 96659,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 870,
-            "name": "The Forgotten Pools"
-          },
-          {
-            "id": 375,
-            "name": "The Chill of Death"
-          },
-          {
-            "id": 96661,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 95884,
-            "name": "The Offering Stone"
-          },
-          {
-            "id": 444,
-            "name": "Rot Hide Origins"
-          },
-          {
-            "id": 99152,
-            "name": "As Above, So Below"
-          },
-          {
-            "id": 96059,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 97291,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 3902,
-            "name": "Scavenging Deathknell"
-          },
-          {
-            "id": 844,
-            "name": "Plainstrider Menace"
-          },
-          {
-            "id": 97253,
-            "name": "Parts and Pieces"
           },
           {
             "id": 6282,
             "name": "Harpies Threaten"
           },
           {
-            "id": 832,
-            "name": "Burning Shadows"
+            "id": 357,
+            "name": "The Lich's Identity"
+          },
+          {
+            "id": 97961,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97931,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 1093,
+            "name": "Super Reaper 6000"
+          },
+          {
+            "id": 358,
+            "name": "Graverobbers"
           },
           {
             "id": 1061,
             "name": "The Spirits of Stonetalon"
           },
           {
-            "id": 872,
-            "name": "The Disruption Ends"
-          },
-          {
-            "id": 97242,
-            "name": "Yelmak's Medley"
-          },
-          {
-            "id": 359,
-            "name": "Forsaken Duties"
-          },
-          {
-            "id": 369,
-            "name": "A New Plague"
-          },
-          {
-            "id": 865,
-            "name": "Raptor Horns"
-          },
-          {
-            "id": 5761,
-            "name": "Slaying the Beast"
-          },
-          {
-            "id": 816,
-            "name": "Lost But Not Forgotten"
-          },
-          {
-            "id": 97932,
-            "name": "Camping 101: Fishing"
-          },
-          {
             "id": 6541,
             "name": "Report to Kadrak"
           },
           {
-            "id": 439,
-            "name": "Rot Hide Clues"
-          },
-          {
-            "id": 96607,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 1096,
-            "name": "Gerenzo Wrenchwhistle"
-          },
-          {
-            "id": 6981,
-            "name": "The Glowing Shard"
-          },
-          {
-            "id": 97950,
-            "name": "Camping 101: Tailoring"
+            "id": 98284,
+            "name": "Camping 101: Enchanting"
           },
           {
             "id": 99153,
@@ -1393,7 +479,971 @@
             "name": "The Ashenvale Hunt"
           },
           {
+            "id": 5761,
+            "name": "Slaying the Beast"
+          },
+          {
+            "id": 895,
+            "name": "WANTED: Baron Longshore"
+          },
+          {
+            "id": 5722,
+            "name": "Searching for the Lost Satchel"
+          },
+          {
+            "id": 5482,
+            "name": "Doom Weed"
+          },
+          {
+            "id": 3901,
+            "name": "Rattling the Rattlecages"
+          },
+          {
+            "id": 95216,
+            "name": "The New Plague"
+          },
+          {
+            "id": 97253,
+            "name": "Parts and Pieces"
+          },
+          {
+            "id": 235,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 96652,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 95204,
+            "name": "Crest of Lordaeron"
+          },
+          {
+            "id": 97275,
+            "name": "Whuut's the Rush"
+          },
+          {
+            "id": 97936,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 900,
+            "name": "Samophlange"
+          },
+          {
+            "id": 887,
+            "name": "Southsea Freebooters"
+          },
+          {
+            "id": 97953,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 97950,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97901,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 96059,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 97955,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 97558,
+            "name": "Hides for the Forsaken"
+          },
+          {
+            "id": 97289,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 445,
+            "name": "Delivery to Silverpine Forest"
+          },
+          {
+            "id": 96634,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 97965,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 1068,
+            "name": "Shredding Machines"
+          },
+          {
+            "id": 896,
+            "name": "Miner's Fortune"
+          },
+          {
+            "id": 408,
+            "name": "The Family Crypt"
+          },
+          {
+            "id": 96630,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 1094,
+            "name": "Further Instructions"
+          },
+          {
+            "id": 96102,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 867,
+            "name": "Harpy Raiders"
+          },
+          {
+            "id": 96638,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 6441,
+            "name": "Satyr Horns"
+          },
+          {
+            "id": 821,
+            "name": "Chen's Empty Keg"
+          },
+          {
+            "id": 450,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 6381,
+            "name": "New Life"
+          },
+          {
+            "id": 99141,
+            "name": "Patience"
+          },
+          {
+            "id": 872,
+            "name": "The Disruption Ends"
+          },
+          {
+            "id": 375,
+            "name": "The Chill of Death"
+          },
+          {
+            "id": 8,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 96626,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 5650,
+            "name": "Garments of Darkness"
+          },
+          {
+            "id": 374,
+            "name": "Proof of Demise"
+          },
+          {
+            "id": 97967,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 96655,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96050,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 3366,
+            "name": "The Glowing Shard"
+          },
+          {
+            "id": 409,
+            "name": "Proving Allegiance"
+          },
+          {
+            "id": 381,
+            "name": "The Scarlet Crusade"
+          },
+          {
+            "id": 6393,
+            "name": "Elemental War"
+          },
+          {
+            "id": 444,
+            "name": "Rot Hide Origins"
+          },
+          {
+            "id": 5679,
+            "name": "Dark Sacrifice"
+          },
+          {
+            "id": 844,
+            "name": "Plainstrider Menace"
+          },
+          {
+            "id": 380,
+            "name": "Night Web's Hollow"
+          },
+          {
+            "id": 851,
+            "name": "Verog the Dervish"
+          },
+          {
+            "id": 1483,
+            "name": "Ziz Fizziks"
+          },
+          {
+            "id": 96607,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 865,
+            "name": "Raptor Horns"
+          },
+          {
+            "id": 382,
+            "name": "The Red Messenger"
+          },
+          {
+            "id": 97932,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 96606,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 451,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 365,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 97917,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 97290,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 370,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 359,
+            "name": "Forsaken Duties"
+          },
+          {
+            "id": 5646,
+            "name": "Dark Sacrifice"
+          },
+          {
+            "id": 92706,
+            "name": "WANTED: Bruuz"
+          },
+          {
+            "id": 890,
+            "name": "The Missing Shipment"
+          },
+          {
+            "id": 1087,
+            "name": "Cenarius' Legacy"
+          },
+          {
+            "id": 96895,
+            "name": "The Argent Emissary"
+          },
+          {
+            "id": 853,
+            "name": "Apothecary Zamah"
+          },
+          {
+            "id": 364,
+            "name": "The Mindless Ones"
+          },
+          {
+            "id": 832,
+            "name": "Burning Shadows"
+          },
+          {
+            "id": 742,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 478,
+            "name": "Maps and Runes"
+          },
+          {
+            "id": 6523,
+            "name": "Protect Kaya"
+          },
+          {
+            "id": 97903,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96646,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96898,
+            "name": "Remnants of War"
+          },
+          {
+            "id": 96605,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97973,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97003,
+            "name": "Chol'aruk the Ravener"
+          },
+          {
+            "id": 903,
+            "name": "Prowlers of the Barrens"
+          },
+          {
+            "id": 97249,
+            "name": "Favorite Food"
+          },
+          {
+            "id": 1062,
+            "name": "Goblin Invaders"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 96656,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 363,
+            "name": "Rude Awakening"
+          },
+          {
+            "id": 481,
+            "name": "Dalar's Analysis"
+          },
+          {
+            "id": 95981,
+            "name": "Watching the Roads"
+          },
+          {
+            "id": 97920,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 86784,
+            "name": "Sticks and Bones"
+          },
+          {
+            "id": 440,
+            "name": "The Engraved Ring"
+          },
+          {
+            "id": 264,
+            "name": "Until Death Do Us Part"
+          },
+          {
+            "id": 97929,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 96608,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 899,
+            "name": "Consumed by Hatred"
+          },
+          {
+            "id": 3902,
+            "name": "Scavenging Deathknell"
+          },
+          {
+            "id": 6421,
+            "name": "Boulderslide Ravine"
+          },
+          {
+            "id": 835,
+            "name": "Securing the Lines"
+          },
+          {
+            "id": 6283,
+            "name": "Bloodfury Bloodline"
+          },
+          {
+            "id": 850,
+            "name": "Kolkar Leaders"
+          },
+          {
+            "id": 97291,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 6401,
+            "name": "Kaya's Alive"
+          },
+          {
+            "id": 360,
+            "name": "Return to the Magistrate"
+          },
+          {
+            "id": 1096,
+            "name": "Gerenzo Wrenchwhistle"
+          },
+          {
+            "id": 97924,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 86576,
+            "name": "Bloodfury Trinkets"
+          },
+          {
+            "id": 383,
+            "name": "Vital Intelligence"
+          },
+          {
+            "id": 99134,
+            "name": "Discipline"
+          },
+          {
+            "id": 95883,
+            "name": "The Tortured Soul"
+          },
+          {
+            "id": 438,
+            "name": "The Decrepit Ferry"
+          },
+          {
+            "id": 368,
+            "name": "A New Plague"
+          },
+          {
+            "id": 848,
+            "name": "Fungal Spores"
+          },
+          {
+            "id": 97960,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 96897,
+            "name": "The Cult of the Damned"
+          },
+          {
+            "id": 97282,
+            "name": "Stormy Potential"
+          },
+          {
+            "id": 96101,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 845,
+            "name": "The Zhevra"
+          },
+          {
+            "id": 516,
+            "name": "Beren's Peril"
+          },
+          {
+            "id": 97925,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 1058,
+            "name": "Jin'Zil's Forest Magic"
+          },
+          {
+            "id": 92421,
+            "name": "Light's Justice"
+          },
+          {
+            "id": 356,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 97326,
+            "name": "Rocks to Rests"
+          },
+          {
+            "id": 405,
+            "name": "The Prodigal Lich"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 97971,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 97538,
+            "name": "Pigments for Paints"
+          },
+          {
+            "id": 3369,
+            "name": "In Nightmares"
+          },
+          {
+            "id": 97292,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 6504,
+            "name": "The Lost Pages"
+          },
+          {
+            "id": 962,
+            "name": "Serpentbloom"
+          },
+          {
             "id": 5726,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 369,
+            "name": "A New Plague"
+          },
+          {
+            "id": 477,
+            "name": "Border Crossings"
+          },
+          {
+            "id": 6981,
+            "name": "The Glowing Shard"
+          },
+          {
+            "id": 97949,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 411,
+            "name": "The Prodigal Lich Returns"
+          },
+          {
+            "id": 428,
+            "name": "Lost Deathstalkers"
+          },
+          {
+            "id": 959,
+            "name": "Trouble at the Docks"
+          },
+          {
+            "id": 6503,
+            "name": "Ashenvale Outrunners"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun"
+          },
+          {
+            "id": 376,
+            "name": "The Damned"
+          },
+          {
+            "id": 446,
+            "name": "Thule Ravenclaw"
+          },
+          {
+            "id": 97246,
+            "name": "Meal Appeal"
+          },
+          {
+            "id": 96661,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 1063,
+            "name": "The Elder Crone"
+          },
+          {
+            "id": 97904,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 95998,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 6481,
+            "name": "Earthen Arise"
+          },
+          {
+            "id": 443,
+            "name": "Rot Hide Ichor"
+          },
+          {
+            "id": 6548,
+            "name": "Avenge My Village"
+          },
+          {
+            "id": 96259,
+            "name": "Defending the Dead"
+          },
+          {
+            "id": 1491,
+            "name": "Smart Drinks"
+          },
+          {
+            "id": 6284,
+            "name": "Arachnophobia"
+          },
+          {
+            "id": 1486,
+            "name": "Deviate Hides"
+          },
+          {
+            "id": 96604,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97281,
+            "name": "A Simmering Storm"
+          },
+          {
+            "id": 79097,
+            "name": "Baxtan: On Destructive Magics"
+          },
+          {
+            "id": 97942,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 97288,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 96628,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 834,
+            "name": "Winds in the Desert"
+          },
+          {
+            "id": 97956,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 398,
+            "name": "WANTED: Maggot Eye"
+          },
+          {
+            "id": 871,
+            "name": "Disrupt the Attacks"
+          },
+          {
+            "id": 6395,
+            "name": "Marla's Last Wish"
+          },
+          {
+            "id": 5651,
+            "name": "In Favor of Darkness"
+          },
+          {
+            "id": 96056,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 97242,
+            "name": "Yelmak's Medley"
+          },
+          {
+            "id": 427,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 97937,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 95884,
+            "name": "The Offering Stone"
+          },
+          {
+            "id": 96241,
+            "name": "Talkin' bout Toxins, Mon"
+          },
+          {
+            "id": 97908,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 96899,
+            "name": "Bandarion Keep"
+          },
+          {
+            "id": 421,
+            "name": "Prove Your Worth"
+          },
+          {
+            "id": 902,
+            "name": "Samophlange"
+          },
+          {
+            "id": 492,
+            "name": "A New Plague"
+          },
+          {
+            "id": 99152,
+            "name": "As Above, So Below"
+          },
+          {
+            "id": 869,
+            "name": "Raptor Thieves"
+          },
+          {
+            "id": 816,
+            "name": "Lost But Not Forgotten"
+          },
+          {
+            "id": 95314,
+            "name": "That Shadowvale Green Elixir"
+          },
+          {
+            "id": 366,
+            "name": "Return the Book"
+          },
+          {
+            "id": 892,
+            "name": "The Missing Shipment"
+          },
+          {
+            "id": 2,
+            "name": "Sharptalon's Claw"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96627,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 98286,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 355,
+            "name": "Speak with Sevren"
+          },
+          {
+            "id": 97891,
+            "name": "Prompt Potion Runner"
+          },
+          {
+            "id": 1492,
+            "name": "Wharfmaster Dizzywig"
+          },
+          {
+            "id": 97940,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 482,
+            "name": "Dalaran's Intentions"
+          },
+          {
+            "id": 98545,
+            "name": "Leonid's Letter"
+          },
+          {
+            "id": 97943,
+            "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 95189,
+            "name": "Crest of Lordaeron"
+          },
+          {
+            "id": 5723,
+            "name": "Testing an Enemy's Strength"
+          },
+          {
+            "id": 3281,
+            "name": "Stolen Silver"
+          },
+          {
+            "id": 447,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 98389,
+            "name": "A Light in the Darkness"
+          },
+          {
+            "id": 881,
+            "name": "Echeyakee"
+          },
+          {
+            "id": 1487,
+            "name": "Deviate Eradication"
+          },
+          {
+            "id": 362,
+            "name": "The Haunted Mills"
+          },
+          {
+            "id": 5725,
+            "name": "The Power to Destroy..."
+          },
+          {
+            "id": 404,
+            "name": "A Putrid Task"
+          },
+          {
+            "id": 870,
+            "name": "The Forgotten Pools"
+          },
+          {
+            "id": 439,
+            "name": "Rot Hide Clues"
+          },
+          {
+            "id": 367,
+            "name": "A New Plague"
+          },
+          {
+            "id": 99142,
+            "name": "Tomb Weed"
+          },
+          {
+            "id": 5644,
+            "name": "Dark Sacrifice"
+          },
+          {
+            "id": 6383,
+            "name": "The Ashenvale Hunt"
+          },
+          {
+            "id": 97972,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 1069,
+            "name": "Deepmoss Spider Eggs"
+          },
+          {
+            "id": 96260,
+            "name": "Stronger than Steel"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family"
+          },
+          {
+            "id": 6301,
+            "name": "Cycle of Rebirth"
+          },
+          {
+            "id": 1095,
+            "name": "Further Instructions"
+          },
+          {
+            "id": 5724,
+            "name": "Returning the Lost Satchel"
+          },
+          {
+            "id": 6629,
+            "name": "Kill Grundig Darkcloud"
+          },
+          {
+            "id": 437,
+            "name": "The Dead Fields"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 96057,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 96629,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 5041,
+            "name": "Supplies for the Crossroads"
+          },
+          {
+            "id": 590,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 92401,
+            "name": "A Frightened Request"
+          },
+          {
+            "id": 819,
+            "name": "Chen's Empty Keg"
+          },
+          {
+            "id": 891,
+            "name": "The Guns of Northwatch"
+          },
+          {
+            "id": 5730,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 96896,
+            "name": "A Righteous Cause"
+          },
+          {
+            "id": 5727,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 901,
+            "name": "Samophlange"
+          },
+          {
+            "id": 96658,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96659,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 92422,
+            "name": "The Wrath of Rath'mael"
+          },
+          {
+            "id": 894,
+            "name": "Samophlange"
+          },
+          {
+            "id": 407,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 5729,
             "name": "Hidden Enemies"
           },
           {
@@ -1401,28 +1451,12 @@
             "name": "Hidden Enemies"
           },
           {
-            "id": 835,
-            "name": "Securing the Lines"
+            "id": 3097,
+            "name": "Hallowed Scroll"
           },
           {
-            "id": 404,
-            "name": "A Putrid Task"
-          },
-          {
-            "id": 362,
-            "name": "The Haunted Mills"
-          },
-          {
-            "id": 98286,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 1483,
-            "name": "Ziz Fizziks"
-          },
-          {
-            "id": 437,
-            "name": "The Dead Fields"
+            "id": 441,
+            "name": "Raleigh and the Undercity"
           }
         ],
         "history": [
@@ -2700,6 +2734,26 @@
             "id": 1068,
             "name": "Shredding Machines",
             "firstSeen": "2026-12-01T06:40:41.845Z"
+          },
+          {
+            "id": 1058,
+            "name": "Jin'Zil's Forest Magic",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 96259,
+            "name": "Defending the Dead",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 96241,
+            "name": "Talkin' bout Toxins, Mon",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 96260,
+            "name": "Stronger than Steel",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
           }
         ]
       }
@@ -2707,7 +2761,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -2752,8 +2806,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 21.96,
-        "levelsPerDay": 0.55
+        "daysTracked": 22.13,
+        "levelsPerDay": 0.54
       },
       "snapshots": [
         {
@@ -2920,7 +2974,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -2960,7 +3014,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
             "id": 821,
@@ -4680,7 +4734,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -4725,7 +4779,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 21.96,
+        "daysTracked": 22.13,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -4756,7 +4810,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4766,7 +4820,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
             "id": 95314,
@@ -5820,7 +5874,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -5865,7 +5919,7 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 21.96,
+        "daysTracked": 22.13,
         "levelsPerDay": 0.59
       },
       "snapshots": [
@@ -6046,7 +6100,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6096,7 +6150,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
             "id": 97891,
@@ -7591,7 +7645,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -7599,11 +7653,11 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-01T03:26:37Z",
+        "lastUpdated": "2026-12-02T01:40:06Z",
         "professions": [
           {
             "name": "Skinning",
-            "skill": 215,
+            "skill": 216,
             "max": 225
           },
           {
@@ -7627,23 +7681,23 @@
             "max": 150
           }
         ],
-        "level": 35,
+        "level": 36,
         "itemLevel": null,
         "honorableKills": 506
       },
       "stats": {
         "skillsGained": {
-          "Skinning": 102,
+          "Skinning": 103,
           "Herbalism": 82,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
         },
-        "levelsGained": 19,
+        "levelsGained": 20,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 21.07,
-        "levelsPerDay": 0.9
+        "daysTracked": 21.25,
+        "levelsPerDay": 0.94
       },
       "snapshots": [
         {
@@ -7991,6 +8045,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-12-02T05:06:40.642Z",
+          "level": 36,
+          "itemLevel": null,
+          "honorableKills": 506,
+          "skills": {
+            "Skinning": 216,
+            "Herbalism": 86,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -8001,7 +8068,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -8072,791 +8139,420 @@
           "t": "2026-11-29T06:28:29.126Z",
           "level": 35,
           "path": "screenshots/ignivomous-defenestrata_us/20261129_ignivomous-defenestrata_LEVEL35.png"
+        },
+        {
+          "t": "2026-12-02T05:06:40.642Z",
+          "level": 36,
+          "path": "screenshots/ignivomous-defenestrata_us/20261202_ignivomous-defenestrata_LEVEL36.png"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
-            "id": 481,
-            "name": "Dalar's Analysis"
-          },
-          {
-            "id": 97891,
-            "name": "Prompt Potion Runner"
+            "id": 372,
+            "name": "At War With The Scarlet Crusade"
           },
           {
             "id": 95885,
             "name": "The Offering of Blood"
           },
           {
-            "id": 530,
-            "name": "A Husband's Revenge"
-          },
-          {
-            "id": 502,
-            "name": "Elixir of Pain"
-          },
-          {
-            "id": 513,
-            "name": "Elixir of Agony"
-          },
-          {
-            "id": 382,
-            "name": "The Red Messenger"
-          },
-          {
-            "id": 98389,
-            "name": "A Light in the Darkness"
-          },
-          {
-            "id": 96652,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 516,
-            "name": "Beren's Peril"
-          },
-          {
-            "id": 1491,
-            "name": "Smart Drinks"
-          },
-          {
-            "id": 480,
-            "name": "The Weaver"
-          },
-          {
-            "id": 367,
-            "name": "A New Plague"
-          },
-          {
-            "id": 96626,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96047,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 96656,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 96627,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 452,
-            "name": "Pyrewood Ambush"
-          },
-          {
-            "id": 5482,
-            "name": "Doom Weed"
-          },
-          {
-            "id": 97292,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 97931,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 95328,
-            "name": "Whispering Horror Residue"
-          },
-          {
-            "id": 409,
-            "name": "Proving Allegiance"
-          },
-          {
-            "id": 1486,
-            "name": "Deviate Hides"
-          },
-          {
-            "id": 92458,
-            "name": "Heart of Disruption"
-          },
-          {
-            "id": 1144,
-            "name": "Willix the Importer"
-          },
-          {
-            "id": 491,
-            "name": "Wand to Bethor"
-          },
-          {
-            "id": 98545,
-            "name": "Leonid's Letter"
-          },
-          {
-            "id": 356,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 354,
-            "name": "Deaths in the Family"
-          },
-          {
-            "id": 557,
-            "name": "Bracers of Binding"
-          },
-          {
-            "id": 421,
-            "name": "Prove Your Worth"
-          },
-          {
-            "id": 96646,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 515,
-            "name": "Elixir of Agony"
-          },
-          {
-            "id": 6323,
-            "name": "Ride to the Undercity"
-          },
-          {
-            "id": 3369,
-            "name": "In Nightmares"
-          },
-          {
-            "id": 97942,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 92422,
-            "name": "The Wrath of Rath'mael"
-          },
-          {
-            "id": 99156,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 96655,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 358,
-            "name": "Graverobbers"
-          },
-          {
-            "id": 1098,
-            "name": "Deathstalkers in Shadowfang"
-          },
-          {
-            "id": 5725,
-            "name": "The Power to Destroy..."
-          },
-          {
-            "id": 6628,
-            "name": "Test of Lore"
-          },
-          {
-            "id": 677,
-            "name": "Call to Arms"
-          },
-          {
-            "id": 8,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 550,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 545,
-            "name": "Dalaran Patrols"
-          },
-          {
-            "id": 3366,
-            "name": "The Glowing Shard"
-          },
-          {
-            "id": 5723,
-            "name": "Testing an Enemy's Strength"
-          },
-          {
-            "id": 532,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 1961,
-            "name": "Gathering Materials"
-          },
-          {
-            "id": 98299,
-            "name": "Stop the Spread"
-          },
-          {
-            "id": 446,
-            "name": "Thule Ravenclaw"
-          },
-          {
-            "id": 6395,
-            "name": "Marla's Last Wish"
-          },
-          {
-            "id": 7321,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 96261,
-            "name": "The Broodmother"
-          },
-          {
-            "id": 6321,
-            "name": "Supplying the Sepulcher"
-          },
-          {
-            "id": 97955,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 364,
-            "name": "The Mindless Ones"
-          },
-          {
-            "id": 97949,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 96986,
-            "name": "The Grave Knight"
-          },
-          {
-            "id": 427,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 1950,
-            "name": "Get the Scoop"
-          },
-          {
-            "id": 407,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 1102,
-            "name": "A Vengeful Fate"
-          },
-          {
-            "id": 97558,
-            "name": "Hides for the Forsaken"
-          },
-          {
-            "id": 5727,
-            "name": "Hidden Enemies"
-          },
-          {
-            "id": 96056,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 95697,
-            "name": "Changing Tastes"
-          },
-          {
-            "id": 96604,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 79192,
-            "name": "Stepping Stones"
-          },
-          {
-            "id": 99141,
-            "name": "Patience"
-          },
-          {
-            "id": 95216,
-            "name": "The New Plague"
-          },
-          {
-            "id": 96898,
-            "name": "Remnants of War"
-          },
-          {
-            "id": 371,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 1960,
-            "name": "Investigate the Alchemist Shop"
-          },
-          {
-            "id": 544,
-            "name": "Prison Break In"
-          },
-          {
-            "id": 428,
-            "name": "Lost Deathstalkers"
-          },
-          {
-            "id": 99,
-            "name": "Arugal's Folly"
-          },
-          {
-            "id": 441,
-            "name": "Raleigh and the Undercity"
+            "id": 1884,
+            "name": "Ju-Ju Heaps"
           },
           {
             "id": 5481,
             "name": "Gordo's Task"
           },
           {
-            "id": 96606,
-            "name": "The Great Outdoors"
+            "id": 877,
+            "name": "The Stagnant Oasis"
           },
           {
-            "id": 1013,
-            "name": "The Book of Ur"
-          },
-          {
-            "id": 1109,
-            "name": "Going, Going, Guano!"
+            "id": 530,
+            "name": "A Husband's Revenge"
           },
           {
             "id": 357,
             "name": "The Lich's Identity"
           },
           {
-            "id": 477,
-            "name": "Border Crossings"
+            "id": 97931,
+            "name": "Camping 101: First Aid"
           },
           {
-            "id": 91921,
-            "name": "Return to Quinn (Again)"
-          },
-          {
-            "id": 3098,
-            "name": "Glyphic Scroll"
-          },
-          {
-            "id": 25,
-            "name": "Stonetalon Standstill"
-          },
-          {
-            "id": 86784,
-            "name": "Sticks and Bones"
-          },
-          {
-            "id": 448,
-            "name": "Report to Hadrec"
-          },
-          {
-            "id": 97288,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 98248,
-            "name": "Shipping Label"
-          },
-          {
-            "id": 440,
-            "name": "The Engraved Ring"
-          },
-          {
-            "id": 95663,
-            "name": "Dragonmaw Rumors"
+            "id": 358,
+            "name": "Graverobbers"
           },
           {
             "id": 539,
             "name": "Battle of Hillsbrad"
           },
           {
-            "id": 6563,
-            "name": "The Essence of Aku'Mai"
+            "id": 99153,
+            "name": "The One That Got Away"
           },
           {
-            "id": 1362,
-            "name": "The Kolkar of Desolace"
+            "id": 25,
+            "name": "Stonetalon Standstill"
           },
           {
-            "id": 6564,
-            "name": "Allegiance to the Old Gods"
-          },
-          {
-            "id": 1361,
-            "name": "Regthar Deathgate"
-          },
-          {
-            "id": 1490,
-            "name": "Nara Wildmane"
-          },
-          {
-            "id": 97960,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 529,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 398,
-            "name": "WANTED: Maggot Eye"
-          },
-          {
-            "id": 79974,
-            "name": "Wet Job"
-          },
-          {
-            "id": 824,
-            "name": "Je'neu of the Earthen Ring"
-          },
-          {
-            "id": 908,
-            "name": "Amongst the Ruins"
-          },
-          {
-            "id": 959,
-            "name": "Trouble at the Docks"
-          },
-          {
-            "id": 96628,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 1358,
-            "name": "Sample for Helbrim"
-          },
-          {
-            "id": 435,
-            "name": "Escorting Erland"
-          },
-          {
-            "id": 6504,
-            "name": "The Lost Pages"
-          },
-          {
-            "id": 6561,
-            "name": "Blackfathom Villainy"
-          },
-          {
-            "id": 96608,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 449,
-            "name": "The Deathstalkers' Report"
-          },
-          {
-            "id": 96638,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 92434,
-            "name": "Blood in the Streets"
-          },
-          {
-            "id": 4542,
-            "name": "Message to Freewind Post"
-          },
-          {
-            "id": 376,
-            "name": "The Damned"
-          },
-          {
-            "id": 1160,
-            "name": "Test of Lore"
-          },
-          {
-            "id": 97971,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 96294,
-            "name": "A Darker Truth"
-          },
-          {
-            "id": 527,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 96260,
-            "name": "Stronger than Steel"
-          },
-          {
-            "id": 6921,
-            "name": "Amongst the Ruins"
-          },
-          {
-            "id": 96658,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 552,
-            "name": "Helcular's Revenge"
-          },
-          {
-            "id": 478,
-            "name": "Maps and Runes"
-          },
-          {
-            "id": 1487,
-            "name": "Deviate Eradication"
-          },
-          {
-            "id": 380,
-            "name": "Night Web's Hollow"
-          },
-          {
-            "id": 567,
-            "name": "Dangerous!"
-          },
-          {
-            "id": 8426,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 3901,
-            "name": "Rattling the Rattlecages"
-          },
-          {
-            "id": 1884,
-            "name": "Ju-Ju Heaps"
-          },
-          {
-            "id": 96984,
-            "name": "Heart of Disruption"
-          },
-          {
-            "id": 370,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 95682,
-            "name": "Open the Maw"
-          },
-          {
-            "id": 1918,
-            "name": "The Befouled Element"
-          },
-          {
-            "id": 6571,
-            "name": "Warsong Supplies"
-          },
-          {
-            "id": 6503,
-            "name": "Ashenvale Outrunners"
-          },
-          {
-            "id": 1945,
-            "name": "Laughing Sisters"
-          },
-          {
-            "id": 460,
-            "name": "Resting in Pieces"
-          },
-          {
-            "id": 6627,
-            "name": "Test of Lore"
-          },
-          {
-            "id": 555,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 98247,
-            "name": "Shipping Label"
-          },
-          {
-            "id": 1359,
-            "name": "Zinge's Delivery"
-          },
-          {
-            "id": 92421,
-            "name": "Light's Justice"
-          },
-          {
-            "id": 877,
-            "name": "The Stagnant Oasis"
-          },
-          {
-            "id": 372,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 97289,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 962,
-            "name": "Serpentbloom"
-          },
-          {
-            "id": 363,
-            "name": "Rude Awakening"
-          },
-          {
-            "id": 6441,
-            "name": "Satyr Horns"
-          },
-          {
-            "id": 880,
-            "name": "Altered Beings"
-          },
-          {
-            "id": 494,
-            "name": "Time To Strike"
-          },
-          {
-            "id": 92401,
-            "name": "A Frightened Request"
-          },
-          {
-            "id": 411,
-            "name": "The Prodigal Lich Returns"
-          },
-          {
-            "id": 524,
-            "name": "Elixir of Agony"
-          },
-          {
-            "id": 97965,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 450,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 1947,
-            "name": "Journey to the Marsh"
-          },
-          {
-            "id": 1150,
-            "name": "Test of Endurance"
-          },
-          {
-            "id": 1113,
-            "name": "Hearts of Zeal"
-          },
-          {
-            "id": 498,
-            "name": "The Rescue"
-          },
-          {
-            "id": 96897,
-            "name": "The Cult of the Damned"
-          },
-          {
-            "id": 97903,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 8429,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 97924,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 1882,
-            "name": "The Balnir Farmstead"
-          },
-          {
-            "id": 451,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 95981,
-            "name": "Watching the Roads"
-          },
-          {
-            "id": 97919,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 408,
-            "name": "The Family Crypt"
-          },
-          {
-            "id": 447,
-            "name": "A Recipe For Death"
-          },
-          {
-            "id": 97908,
-            "name": "Camping 101: Skinning"
-          },
-          {
-            "id": 5730,
-            "name": "Hidden Enemies"
+            "id": 95664,
+            "name": "Elder Knowledge"
           },
           {
             "id": 79007,
             "name": "... and that note you found"
           },
           {
-            "id": 1154,
-            "name": "Test of Lore"
+            "id": 5761,
+            "name": "Slaying the Beast"
           },
           {
-            "id": 96899,
-            "name": "Bandarion Keep"
-          },
-          {
-            "id": 360,
-            "name": "Return to the Magistrate"
-          },
-          {
-            "id": 97936,
-            "name": "Camping 101: Skinning"
+            "id": 532,
+            "name": "Battle of Hillsbrad"
           },
           {
             "id": 5722,
             "name": "Searching for the Lost Satchel"
           },
           {
-            "id": 5724,
-            "name": "Returning the Lost Satchel"
+            "id": 5482,
+            "name": "Doom Weed"
           },
           {
-            "id": 96988,
-            "name": "Source of Power"
+            "id": 3901,
+            "name": "Rattling the Rattlecages"
           },
           {
-            "id": 79980,
-            "name": "Scramble"
+            "id": 95216,
+            "name": "The New Plague"
           },
           {
-            "id": 6322,
-            "name": "Michael Garrett"
+            "id": 1490,
+            "name": "Nara Wildmane"
           },
           {
-            "id": 405,
-            "name": "The Prodigal Lich"
+            "id": 96652,
+            "name": "The Adventurer"
           },
           {
-            "id": 1014,
-            "name": "Arugal Must Die"
+            "id": 501,
+            "name": "Elixir of Pain"
           },
           {
-            "id": 96259,
-            "name": "Defending the Dead"
+            "id": 555,
+            "name": "Soothing Turtle Bisque"
           },
           {
-            "id": 429,
-            "name": "Wild Hearts"
+            "id": 97936,
+            "name": "Camping 101: Skinning"
           },
           {
-            "id": 1149,
-            "name": "Test of Faith"
+            "id": 4542,
+            "name": "Message to Freewind Post"
           },
           {
-            "id": 1881,
-            "name": "Speak with Anastasia"
+            "id": 97955,
+            "name": "Camping 101: First Aid"
           },
           {
-            "id": 492,
-            "name": "A New Plague"
+            "id": 97558,
+            "name": "Hides for the Forsaken"
           },
           {
-            "id": 95998,
+            "id": 97289,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 445,
+            "name": "Delivery to Silverpine Forest"
+          },
+          {
+            "id": 96634,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 1154,
+            "name": "Test of Lore"
+          },
+          {
+            "id": 97965,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 3301,
+            "name": "Mura Runetotem"
+          },
+          {
+            "id": 1953,
+            "name": "Return to the Marsh"
+          },
+          {
+            "id": 6323,
+            "name": "Ride to the Undercity"
+          },
+          {
+            "id": 408,
+            "name": "The Family Crypt"
+          },
+          {
+            "id": 552,
+            "name": "Helcular's Revenge"
+          },
+          {
+            "id": 498,
+            "name": "The Rescue"
+          },
+          {
+            "id": 96630,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 96638,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 6441,
+            "name": "Satyr Horns"
+          },
+          {
+            "id": 1950,
+            "name": "Get the Scoop"
+          },
+          {
+            "id": 442,
+            "name": "Assault on Fenris Isle"
+          },
+          {
+            "id": 450,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 99141,
+            "name": "Patience"
+          },
+          {
+            "id": 502,
+            "name": "Elixir of Pain"
+          },
+          {
+            "id": 674,
+            "name": "Raising Spirits"
+          },
+          {
+            "id": 375,
+            "name": "The Chill of Death"
+          },
+          {
+            "id": 8,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 909,
+            "name": "Baron Aquanis"
+          },
+          {
+            "id": 96626,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 6563,
+            "name": "The Essence of Aku'Mai"
+          },
+          {
+            "id": 1882,
+            "name": "The Balnir Farmstead"
+          },
+          {
+            "id": 374,
+            "name": "Proof of Demise"
+          },
+          {
+            "id": 93680,
+            "name": "Key to the City"
+          },
+          {
+            "id": 8429,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 96655,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 3366,
+            "name": "The Glowing Shard"
+          },
+          {
+            "id": 409,
+            "name": "Proving Allegiance"
+          },
+          {
+            "id": 381,
+            "name": "The Scarlet Crusade"
+          },
+          {
+            "id": 460,
+            "name": "Resting in Pieces"
+          },
+          {
+            "id": 461,
+            "name": "The Hidden Niche"
+          },
+          {
+            "id": 444,
+            "name": "Rot Hide Origins"
+          },
+          {
+            "id": 1949,
+            "name": "Hidden Secrets"
+          },
+          {
+            "id": 1160,
+            "name": "Test of Lore"
+          },
+          {
+            "id": 8368,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 533,
+            "name": "Infiltration"
+          },
+          {
+            "id": 380,
+            "name": "Night Web's Hollow"
+          },
+          {
+            "id": 95697,
+            "name": "Changing Tastes"
+          },
+          {
+            "id": 6627,
+            "name": "Test of Lore"
+          },
+          {
+            "id": 96607,
             "name": "The Great Outdoors"
+          },
+          {
+            "id": 8428,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 865,
+            "name": "Raptor Horns"
+          },
+          {
+            "id": 1152,
+            "name": "Test of Lore"
+          },
+          {
+            "id": 382,
+            "name": "The Red Messenger"
+          },
+          {
+            "id": 361,
+            "name": "A Letter Undelivered"
+          },
+          {
+            "id": 96606,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 95682,
+            "name": "Open the Maw"
+          },
+          {
+            "id": 527,
+            "name": "Battle of Hillsbrad"
+          },
+          {
+            "id": 451,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 365,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 97290,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 370,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 675,
+            "name": "Raising Spirits"
+          },
+          {
+            "id": 493,
+            "name": "Journey to Hillsbrad Foothills"
+          },
+          {
+            "id": 359,
+            "name": "Forsaken Duties"
+          },
+          {
+            "id": 672,
+            "name": "Raising Spirits"
+          },
+          {
+            "id": 556,
+            "name": "Stone Tokens"
+          },
+          {
+            "id": 96895,
+            "name": "The Argent Emissary"
+          },
+          {
+            "id": 95663,
+            "name": "Dragonmaw Rumors"
+          },
+          {
+            "id": 91921,
+            "name": "Return to Quinn (Again)"
+          },
+          {
+            "id": 364,
+            "name": "The Mindless Ones"
+          },
+          {
+            "id": 832,
+            "name": "Burning Shadows"
+          },
+          {
+            "id": 1961,
+            "name": "Gathering Materials"
+          },
+          {
+            "id": 557,
+            "name": "Bracers of Binding"
+          },
+          {
+            "id": 430,
+            "name": "Return to Quinn"
+          },
+          {
+            "id": 478,
+            "name": "Maps and Runes"
+          },
+          {
+            "id": 97903,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96646,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96898,
+            "name": "Remnants of War"
           },
           {
             "id": 96605,
@@ -8867,195 +8563,251 @@
             "name": "Eagle's Fist"
           },
           {
-            "id": 5729,
-            "name": "Hidden Enemies"
+            "id": 1952,
+            "name": "Mage's Wand"
           },
           {
-            "id": 1943,
-            "name": "Speak with Deino"
+            "id": 1102,
+            "name": "A Vengeful Fate"
           },
           {
-            "id": 443,
-            "name": "Rot Hide Ichor"
-          },
-          {
-            "id": 383,
-            "name": "Vital Intelligence"
-          },
-          {
-            "id": 546,
-            "name": "Souvenirs of Death"
-          },
-          {
-            "id": 381,
-            "name": "The Scarlet Crusade"
-          },
-          {
-            "id": 549,
-            "name": "WANTED: Syndicate Personnel"
-          },
-          {
-            "id": 509,
-            "name": "Elixir of Agony"
-          },
-          {
-            "id": 6565,
-            "name": "Allegiance to the Old Gods"
-          },
-          {
-            "id": 374,
-            "name": "Proof of Demise"
-          },
-          {
-            "id": 96896,
-            "name": "A Righteous Cause"
-          },
-          {
-            "id": 98094,
-            "name": "Scout Support"
-          },
-          {
-            "id": 909,
-            "name": "Baron Aquanis"
-          },
-          {
-            "id": 361,
-            "name": "A Letter Undelivered"
-          },
-          {
-            "id": 1221,
-            "name": "Blueleaf Tubers"
-          },
-          {
-            "id": 96241,
-            "name": "Talkin' bout Toxins, Mon"
-          },
-          {
-            "id": 96987,
-            "name": "Opportunistic Education"
-          },
-          {
-            "id": 1151,
-            "name": "Test of Strength"
-          },
-          {
-            "id": 97290,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 96895,
-            "name": "The Argent Emissary"
-          },
-          {
-            "id": 8428,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 98823,
-            "name": "Earthen Echo"
-          },
-          {
-            "id": 6324,
-            "name": "Return to Podrig"
-          },
-          {
-            "id": 93680,
-            "name": "Key to the City"
-          },
-          {
-            "id": 91920,
-            "name": "Wild Eyes"
-          },
-          {
-            "id": 914,
-            "name": "Leaders of the Fang"
-          },
-          {
-            "id": 95883,
-            "name": "The Tortured Soul"
-          },
-          {
-            "id": 3221,
-            "name": "Speak with Renferrel"
-          },
-          {
-            "id": 499,
-            "name": "Elixir of Suffering"
-          },
-          {
-            "id": 99142,
-            "name": "Tomb Weed"
-          },
-          {
-            "id": 445,
-            "name": "Delivery to Silverpine Forest"
-          },
-          {
-            "id": 365,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 97985,
-            "name": "Thundering Hearts"
-          },
-          {
-            "id": 98095,
-            "name": "Valuable Vantages"
-          },
-          {
-            "id": 430,
-            "name": "Return to Quinn"
-          },
-          {
-            "id": 95314,
-            "name": "That Shadowvale Green Elixir"
-          },
-          {
-            "id": 366,
-            "name": "Return the Book"
+            "id": 1159,
+            "name": "Test of Lore"
           },
           {
             "id": 479,
             "name": "Ambermill Investigations"
           },
           {
-            "id": 96634,
-            "name": "Camping 101: Cooking"
+            "id": 1960,
+            "name": "Investigate the Alchemist Shop"
+          },
+          {
+            "id": 1944,
+            "name": "Waters of Xavian"
+          },
+          {
+            "id": 1098,
+            "name": "Deathstalkers in Shadowfang"
+          },
+          {
+            "id": 79192,
+            "name": "Stepping Stones"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 1361,
+            "name": "Regthar Deathgate"
+          },
+          {
+            "id": 96656,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 363,
+            "name": "Rude Awakening"
+          },
+          {
+            "id": 481,
+            "name": "Dalar's Analysis"
+          },
+          {
+            "id": 95981,
+            "name": "Watching the Roads"
+          },
+          {
+            "id": 1951,
+            "name": "Rituals of Power"
+          },
+          {
+            "id": 86784,
+            "name": "Sticks and Bones"
+          },
+          {
+            "id": 440,
+            "name": "The Engraved Ring"
+          },
+          {
+            "id": 96608,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 3902,
+            "name": "Scavenging Deathknell"
+          },
+          {
+            "id": 96988,
+            "name": "Source of Power"
+          },
+          {
+            "id": 97291,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 360,
+            "name": "Return to the Magistrate"
+          },
+          {
+            "id": 1359,
+            "name": "Zinge's Delivery"
+          },
+          {
+            "id": 97924,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 1149,
+            "name": "Test of Faith"
+          },
+          {
+            "id": 429,
+            "name": "Wild Hearts"
+          },
+          {
+            "id": 383,
+            "name": "Vital Intelligence"
+          },
+          {
+            "id": 6628,
+            "name": "Test of Lore"
+          },
+          {
+            "id": 99134,
+            "name": "Discipline"
+          },
+          {
+            "id": 95883,
+            "name": "The Tortured Soul"
+          },
+          {
+            "id": 96261,
+            "name": "The Broodmother"
+          },
+          {
+            "id": 438,
+            "name": "The Decrepit Ferry"
+          },
+          {
+            "id": 368,
+            "name": "A New Plague"
+          },
+          {
+            "id": 97960,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 517,
+            "name": "Elixir of Agony"
+          },
+          {
+            "id": 1150,
+            "name": "Test of Endurance"
+          },
+          {
+            "id": 96897,
+            "name": "The Cult of the Damned"
+          },
+          {
+            "id": 1947,
+            "name": "Journey to the Marsh"
           },
           {
             "id": 96101,
             "name": "The Great Outdoors"
           },
           {
-            "id": 355,
-            "name": "Speak with Sevren"
+            "id": 6321,
+            "name": "Supplying the Sepulcher"
           },
           {
-            "id": 96629,
-            "name": "Camping 101: Cooking"
+            "id": 516,
+            "name": "Beren's Peril"
           },
           {
-            "id": 96630,
-            "name": "The Adventurer"
+            "id": 494,
+            "name": "Time To Strike"
           },
           {
-            "id": 426,
-            "name": "The Mills Overrun"
+            "id": 1113,
+            "name": "Hearts of Zeal"
           },
           {
-            "id": 496,
-            "name": "Elixir of Suffering"
+            "id": 1962,
+            "name": "Spellfire Robes"
           },
           {
-            "id": 461,
-            "name": "The Hidden Niche"
+            "id": 1358,
+            "name": "Sample for Helbrim"
           },
           {
-            "id": 422,
-            "name": "Arugal's Folly"
+            "id": 1945,
+            "name": "Laughing Sisters"
           },
           {
-            "id": 368,
+            "id": 92421,
+            "name": "Light's Justice"
+          },
+          {
+            "id": 356,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 544,
+            "name": "Prison Break In"
+          },
+          {
+            "id": 405,
+            "name": "The Prodigal Lich"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 97971,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 529,
+            "name": "Battle of Hillsbrad"
+          },
+          {
+            "id": 98299,
+            "name": "Stop the Spread"
+          },
+          {
+            "id": 3369,
+            "name": "In Nightmares"
+          },
+          {
+            "id": 97292,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 6504,
+            "name": "The Lost Pages"
+          },
+          {
+            "id": 962,
+            "name": "Serpentbloom"
+          },
+          {
+            "id": 79974,
+            "name": "Wet Job"
+          },
+          {
+            "id": 5726,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 908,
+            "name": "Amongst the Ruins"
+          },
+          {
+            "id": 369,
             "name": "A New Plague"
           },
           {
@@ -9063,179 +8815,559 @@
             "name": "Humbert's Sword"
           },
           {
-            "id": 1949,
-            "name": "Hidden Secrets"
-          },
-          {
-            "id": 482,
-            "name": "Dalaran's Intentions"
-          },
-          {
-            "id": 438,
-            "name": "The Decrepit Ferry"
-          },
-          {
-            "id": 79976,
-            "name": "This Must Be The Place"
-          },
-          {
-            "id": 1489,
-            "name": "Hamuul Runetotem"
-          },
-          {
-            "id": 99134,
-            "name": "Discipline"
-          },
-          {
-            "id": 96659,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 870,
-            "name": "The Forgotten Pools"
-          },
-          {
-            "id": 375,
-            "name": "The Chill of Death"
-          },
-          {
-            "id": 493,
-            "name": "Journey to Hillsbrad Foothills"
-          },
-          {
-            "id": 96661,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 8430,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 501,
-            "name": "Elixir of Pain"
-          },
-          {
-            "id": 8427,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 655,
-            "name": "Hammerfall"
-          },
-          {
-            "id": 95884,
-            "name": "The Offering Stone"
-          },
-          {
-            "id": 444,
-            "name": "Rot Hide Origins"
-          },
-          {
-            "id": 99152,
-            "name": "As Above, So Below"
-          },
-          {
-            "id": 533,
-            "name": "Infiltration"
-          },
-          {
-            "id": 97291,
-            "name": "Unending Torment"
-          },
-          {
-            "id": 442,
-            "name": "Assault on Fenris Isle"
-          },
-          {
-            "id": 3902,
-            "name": "Scavenging Deathknell"
-          },
-          {
-            "id": 423,
-            "name": "Arugal's Folly"
-          },
-          {
-            "id": 1962,
-            "name": "Spellfire Robes"
-          },
-          {
-            "id": 3301,
-            "name": "Mura Runetotem"
-          },
-          {
-            "id": 832,
-            "name": "Burning Shadows"
-          },
-          {
-            "id": 1152,
-            "name": "Test of Lore"
-          },
-          {
-            "id": 1946,
-            "name": "Nether-lace Garment"
-          },
-          {
-            "id": 425,
-            "name": "Ivar the Foul"
-          },
-          {
-            "id": 359,
-            "name": "Forsaken Duties"
-          },
-          {
-            "id": 369,
-            "name": "A New Plague"
-          },
-          {
-            "id": 865,
-            "name": "Raptor Horns"
-          },
-          {
-            "id": 5761,
-            "name": "Slaying the Beast"
-          },
-          {
-            "id": 424,
-            "name": "Arugal's Folly"
-          },
-          {
-            "id": 541,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 439,
-            "name": "Rot Hide Clues"
-          },
-          {
-            "id": 517,
-            "name": "Elixir of Agony"
-          },
-          {
-            "id": 1159,
-            "name": "Test of Lore"
-          },
-          {
-            "id": 95664,
-            "name": "Elder Knowledge"
-          },
-          {
-            "id": 96607,
-            "name": "The Great Outdoors"
+            "id": 477,
+            "name": "Border Crossings"
           },
           {
             "id": 6981,
             "name": "The Glowing Shard"
           },
           {
+            "id": 97949,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 411,
+            "name": "The Prodigal Lich Returns"
+          },
+          {
+            "id": 91920,
+            "name": "Wild Eyes"
+          },
+          {
+            "id": 428,
+            "name": "Lost Deathstalkers"
+          },
+          {
+            "id": 959,
+            "name": "Trouble at the Docks"
+          },
+          {
+            "id": 6503,
+            "name": "Ashenvale Outrunners"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun"
+          },
+          {
+            "id": 376,
+            "name": "The Damned"
+          },
+          {
+            "id": 480,
+            "name": "The Weaver"
+          },
+          {
+            "id": 98094,
+            "name": "Scout Support"
+          },
+          {
+            "id": 446,
+            "name": "Thule Ravenclaw"
+          },
+          {
+            "id": 96661,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 97539,
+            "name": "Silky Sutures"
+          },
+          {
+            "id": 95998,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 1489,
+            "name": "Hamuul Runetotem"
+          },
+          {
+            "id": 6571,
+            "name": "Warsong Supplies"
+          },
+          {
+            "id": 443,
+            "name": "Rot Hide Ichor"
+          },
+          {
+            "id": 96259,
+            "name": "Defending the Dead"
+          },
+          {
+            "id": 1491,
+            "name": "Smart Drinks"
+          },
+          {
+            "id": 1486,
+            "name": "Deviate Hides"
+          },
+          {
+            "id": 96604,
+            "name": "The Great Outdoors"
+          },
+          {
             "id": 98298,
             "name": "Arugal's Folly"
           },
           {
-            "id": 99153,
-            "name": "The One That Got Away"
+            "id": 98247,
+            "name": "Shipping Label"
           },
           {
-            "id": 5726,
+            "id": 97942,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 677,
+            "name": "Call to Arms"
+          },
+          {
+            "id": 8427,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 491,
+            "name": "Wand to Bethor"
+          },
+          {
+            "id": 1946,
+            "name": "Nether-lace Garment"
+          },
+          {
+            "id": 97288,
+            "name": "Unending Torment"
+          },
+          {
+            "id": 96628,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 496,
+            "name": "Elixir of Suffering"
+          },
+          {
+            "id": 6921,
+            "name": "Amongst the Ruins"
+          },
+          {
+            "id": 546,
+            "name": "Souvenirs of Death"
+          },
+          {
+            "id": 545,
+            "name": "Dalaran Patrols"
+          },
+          {
+            "id": 824,
+            "name": "Je'neu of the Earthen Ring"
+          },
+          {
+            "id": 1013,
+            "name": "The Book of Ur"
+          },
+          {
+            "id": 398,
+            "name": "WANTED: Maggot Eye"
+          },
+          {
+            "id": 6395,
+            "name": "Marla's Last Wish"
+          },
+          {
+            "id": 92458,
+            "name": "Heart of Disruption"
+          },
+          {
+            "id": 96056,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 427,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 95884,
+            "name": "The Offering Stone"
+          },
+          {
+            "id": 425,
+            "name": "Ivar the Foul"
+          },
+          {
+            "id": 96241,
+            "name": "Talkin' bout Toxins, Mon"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label"
+          },
+          {
+            "id": 97908,
+            "name": "Camping 101: Skinning"
+          },
+          {
+            "id": 79980,
+            "name": "Scramble"
+          },
+          {
+            "id": 449,
+            "name": "The Deathstalkers' Report"
+          },
+          {
+            "id": 96899,
+            "name": "Bandarion Keep"
+          },
+          {
+            "id": 421,
+            "name": "Prove Your Worth"
+          },
+          {
+            "id": 7321,
+            "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 492,
+            "name": "A New Plague"
+          },
+          {
+            "id": 8426,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 549,
+            "name": "WANTED: Syndicate Personnel"
+          },
+          {
+            "id": 448,
+            "name": "Report to Hadrec"
+          },
+          {
+            "id": 99152,
+            "name": "As Above, So Below"
+          },
+          {
+            "id": 1948,
+            "name": "Items of Power"
+          },
+          {
+            "id": 98823,
+            "name": "Earthen Echo"
+          },
+          {
+            "id": 513,
+            "name": "Elixir of Agony"
+          },
+          {
+            "id": 96986,
+            "name": "The Grave Knight"
+          },
+          {
+            "id": 95314,
+            "name": "That Shadowvale Green Elixir"
+          },
+          {
+            "id": 99,
+            "name": "Arugal's Folly"
+          },
+          {
+            "id": 366,
+            "name": "Return the Book"
+          },
+          {
+            "id": 1918,
+            "name": "The Befouled Element"
+          },
+          {
+            "id": 1943,
+            "name": "Speak with Deino"
+          },
+          {
+            "id": 3098,
+            "name": "Glyphic Scroll"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 1014,
+            "name": "Arugal Must Die"
+          },
+          {
+            "id": 96627,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 355,
+            "name": "Speak with Sevren"
+          },
+          {
+            "id": 97891,
+            "name": "Prompt Potion Runner"
+          },
+          {
+            "id": 92434,
+            "name": "Blood in the Streets"
+          },
+          {
+            "id": 97985,
+            "name": "Thundering Hearts"
+          },
+          {
+            "id": 1881,
+            "name": "Speak with Anastasia"
+          },
+          {
+            "id": 6522,
+            "name": "An Unholy Alliance"
+          },
+          {
+            "id": 914,
+            "name": "Leaders of the Fang"
+          },
+          {
+            "id": 482,
+            "name": "Dalaran's Intentions"
+          },
+          {
+            "id": 1221,
+            "name": "Blueleaf Tubers"
+          },
+          {
+            "id": 98545,
+            "name": "Leonid's Letter"
+          },
+          {
+            "id": 524,
+            "name": "Elixir of Agony"
+          },
+          {
+            "id": 1362,
+            "name": "The Kolkar of Desolace"
+          },
+          {
+            "id": 6922,
+            "name": "Baron Aquanis"
+          },
+          {
+            "id": 5723,
+            "name": "Testing an Enemy's Strength"
+          },
+          {
+            "id": 541,
+            "name": "Battle of Hillsbrad"
+          },
+          {
+            "id": 499,
+            "name": "Elixir of Suffering"
+          },
+          {
+            "id": 447,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 1144,
+            "name": "Willix the Importer"
+          },
+          {
+            "id": 515,
+            "name": "Elixir of Agony"
+          },
+          {
+            "id": 567,
+            "name": "Dangerous!"
+          },
+          {
+            "id": 8430,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 98389,
+            "name": "A Light in the Darkness"
+          },
+          {
+            "id": 1487,
+            "name": "Deviate Eradication"
+          },
+          {
+            "id": 423,
+            "name": "Arugal's Folly"
+          },
+          {
+            "id": 362,
+            "name": "The Haunted Mills"
+          },
+          {
+            "id": 96984,
+            "name": "Heart of Disruption"
+          },
+          {
+            "id": 1151,
+            "name": "Test of Strength"
+          },
+          {
+            "id": 5725,
+            "name": "The Power to Destroy..."
+          },
+          {
+            "id": 435,
+            "name": "Escorting Erland"
+          },
+          {
+            "id": 98095,
+            "name": "Valuable Vantages"
+          },
+          {
+            "id": 404,
+            "name": "A Putrid Task"
+          },
+          {
+            "id": 528,
+            "name": "Battle of Hillsbrad"
+          },
+          {
+            "id": 870,
+            "name": "The Forgotten Pools"
+          },
+          {
+            "id": 439,
+            "name": "Rot Hide Clues"
+          },
+          {
+            "id": 367,
+            "name": "A New Plague"
+          },
+          {
+            "id": 99142,
+            "name": "Tomb Weed"
+          },
+          {
+            "id": 452,
+            "name": "Pyrewood Ambush"
+          },
+          {
+            "id": 880,
+            "name": "Altered Beings"
+          },
+          {
+            "id": 6324,
+            "name": "Return to Podrig"
+          },
+          {
+            "id": 96260,
+            "name": "Stronger than Steel"
+          },
+          {
+            "id": 79976,
+            "name": "This Must Be The Place"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family"
+          },
+          {
+            "id": 1109,
+            "name": "Going, Going, Guano!"
+          },
+          {
+            "id": 655,
+            "name": "Hammerfall"
+          },
+          {
+            "id": 509,
+            "name": "Elixir of Agony"
+          },
+          {
+            "id": 3221,
+            "name": "Speak with Renferrel"
+          },
+          {
+            "id": 5724,
+            "name": "Returning the Lost Satchel"
+          },
+          {
+            "id": 437,
+            "name": "The Dead Fields"
+          },
+          {
+            "id": 6561,
+            "name": "Blackfathom Villainy"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 96294,
+            "name": "A Darker Truth"
+          },
+          {
+            "id": 6565,
+            "name": "Allegiance to the Old Gods"
+          },
+          {
+            "id": 96987,
+            "name": "Opportunistic Education"
+          },
+          {
+            "id": 96629,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 95328,
+            "name": "Whispering Horror Residue"
+          },
+          {
+            "id": 92401,
+            "name": "A Frightened Request"
+          },
+          {
+            "id": 6322,
+            "name": "Michael Garrett"
+          },
+          {
+            "id": 5730,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 96896,
+            "name": "A Righteous Cause"
+          },
+          {
+            "id": 5727,
+            "name": "Hidden Enemies"
+          },
+          {
+            "id": 96658,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 6564,
+            "name": "Allegiance to the Old Gods"
+          },
+          {
+            "id": 96659,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 92422,
+            "name": "The Wrath of Rath'mael"
+          },
+          {
+            "id": 407,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 550,
+            "name": "Battle of Hillsbrad"
+          },
+          {
+            "id": 422,
+            "name": "Arugal's Folly"
+          },
+          {
+            "id": 5729,
             "name": "Hidden Enemies"
           },
           {
@@ -9243,40 +9375,12 @@
             "name": "Hidden Enemies"
           },
           {
-            "id": 1944,
-            "name": "Waters of Xavian"
+            "id": 424,
+            "name": "Arugal's Folly"
           },
           {
-            "id": 528,
-            "name": "Battle of Hillsbrad"
-          },
-          {
-            "id": 8368,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 404,
-            "name": "A Putrid Task"
-          },
-          {
-            "id": 6522,
-            "name": "An Unholy Alliance"
-          },
-          {
-            "id": 362,
-            "name": "The Haunted Mills"
-          },
-          {
-            "id": 556,
-            "name": "Stone Tokens"
-          },
-          {
-            "id": 6922,
-            "name": "Baron Aquanis"
-          },
-          {
-            "id": 437,
-            "name": "The Dead Fields"
+            "id": 441,
+            "name": "Raleigh and the Undercity"
           }
         ],
         "history": [
@@ -10794,6 +10898,46 @@
             "id": 1160,
             "name": "Test of Lore",
             "firstSeen": "2026-12-01T06:40:41.845Z"
+          },
+          {
+            "id": 1953,
+            "name": "Return to the Marsh",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 674,
+            "name": "Raising Spirits",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 675,
+            "name": "Raising Spirits",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 672,
+            "name": "Raising Spirits",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 1952,
+            "name": "Mage's Wand",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 1951,
+            "name": "Rituals of Power",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 97539,
+            "name": "Silky Sutures",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 1948,
+            "name": "Items of Power",
+            "firstSeen": "2026-12-02T05:06:40.642Z"
           }
         ]
       }
@@ -10801,7 +10945,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -10846,8 +10990,8 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 20.77,
-        "levelsPerDay": 0.63
+        "daysTracked": 20.94,
+        "levelsPerDay": 0.62
       },
       "snapshots": [
         {
@@ -11015,7 +11159,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -11075,7 +11219,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
             "id": 481,
@@ -12849,7 +12993,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -12894,7 +13038,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 19.08,
+        "daysTracked": 19.26,
         "levelsPerDay": 0.73
       },
       "snapshots": [
@@ -13171,7 +13315,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -13231,7 +13375,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
             "id": 94668,
@@ -21503,7 +21647,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-02T00:51:23.486Z",
+      "lastSeen": "2026-12-02T05:06:40.642Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -21511,7 +21655,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-01T00:36:31Z",
+        "lastUpdated": "2026-12-02T00:54:35Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -21548,7 +21692,7 @@
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 15.76,
+        "daysTracked": 15.93,
         "levelsPerDay": 0.19
       },
       "snapshots": [
@@ -21753,136 +21897,12 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-02T00:51:23.486Z",
+      "lastChecked": "2026-12-02T05:06:40.642Z",
       "questLog": {
-        "updatedAt": "2026-12-02T00:51:23.486Z",
+        "updatedAt": "2026-12-02T05:06:40.642Z",
         "completed": [
           {
-            "id": 97891,
-            "name": "Prompt Potion Runner"
-          },
-          {
-            "id": 382,
-            "name": "The Red Messenger"
-          },
-          {
-            "id": 98389,
-            "name": "A Light in the Darkness"
-          },
-          {
-            "id": 96652,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 98284,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 367,
-            "name": "A New Plague"
-          },
-          {
-            "id": 96626,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96047,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 96656,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 96627,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 5482,
-            "name": "Doom Weed"
-          },
-          {
-            "id": 97931,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 409,
-            "name": "Proving Allegiance"
-          },
-          {
-            "id": 356,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 354,
-            "name": "Deaths in the Family"
-          },
-          {
-            "id": 96646,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 97942,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 99156,
-            "name": "Rear Guard Patrol"
-          },
-          {
-            "id": 96655,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 358,
-            "name": "Graverobbers"
-          },
-          {
-            "id": 8,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 6395,
-            "name": "Marla's Last Wish"
-          },
-          {
-            "id": 97955,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 364,
-            "name": "The Mindless Ones"
-          },
-          {
-            "id": 427,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 407,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 97558,
-            "name": "Hides for the Forsaken"
-          },
-          {
-            "id": 97961,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 96604,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 99141,
-            "name": "Patience"
-          },
-          {
-            "id": 96898,
-            "name": "Remnants of War"
-          },
-          {
-            "id": 371,
+            "id": 372,
             "name": "At War With The Scarlet Crusade"
           },
           {
@@ -21890,31 +21910,195 @@
             "name": "Gordo's Task"
           },
           {
-            "id": 96606,
-            "name": "The Great Outdoors"
-          },
-          {
             "id": 357,
             "name": "The Lich's Identity"
           },
           {
-            "id": 86784,
-            "name": "Sticks and Bones"
+            "id": 97961,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97931,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 358,
+            "name": "Graverobbers"
+          },
+          {
+            "id": 98284,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 5482,
+            "name": "Doom Weed"
+          },
+          {
+            "id": 3901,
+            "name": "Rattling the Rattlecages"
+          },
+          {
+            "id": 96652,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 97953,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 97950,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 97901,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 96059,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 97955,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 97558,
+            "name": "Hides for the Forsaken"
+          },
+          {
+            "id": 96634,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 97965,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96630,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 96102,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 96638,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 99141,
+            "name": "Patience"
+          },
+          {
+            "id": 375,
+            "name": "The Chill of Death"
+          },
+          {
+            "id": 8,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 96626,
+            "name": "Camping 101: Cooking"
           },
           {
             "id": 5650,
             "name": "Garments of Darkness"
           },
           {
-            "id": 398,
-            "name": "WANTED: Maggot Eye"
+            "id": 374,
+            "name": "Proof of Demise"
           },
           {
-            "id": 96628,
-            "name": "The Adventurer"
+            "id": 96655,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 409,
+            "name": "Proving Allegiance"
+          },
+          {
+            "id": 381,
+            "name": "The Scarlet Crusade"
+          },
+          {
+            "id": 380,
+            "name": "Night Web's Hollow"
+          },
+          {
+            "id": 96607,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 382,
+            "name": "The Red Messenger"
+          },
+          {
+            "id": 96606,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 365,
+            "name": "Fields of Grief"
           },
           {
             "id": 97917,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 370,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 359,
+            "name": "Forsaken Duties"
+          },
+          {
+            "id": 96895,
+            "name": "The Argent Emissary"
+          },
+          {
+            "id": 364,
+            "name": "The Mindless Ones"
+          },
+          {
+            "id": 97903,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96646,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96898,
+            "name": "Remnants of War"
+          },
+          {
+            "id": 96605,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97973,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 99156,
+            "name": "Rear Guard Patrol"
+          },
+          {
+            "id": 96656,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 363,
+            "name": "Rude Awakening"
+          },
+          {
+            "id": 86784,
+            "name": "Sticks and Bones"
+          },
+          {
+            "id": 97929,
             "name": "Camping 101: Enchanting"
           },
           {
@@ -21922,236 +22106,196 @@
             "name": "The Great Outdoors"
           },
           {
-            "id": 590,
-            "name": "A Rogue's Deal"
-          },
-          {
-            "id": 96638,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 376,
-            "name": "The Damned"
-          },
-          {
-            "id": 96658,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 380,
-            "name": "Night Web's Hollow"
-          },
-          {
-            "id": 97925,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 3901,
-            "name": "Rattling the Rattlecages"
-          },
-          {
-            "id": 370,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 96102,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 372,
-            "name": "At War With The Scarlet Crusade"
-          },
-          {
-            "id": 97973,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 363,
-            "name": "Rude Awakening"
-          },
-          {
-            "id": 411,
-            "name": "The Prodigal Lich Returns"
-          },
-          {
-            "id": 97965,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 96897,
-            "name": "The Cult of the Damned"
-          },
-          {
-            "id": 97903,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 3097,
-            "name": "Hallowed Scroll"
-          },
-          {
-            "id": 97937,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 97919,
-            "name": "Camping 101: First Aid"
+            "id": 3902,
+            "name": "Scavenging Deathknell"
           },
           {
             "id": 360,
             "name": "Return to the Magistrate"
           },
           {
-            "id": 405,
-            "name": "The Prodigal Lich"
-          },
-          {
-            "id": 492,
-            "name": "A New Plague"
-          },
-          {
-            "id": 5651,
-            "name": "In Favor of Darkness"
-          },
-          {
-            "id": 95998,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 96605,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 97901,
-            "name": "Camping 101: Enchanting"
-          },
-          {
             "id": 383,
             "name": "Vital Intelligence"
-          },
-          {
-            "id": 381,
-            "name": "The Scarlet Crusade"
-          },
-          {
-            "id": 374,
-            "name": "Proof of Demise"
-          },
-          {
-            "id": 96895,
-            "name": "The Argent Emissary"
-          },
-          {
-            "id": 96057,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 97972,
-            "name": "Camping 101: Tailoring"
-          },
-          {
-            "id": 99142,
-            "name": "Tomb Weed"
-          },
-          {
-            "id": 97953,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 365,
-            "name": "Fields of Grief"
-          },
-          {
-            "id": 97929,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 366,
-            "name": "Return the Book"
-          },
-          {
-            "id": 96634,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96101,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 355,
-            "name": "Speak with Sevren"
-          },
-          {
-            "id": 96629,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96630,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 426,
-            "name": "The Mills Overrun"
-          },
-          {
-            "id": 97940,
-            "name": "Camping 101: Enchanting"
-          },
-          {
-            "id": 368,
-            "name": "A New Plague"
           },
           {
             "id": 99134,
             "name": "Discipline"
           },
           {
-            "id": 96659,
-            "name": "The Adventurer"
+            "id": 368,
+            "name": "A New Plague"
           },
           {
-            "id": 375,
-            "name": "The Chill of Death"
+            "id": 96897,
+            "name": "The Cult of the Damned"
           },
           {
-            "id": 96661,
-            "name": "Camping 101: Cooking"
+            "id": 96101,
+            "name": "The Great Outdoors"
           },
           {
-            "id": 96059,
-            "name": "Camping 101: Enchanting"
+            "id": 97925,
+            "name": "Camping 101: Tailoring"
           },
           {
-            "id": 3902,
-            "name": "Scavenging Deathknell"
+            "id": 356,
+            "name": "Rear Guard Patrol"
           },
           {
-            "id": 359,
-            "name": "Forsaken Duties"
+            "id": 405,
+            "name": "The Prodigal Lich"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid"
           },
           {
             "id": 369,
             "name": "A New Plague"
           },
           {
-            "id": 96607,
+            "id": 411,
+            "name": "The Prodigal Lich Returns"
+          },
+          {
+            "id": 426,
+            "name": "The Mills Overrun"
+          },
+          {
+            "id": 376,
+            "name": "The Damned"
+          },
+          {
+            "id": 96661,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 95998,
             "name": "The Great Outdoors"
           },
           {
-            "id": 97950,
+            "id": 96604,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97942,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96628,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 398,
+            "name": "WANTED: Maggot Eye"
+          },
+          {
+            "id": 6395,
+            "name": "Marla's Last Wish"
+          },
+          {
+            "id": 5651,
+            "name": "In Favor of Darkness"
+          },
+          {
+            "id": 427,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 97937,
             "name": "Camping 101: Tailoring"
           },
           {
-            "id": 404,
-            "name": "A Putrid Task"
+            "id": 492,
+            "name": "A New Plague"
+          },
+          {
+            "id": 366,
+            "name": "Return the Book"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96627,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 98286,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 355,
+            "name": "Speak with Sevren"
+          },
+          {
+            "id": 97891,
+            "name": "Prompt Potion Runner"
+          },
+          {
+            "id": 97940,
+            "name": "Camping 101: Enchanting"
+          },
+          {
+            "id": 98389,
+            "name": "A Light in the Darkness"
           },
           {
             "id": 362,
             "name": "The Haunted Mills"
           },
           {
-            "id": 98286,
-            "name": "Camping 101: Enchanting"
+            "id": 404,
+            "name": "A Putrid Task"
+          },
+          {
+            "id": 367,
+            "name": "A New Plague"
+          },
+          {
+            "id": 99142,
+            "name": "Tomb Weed"
+          },
+          {
+            "id": 97972,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 354,
+            "name": "Deaths in the Family"
+          },
+          {
+            "id": 371,
+            "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 96057,
+            "name": "Camping 101: Tailoring"
+          },
+          {
+            "id": 96629,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 590,
+            "name": "A Rogue's Deal"
+          },
+          {
+            "id": 96658,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 96659,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 407,
+            "name": "Fields of Grief"
+          },
+          {
+            "id": 3097,
+            "name": "Hallowed Scroll"
           }
         ],
         "history": [
