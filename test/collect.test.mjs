@@ -193,3 +193,24 @@ test('colour slots survive removing a character, and unwatched history is kept',
     ['Two X', 1, true],
   ]);
 });
+
+test('refreshes a legacy render once for SD mode and retries failures at the same level', async () => {
+  const options = { entries, sleep, fetchImpl: site(() => page(character(10))).fetchImpl };
+  const legacy = await collect({ ...options, captureGear: async () => 'legacy.png' });
+  const failed = await collect({
+    ...options, previous: legacy.data, gearRenderMode: 'sd',
+    captureGear: async () => { throw new Error('SD not ready'); },
+  });
+  assert.equal(failed.capturesFailed, 1);
+  assert.equal(failed.data.characters[0].gearCaptures.length, 1);
+  const refreshed = await collect({
+    ...options, previous: failed.data, gearRenderMode: 'sd',
+    captureGear: async () => 'sd.png',
+  });
+  assert.equal(refreshed.data.characters[0].gearCaptures.at(-1).renderMode, 'sd');
+  const unchanged = await collect({
+    ...options, previous: refreshed.data, gearRenderMode: 'sd',
+    captureGear: async () => { assert.fail('SD at this level was already captured'); },
+  });
+  assert.equal(unchanged.data.characters[0].gearCaptures.length, 2);
+});

@@ -11,10 +11,19 @@ export function capturePath(character, now) {
 }
 
 export async function capturePage(page, character) {
+  await page.addInitScript(() => {
+    window.localStorage.setItem('wow-character-render-quality', 'sd');
+  });
   const response = await page.goto(character.url, { waitUntil: 'domcontentloaded', timeout: 60_000 });
   if (!response?.ok()) throw new Error(`Armory returned HTTP ${response?.status() ?? 'unknown'}.`);
   await page.locator('.CharacterHeader').waitFor({ timeout: 60_000 });
   await page.locator('.CharacterProfile-gear--bottom').waitFor({ timeout: 60_000 });
+  const quality = page.getByRole('switch', { name: 'Character render quality' });
+  await quality.waitFor({ timeout: 60_000 });
+  if (await quality.getAttribute('aria-checked') === 'true') await quality.click();
+  await page.waitForFunction(() =>
+    document.querySelector('.SummaryCharacter-qualityToggle')?.getAttribute('aria-checked') === 'false',
+  null, { timeout: 60_000 });
   const renderedLevel = await page.evaluate(() => window.characterProfileInitialState?.character?.level);
   if (renderedLevel !== character.profile.level) throw new Error('Armory level changed between lookup and capture.');
   await page.locator('.SummaryCharacter .Spinner').waitFor({ state: 'hidden', timeout: 60_000 });
