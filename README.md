@@ -79,3 +79,8 @@ lua scripts/build-quest-catalog.lua /path/to/QuestieDB | gzip -n > site/data/que
 The Pages workflow and `npm run preview` unpack the catalog into JSON before serving it. Objectives and zone information load from that file. Full dialog
 is supplemented by TheWoWDB where available. Coverage varies by quest and
 zone pins mark the general zone.
+
+New gear captures save full armory screenshots in both SD and HD. The Gear history
+dialog defaults to SD and offers an SD/HD toggle for paired captures. Existing
+images remain in history with their original filenames. The first collection
+after this update adds a new pair at each watched character’s current level.

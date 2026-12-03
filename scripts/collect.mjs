@@ -252,8 +252,9 @@ export async function collect({
         || (gearRenderMode && lastCapture?.renderMode !== gearRenderMode);
       if (captureGear && Number.isInteger(level) && needsCapture) {
         try {
-          const path = await captureGear(character, now);
-          (character.gearCaptures ??= []).push({ t: timestamp, level, path, ...(gearRenderMode ? { renderMode: gearRenderMode } : {}) });
+          const captured = await captureGear(character, now);
+          const image = typeof captured === 'string' ? { path: captured } : captured;
+          (character.gearCaptures ??= []).push({ t: timestamp, level, ...image, ...(gearRenderMode ? { renderMode: gearRenderMode } : {}) });
           character.captureError = null;
         } catch (error) {
           capturesFailed += 1;
@@ -298,7 +299,7 @@ async function main() {
       clientSecret: process.env.BLIZZARD_CLIENT_SECRET,
     });
     result = await collect({
-      entries, previous: await readJson(dataPath), captureGear: capturer.capture, gearRenderMode: 'sd', lookupQuests,
+      entries, previous: await readJson(dataPath), captureGear: capturer.capture, gearRenderMode: 'sd-hd', lookupQuests,
     });
   } finally {
     await capturer.close();
