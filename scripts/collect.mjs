@@ -192,6 +192,7 @@ export async function collect({
   fetchImpl = fetch,
   sleep = (ms) => new Promise((done) => setTimeout(done, ms)),
   captureGear,
+  gearRenderMode,
   lookupQuests,
 }) {
   const timestamp = now.toISOString();
@@ -246,10 +247,14 @@ export async function collect({
       const level = character.profile.level;
       // Missing history seeds existing characters too. Compare with the last
       // successful capture so a failed screenshot is retried on the next run.
-      if (captureGear && Number.isInteger(level) && character.gearCaptures?.at(-1)?.level !== level) {
+      const lastCapture = character.gearCaptures?.at(-1);
+      const needsCapture = lastCapture?.level !== level
+        || (gearRenderMode && lastCapture?.renderMode !== gearRenderMode);
+      if (captureGear && Number.isInteger(level) && needsCapture) {
         try {
-          const path = await captureGear(character, now);
-          (character.gearCaptures ??= []).push({ t: timestamp, level, path });
+          const captured = await captureGear(character, now);
+          const image = typeof captured === 'string' ? { path: captured } : captured;
+          (character.gearCaptures ??= []).push({ t: timestamp, level, ...image, ...(gearRenderMode ? { renderMode: gearRenderMode } : {}) });
           character.captureError = null;
         } catch (error) {
           capturesFailed += 1;
@@ -294,7 +299,7 @@ async function main() {
       clientSecret: process.env.BLIZZARD_CLIENT_SECRET,
     });
     result = await collect({
-      entries, previous: await readJson(dataPath), captureGear: capturer.capture, lookupQuests,
+      entries, previous: await readJson(dataPath), captureGear: capturer.capture, gearRenderMode: 'sd-hd', lookupQuests,
     });
   } finally {
     await capturer.close();

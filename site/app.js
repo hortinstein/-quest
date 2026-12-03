@@ -410,15 +410,32 @@ function openGearHistory(character) {
   const figure = $('gear-figure');
   const back = $('gear-back');
   const multiple = captures.length > 1;
-  let selectedThumbnail;
+  let selectedCapture;
+  let mode = 'sd';
+  const sd = $('gear-sd');
+  const hd = $('gear-hd');
+  const variantPath = (capture) => capture.variants?.[mode] ?? capture.path;
+  function qualityButtons() {
+    sd.setAttribute('aria-pressed', String(mode === 'sd'));
+    hd.setAttribute('aria-pressed', String(mode === 'hd'));
+    const available = selectedCapture ?? captures[0];
+    sd.disabled = !available?.variants?.sd;
+    hd.disabled = !available?.variants?.hd;
+  }
+  sd.onclick = () => { mode = 'sd'; if (selectedCapture) showCapture(selectedCapture); else renderGallery(); };
+  hd.onclick = () => { mode = 'hd'; if (selectedCapture) showCapture(selectedCapture); else renderGallery(); };
 
-  const captureUrl = (capture) => capture.path.split('/').map(encodeURIComponent).join('/');
+
+  const captureUrl = (capture) => variantPath(capture).split('/').map(encodeURIComponent).join('/');
   const captureLabel = (capture) => `Level ${capture.level} · ${dateTime.format(new Date(capture.t))}`;
   function showCapture(capture) {
+    selectedCapture = capture;
+    qualityButtons();
     gallery.hidden = true;
     figure.hidden = false;
     back.hidden = !multiple;
-    $('gear-caption').textContent = captureLabel(capture);
+    const quality = capture.variants?.[mode] ? mode.toUpperCase() : 'Original saved image';
+    $('gear-caption').textContent = `${captureLabel(capture)} · ${quality}`;
     $('gear-original').href = captureUrl(capture);
     $('gear-image-error').hidden = true;
     $('gear-image').alt = `${character.profile?.name ?? character.name}, level ${capture.level}, captured ${formatDate(capture.t)}`;
@@ -429,20 +446,26 @@ function openGearHistory(character) {
     figure.hidden = true;
     back.hidden = true;
     gallery.hidden = false;
-    selectedThumbnail.focus();
+    const index = captures.indexOf(selectedCapture);
+    selectedCapture = undefined;
+    renderGallery();
+    gallery.querySelectorAll('button')[index]?.focus();
   };
-  gallery.replaceChildren(...(multiple ? captures.map((capture) => {
-    const button = el('button', { type: 'button', className: 'gear-thumbnail' },
-      el('img', { src: captureUrl(capture), alt: '', loading: 'lazy' }),
-      el('span', { textContent: captureLabel(capture) }),
-    );
-    button.addEventListener('click', () => {
-      selectedThumbnail = button;
-      showCapture(capture);
-      back.focus();
-    });
-    return button;
-  }) : []));
+  function renderGallery() {
+    qualityButtons();
+    gallery.replaceChildren(...(multiple ? captures.map((capture) => {
+      const button = el('button', { type: 'button', className: 'gear-thumbnail' },
+        el('img', { src: captureUrl(capture), alt: '', loading: 'lazy' }),
+        el('span', { textContent: captureLabel(capture) }),
+      );
+      button.addEventListener('click', () => {
+        showCapture(capture);
+        back.focus();
+      });
+      return button;
+    }) : []));
+  }
+  renderGallery();
   gallery.hidden = !multiple;
   figure.hidden = true;
   back.hidden = true;

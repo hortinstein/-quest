@@ -9,3 +9,10 @@ test('capture paths preserve accents, isolate regions, and cannot escape the scr
   assert.notEqual(capturePath(character, now), capturePath({ ...character, region: 'eu' }, now));
   assert.ok(!capturePath({ ...character, slug: '../../escape' }, now).includes('..'));
 });
+
+test('paired renders have separate SD and HD filenames', () => {
+  const character = { slug: 'thè-demiurge', region: 'us', profile: { level: 28 } };
+  const now = new Date('2026-12-03T12:00:00Z');
+  assert.match(capturePath(character, now, 'sd'), /_LEVEL28_SD.png$/);
+  assert.match(capturePath(character, now, 'hd'), /_LEVEL28_HD.png$/);
+});

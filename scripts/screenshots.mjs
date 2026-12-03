@@ -1,20 +1,31 @@
 import { mkdir, writeFile } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { chromium } from 'playwright';
 
 // Keep accents, but never allow names to introduce path separators or '..'.
-export function capturePath(character, now) {
+export function capturePath(character, now, mode) {
   const name = character.slug.normalize('NFC').replace(/[^\p{L}\p{N}-]/gu, '_');
   const folder = `${name}_${character.region}`;
   const date = now.toISOString().slice(0, 10).replaceAll('-', '');
-  return `screenshots/${folder}/${date}_${name}_LEVEL${character.profile.level}.png`;
+  return `screenshots/${folder}/${date}_${name}_LEVEL${character.profile.level}${mode ? `_${mode.toUpperCase()}` : ''}.png`;
 }
 
-export async function capturePage(page, character) {
+export async function capturePage(page, character, mode = 'sd') {
+    if (!['sd', 'hd'].includes(mode)) throw new Error('Unknown armory render mode');
+  await page.addInitScript((quality) => {
+    window.localStorage.setItem('wow-character-render-quality', quality);
+  }, mode);
   const response = await page.goto(character.url, { waitUntil: 'domcontentloaded', timeout: 60_000 });
   if (!response?.ok()) throw new Error(`Armory returned HTTP ${response?.status() ?? 'unknown'}.`);
   await page.locator('.CharacterHeader').waitFor({ timeout: 60_000 });
   await page.locator('.CharacterProfile-gear--bottom').waitFor({ timeout: 60_000 });
+  const quality = page.getByRole('switch', { name: 'Character render quality' });
+  await quality.waitFor({ timeout: 60_000 });
+  if (await quality.getAttribute('aria-checked') !== String(mode === 'hd')) await quality.click();
+  await page.waitForFunction((expected) =>
+    document.querySelector('.SummaryCharacter-qualityToggle')?.getAttribute('aria-checked') === expected,
+  String(mode === 'hd'), { timeout: 60_000 });
   const renderedLevel = await page.evaluate(() => window.characterProfileInitialState?.character?.level);
   if (renderedLevel !== character.profile.level) throw new Error('Armory level changed between lookup and capture.');
   await page.locator('.SummaryCharacter .Spinner').waitFor({ state: 'hidden', timeout: 60_000 });
@@ -65,18 +76,22 @@ export function createGearCapturer(siteRoot) {
       const page = await browser.newPage({ viewport: { width: 1200, height: 1600 }, deviceScaleFactor: 1 });
       page.setDefaultTimeout(60_000);
       try {
-        const buffer = await capturePage(page, character);
-        let path = capturePath(character, now);
-        await mkdir(dirname(resolve(siteRoot, path)), { recursive: true });
-        try {
-          await writeFile(resolve(siteRoot, path), buffer, { flag: 'wx' });
-        } catch (error) {
-          if (error.code !== 'EEXIST') throw error;
-          // A character can revisit a level on the same day; preserve both images.
-          path = path.replace(/\.png$/, `_${now.getTime()}.png`);
-          await writeFile(resolve(siteRoot, path), buffer, { flag: 'wx' });
+        const images = {};
+        for (const mode of ['sd', 'hd']) images[mode] = await capturePage(page, character, mode);
+        const variants = {};
+        for (const mode of ['sd', 'hd']) {
+          let path = capturePath(character, now, mode);
+          await mkdir(dirname(resolve(siteRoot, path)), { recursive: true });
+          try {
+            await writeFile(resolve(siteRoot, path), images[mode], { flag: 'wx' });
+          } catch (error) {
+            if (error.code !== 'EEXIST') throw error;
+            path = path.replace(/\.png$/, `_${now.getTime()}_${randomUUID()}.png`);
+            await writeFile(resolve(siteRoot, path), images[mode], { flag: 'wx' });
+          }
+          variants[mode] = path;
         }
-        return path;
+        return { path: variants.sd, variants };
       } finally {
         await page.close();
       }
