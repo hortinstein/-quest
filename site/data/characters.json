@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T00:54:48.450Z",
+  "generatedAt": "2026-12-03T06:41:06.008Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-02T05:04:44Z",
+        "lastUpdated": "2026-12-03T05:09:11Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -55,8 +55,8 @@
         "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 23,
-        "levelsPerDay": 0.7
+        "daysTracked": 23.24,
+        "levelsPerDay": 0.69
       },
       "snapshots": [
         {
@@ -360,7 +360,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -420,7 +420,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 372,
@@ -931,6 +931,10 @@
             "name": "The Tortured Soul"
           },
           {
+            "id": 96261,
+            "name": "The Broodmother"
+          },
+          {
             "id": 438,
             "name": "The Decrepit Ferry"
           },
@@ -1377,6 +1381,10 @@
           {
             "id": 371,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 96294,
+            "name": "A Darker Truth"
           },
           {
             "id": 96057,
@@ -2754,6 +2762,16 @@
             "id": 96260,
             "name": "Stronger than Steel",
             "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 96261,
+            "name": "The Broodmother",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
+          },
+          {
+            "id": 96294,
+            "name": "A Darker Truth",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
           }
         ]
       }
@@ -2761,7 +2779,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -2806,7 +2824,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 22.96,
+        "daysTracked": 23.2,
         "levelsPerDay": 0.52
       },
       "snapshots": [
@@ -2974,7 +2992,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3014,7 +3032,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 821,
@@ -4734,7 +4752,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -4779,7 +4797,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 22.96,
+        "daysTracked": 23.2,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -4810,7 +4828,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4820,7 +4838,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 95314,
@@ -5874,7 +5892,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -5919,8 +5937,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 22.96,
-        "levelsPerDay": 0.61
+        "daysTracked": 23.2,
+        "levelsPerDay": 0.6
       },
       "snapshots": [
         {
@@ -6112,7 +6130,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6167,7 +6185,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 372,
@@ -7779,7 +7797,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -7787,16 +7805,16 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-02T01:40:06Z",
+        "lastUpdated": "2026-12-03T01:38:11Z",
         "professions": [
           {
             "name": "Skinning",
-            "skill": 216,
+            "skill": 220,
             "max": 225
           },
           {
             "name": "Herbalism",
-            "skill": 86,
+            "skill": 87,
             "max": 150
           },
           {
@@ -7821,8 +7839,8 @@
       },
       "stats": {
         "skillsGained": {
-          "Skinning": 103,
-          "Herbalism": 82,
+          "Skinning": 107,
+          "Herbalism": 83,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
@@ -7830,8 +7848,8 @@
         "levelsGained": 20,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 22.07,
-        "levelsPerDay": 0.91
+        "daysTracked": 22.31,
+        "levelsPerDay": 0.9
       },
       "snapshots": [
         {
@@ -8192,6 +8210,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-12-03T06:41:06.008Z",
+          "level": 36,
+          "itemLevel": null,
+          "honorableKills": 506,
+          "skills": {
+            "Skinning": 220,
+            "Herbalism": 87,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -8202,7 +8233,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -8282,7 +8313,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 372,
@@ -8583,6 +8614,10 @@
           {
             "id": 1152,
             "name": "Test of Lore"
+          },
+          {
+            "id": 95534,
+            "name": "Strahnbrad Mystery"
           },
           {
             "id": 382,
@@ -9089,6 +9124,10 @@
             "name": "Souvenirs of Death"
           },
           {
+            "id": 503,
+            "name": "Gol'dir"
+          },
+          {
             "id": 545,
             "name": "Dalaran Patrols"
           },
@@ -9381,6 +9420,10 @@
             "name": "Pyrewood Ambush"
           },
           {
+            "id": 506,
+            "name": "Blackmoore's Legacy"
+          },
+          {
             "id": 880,
             "name": "Altered Beings"
           },
@@ -9395,6 +9438,10 @@
           {
             "id": 79976,
             "name": "This Must Be The Place"
+          },
+          {
+            "id": 1394,
+            "name": "Final Passage"
           },
           {
             "id": 354,
@@ -11072,6 +11119,26 @@
             "id": 1948,
             "name": "Items of Power",
             "firstSeen": "2026-12-02T05:06:40.642Z"
+          },
+          {
+            "id": 95534,
+            "name": "Strahnbrad Mystery",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
+          },
+          {
+            "id": 503,
+            "name": "Gol'dir",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
+          },
+          {
+            "id": 506,
+            "name": "Blackmoore's Legacy",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
+          },
+          {
+            "id": 1394,
+            "name": "Final Passage",
+            "firstSeen": "2026-12-03T06:41:06.008Z"
           }
         ]
       }
@@ -11079,7 +11146,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -11124,8 +11191,8 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 21.77,
-        "levelsPerDay": 0.6
+        "daysTracked": 22.01,
+        "levelsPerDay": 0.59
       },
       "snapshots": [
         {
@@ -11293,7 +11360,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -11353,7 +11420,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 481,
@@ -13127,7 +13194,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -13172,8 +13239,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 20.08,
-        "levelsPerDay": 0.7
+        "daysTracked": 20.32,
+        "levelsPerDay": 0.69
       },
       "snapshots": [
         {
@@ -13449,7 +13516,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -13509,7 +13576,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 94668,
@@ -21781,7 +21848,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-03T00:54:48.450Z",
+      "lastSeen": "2026-12-03T06:41:06.008Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -21789,7 +21856,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-02T00:54:35Z",
+        "lastUpdated": "2026-12-03T01:41:56Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -21826,7 +21893,7 @@
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 16.76,
+        "daysTracked": 17,
         "levelsPerDay": 0.18
       },
       "snapshots": [
@@ -22031,9 +22098,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-03T00:54:48.450Z",
+      "lastChecked": "2026-12-03T06:41:06.008Z",
       "questLog": {
-        "updatedAt": "2026-12-03T00:54:48.450Z",
+        "updatedAt": "2026-12-03T06:41:06.008Z",
         "completed": [
           {
             "id": 372,
