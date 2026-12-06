@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T01:58:44.369Z",
+  "generatedAt": "2026-12-06T06:27:30.874Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T00:56:45Z",
+        "lastUpdated": "2026-12-06T05:57:47Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -26,7 +26,7 @@
           },
           {
             "name": "Cooking",
-            "skill": 34,
+            "skill": 44,
             "max": 75
           },
           {
@@ -40,7 +40,7 @@
             "max": 150
           }
         ],
-        "level": 29,
+        "level": 30,
         "itemLevel": null,
         "honorableKills": 4
       },
@@ -48,15 +48,15 @@
         "skillsGained": {
           "Tailoring": 98,
           "Enchanting": 108,
-          "Cooking": 10,
+          "Cooking": 20,
           "Fishing": 49,
           "First Aid": 80
         },
-        "levelsGained": 17,
+        "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 26.04,
-        "levelsPerDay": 0.65
+        "daysTracked": 26.23,
+        "levelsPerDay": 0.69
       },
       "snapshots": [
         {
@@ -389,6 +389,19 @@
             "Fishing": 53,
             "First Aid": 82
           }
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 30,
+          "itemLevel": null,
+          "honorableKills": 4,
+          "skills": {
+            "Tailoring": 139,
+            "Enchanting": 129,
+            "Cooking": 44,
+            "Fishing": 53,
+            "First Aid": 82
+          }
         }
       ],
       "person": "Alex",
@@ -399,7 +412,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -475,11 +488,21 @@
             "hd": "screenshots/thè-demiurge_us/20261204_thè-demiurge_LEVEL29_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 30,
+          "path": "screenshots/thè-demiurge_us/20261206_thè-demiurge_LEVEL30_SD.png",
+          "variants": {
+            "sd": "screenshots/thè-demiurge_us/20261206_thè-demiurge_LEVEL30_SD.png",
+            "hd": "screenshots/thè-demiurge_us/20261206_thè-demiurge_LEVEL30_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 372,
@@ -1084,6 +1107,10 @@
           {
             "id": 405,
             "name": "The Prodigal Lich"
+          },
+          {
+            "id": 1196,
+            "name": "The Sacred Flame"
           },
           {
             "id": 96047,
@@ -2975,6 +3002,11 @@
             "id": 1130,
             "name": "Melor Sends Word",
             "firstSeen": "2026-12-06T01:58:44.369Z"
+          },
+          {
+            "id": 1196,
+            "name": "The Sacred Flame",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
           }
         ]
       }
@@ -2982,7 +3014,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3027,7 +3059,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 26,
+        "daysTracked": 26.19,
         "levelsPerDay": 0.46
       },
       "snapshots": [
@@ -3195,7 +3227,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3245,7 +3277,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 821,
@@ -4965,7 +4997,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5010,7 +5042,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 26,
+        "daysTracked": 26.19,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5041,7 +5073,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5061,7 +5093,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 95314,
@@ -6115,7 +6147,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6123,7 +6155,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-05T05:44:31Z",
+        "lastUpdated": "2026-12-06T03:09:22Z",
         "professions": [
           {
             "name": "Mining",
@@ -6146,7 +6178,7 @@
             "max": 75
           }
         ],
-        "level": 27,
+        "level": 28,
         "itemLevel": null,
         "honorableKills": 1
       },
@@ -6157,11 +6189,11 @@
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 15,
+        "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 26,
-        "levelsPerDay": 0.58
+        "daysTracked": 26.19,
+        "levelsPerDay": 0.61
       },
       "snapshots": [
         {
@@ -6355,6 +6387,18 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 28,
+          "itemLevel": null,
+          "honorableKills": 1,
+          "skills": {
+            "Mining": 57,
+            "Blacksmithing": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -6365,7 +6409,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6436,11 +6480,21 @@
             "hd": "screenshots/atlasian-nwen_us/20261204_atlasian-nwen_LEVEL27_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 28,
+          "path": "screenshots/atlasian-nwen_us/20261206_atlasian-nwen_LEVEL28_SD.png",
+          "variants": {
+            "sd": "screenshots/atlasian-nwen_us/20261206_atlasian-nwen_LEVEL28_SD.png",
+            "hd": "screenshots/atlasian-nwen_us/20261206_atlasian-nwen_LEVEL28_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 372,
@@ -6647,8 +6701,16 @@
             "name": "Plainstrider Menace"
           },
           {
+            "id": 1088,
+            "name": "Ordanus"
+          },
+          {
             "id": 380,
             "name": "Night Web's Hollow"
+          },
+          {
+            "id": 1195,
+            "name": "The Sacred Flame"
           },
           {
             "id": 1483,
@@ -6809,6 +6871,10 @@
           {
             "id": 99134,
             "name": "Discipline"
+          },
+          {
+            "id": 96261,
+            "name": "The Broodmother"
           },
           {
             "id": 368,
@@ -7165,6 +7231,10 @@
           {
             "id": 371,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 96294,
+            "name": "A Darker Truth"
           },
           {
             "id": 91316,
@@ -8234,6 +8304,26 @@
             "id": 1918,
             "name": "The Befouled Element",
             "firstSeen": "2026-12-05T06:27:42.709Z"
+          },
+          {
+            "id": 1088,
+            "name": "Ordanus",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 1195,
+            "name": "The Sacred Flame",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 96261,
+            "name": "The Broodmother",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 96294,
+            "name": "A Darker Truth",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
           }
         ]
       }
@@ -8241,7 +8331,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -8249,7 +8339,7 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-05T14:35:34Z",
+        "lastUpdated": "2026-12-06T05:26:09Z",
         "professions": [
           {
             "name": "Skinning",
@@ -8258,7 +8348,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 87,
+            "skill": 89,
             "max": 150
           },
           {
@@ -8277,23 +8367,23 @@
             "max": 150
           }
         ],
-        "level": 36,
+        "level": 37,
         "itemLevel": null,
         "honorableKills": 506
       },
       "stats": {
         "skillsGained": {
           "Skinning": 111,
-          "Herbalism": 83,
+          "Herbalism": 85,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
         },
-        "levelsGained": 20,
+        "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 25.12,
-        "levelsPerDay": 0.8
+        "daysTracked": 25.3,
+        "levelsPerDay": 0.83
       },
       "snapshots": [
         {
@@ -8680,6 +8770,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 37,
+          "itemLevel": null,
+          "honorableKills": 506,
+          "skills": {
+            "Skinning": 224,
+            "Herbalism": 89,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -8690,7 +8793,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -8776,11 +8879,21 @@
             "hd": "screenshots/ignivomous-defenestrata_us/20261203_ignivomous-defenestrata_LEVEL36_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 37,
+          "path": "screenshots/ignivomous-defenestrata_us/20261206_ignivomous-defenestrata_LEVEL37_SD.png",
+          "variants": {
+            "sd": "screenshots/ignivomous-defenestrata_us/20261206_ignivomous-defenestrata_LEVEL37_SD.png",
+            "hd": "screenshots/ignivomous-defenestrata_us/20261206_ignivomous-defenestrata_LEVEL37_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 372,
@@ -8873,6 +8986,10 @@
           {
             "id": 501,
             "name": "Elixir of Pain"
+          },
+          {
+            "id": 553,
+            "name": "Helcular's Revenge"
           },
           {
             "id": 555,
@@ -9023,6 +9140,10 @@
             "name": "Proving Allegiance"
           },
           {
+            "id": 1164,
+            "name": "To Steal From Thieves"
+          },
+          {
             "id": 381,
             "name": "The Scarlet Crusade"
           },
@@ -9129,6 +9250,10 @@
           {
             "id": 493,
             "name": "Journey to Hillsbrad Foothills"
+          },
+          {
+            "id": 97287,
+            "name": "Shrewd Negotiations"
           },
           {
             "id": 359,
@@ -9961,6 +10086,10 @@
           {
             "id": 96294,
             "name": "A Darker Truth"
+          },
+          {
+            "id": 1048,
+            "name": "Into The Scarlet Monastery"
           },
           {
             "id": 6565,
@@ -11633,6 +11762,26 @@
             "id": 79624,
             "name": "Anyone Can Cook",
             "firstSeen": "2026-12-05T18:21:23.235Z"
+          },
+          {
+            "id": 553,
+            "name": "Helcular's Revenge",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 1164,
+            "name": "To Steal From Thieves",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 97287,
+            "name": "Shrewd Negotiations",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 1048,
+            "name": "Into The Scarlet Monastery",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
           }
         ]
       }
@@ -11640,7 +11789,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -11685,7 +11834,7 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 24.81,
+        "daysTracked": 25,
         "levelsPerDay": 0.52
       },
       "snapshots": [
@@ -11854,7 +12003,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -11924,7 +12073,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 481,
@@ -13698,7 +13847,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -13706,11 +13855,11 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "Normal",
-        "lastUpdated": "2026-12-05T21:18:14Z",
+        "lastUpdated": "2026-12-06T04:43:27Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 272,
+            "skill": 273,
             "max": 300
           },
           {
@@ -13735,7 +13884,7 @@
       },
       "stats": {
         "skillsGained": {
-          "Mining": 73,
+          "Mining": 74,
           "Blacksmithing": 81,
           "Cooking": 0,
           "First Aid": 150
@@ -13743,8 +13892,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 23.12,
-        "levelsPerDay": 0.61
+        "daysTracked": 23.31,
+        "levelsPerDay": 0.6
       },
       "snapshots": [
         {
@@ -14022,6 +14171,18 @@
             "Cooking": 15,
             "First Aid": 300
           }
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 60,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Mining": 273,
+            "Blacksmithing": 237,
+            "Cooking": 15,
+            "First Aid": 300
+          }
         }
       ],
       "person": "Howard",
@@ -14032,7 +14193,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -14102,7 +14263,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 4767,
@@ -14781,6 +14942,10 @@
             "name": "Beneath Nordrassil"
           },
           {
+            "id": 6602,
+            "name": "Blood of the Black Dragon Champion"
+          },
+          {
             "id": 897,
             "name": "The Harvester"
           },
@@ -15003,6 +15168,10 @@
           {
             "id": 213,
             "name": "Hostile Takeover"
+          },
+          {
+            "id": 6583,
+            "name": "The Test of Skulls, Somnus"
           },
           {
             "id": 2283,
@@ -15463,6 +15632,10 @@
           {
             "id": 97935,
             "name": "Camping 101: Mining"
+          },
+          {
+            "id": 6601,
+            "name": "Ascension..."
           },
           {
             "id": 97903,
@@ -16437,6 +16610,10 @@
             "name": "Hamuul Runetotem"
           },
           {
+            "id": 6584,
+            "name": "The Test of Skulls, Chronalis"
+          },
+          {
             "id": 1491,
             "name": "Smart Drinks"
           },
@@ -16459,6 +16636,10 @@
           {
             "id": 94744,
             "name": "The Wayward Warrior"
+          },
+          {
+            "id": 4768,
+            "name": "The Darkstone Tablet"
           },
           {
             "id": 4021,
@@ -16647,6 +16828,10 @@
           {
             "id": 4243,
             "name": "Chasing A-Me 01"
+          },
+          {
+            "id": 6585,
+            "name": "The Test of Skulls, Axtroz"
           },
           {
             "id": 1013,
@@ -17143,6 +17328,10 @@
           {
             "id": 1110,
             "name": "Rocket Car Parts"
+          },
+          {
+            "id": 6582,
+            "name": "The Test of Skulls, Scryer"
           },
           {
             "id": 499,
@@ -22369,6 +22558,41 @@
             "id": 6570,
             "name": "Emberstrife",
             "firstSeen": "2026-12-06T00:41:35.030Z"
+          },
+          {
+            "id": 6602,
+            "name": "Blood of the Black Dragon Champion",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 6583,
+            "name": "The Test of Skulls, Somnus",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 6601,
+            "name": "Ascension...",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 6584,
+            "name": "The Test of Skulls, Chronalis",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 4768,
+            "name": "The Darkstone Tablet",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 6585,
+            "name": "The Test of Skulls, Axtroz",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 6582,
+            "name": "The Test of Skulls, Scryer",
+            "firstSeen": "2026-12-06T06:27:30.874Z"
           }
         ]
       }
@@ -22376,7 +22600,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-06T01:58:44.369Z",
+      "lastSeen": "2026-12-06T06:27:30.874Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -22384,11 +22608,11 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-05T13:37:35Z",
+        "lastUpdated": "2026-12-06T05:23:52Z",
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 142,
+            "skill": 144,
             "max": 150
           },
           {
@@ -22413,7 +22637,7 @@
       },
       "stats": {
         "skillsGained": {
-          "Tailoring": 72,
+          "Tailoring": 74,
           "Enchanting": 20,
           "Cooking": 2,
           "First Aid": 55
@@ -22421,7 +22645,7 @@
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 19.8,
+        "daysTracked": 19.99,
         "levelsPerDay": 0.15
       },
       "snapshots": [
@@ -22640,6 +22864,18 @@
             "Cooking": 3,
             "First Aid": 60
           }
+        },
+        {
+          "t": "2026-12-06T06:27:30.874Z",
+          "level": 13,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Tailoring": 144,
+            "Enchanting": 33,
+            "Cooking": 3,
+            "First Aid": 60
+          }
         }
       ],
       "person": "Dan",
@@ -22650,9 +22886,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T01:58:44.369Z",
+      "lastChecked": "2026-12-06T06:27:30.874Z",
       "questLog": {
-        "updatedAt": "2026-12-06T01:58:44.369Z",
+        "updatedAt": "2026-12-06T06:27:30.874Z",
         "completed": [
           {
             "id": 372,
