@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T06:27:30.874Z",
+  "generatedAt": "2026-12-06T12:24:11.172Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T05:57:47Z",
+        "lastUpdated": "2026-12-06T06:39:30Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -21,7 +21,7 @@
           },
           {
             "name": "Enchanting",
-            "skill": 129,
+            "skill": 130,
             "max": 150
           },
           {
@@ -47,7 +47,7 @@
       "stats": {
         "skillsGained": {
           "Tailoring": 98,
-          "Enchanting": 108,
+          "Enchanting": 109,
           "Cooking": 20,
           "Fishing": 49,
           "First Aid": 80
@@ -55,8 +55,8 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 26.23,
-        "levelsPerDay": 0.69
+        "daysTracked": 26.48,
+        "levelsPerDay": 0.68
       },
       "snapshots": [
         {
@@ -402,6 +402,19 @@
             "Fishing": 53,
             "First Aid": 82
           }
+        },
+        {
+          "t": "2026-12-06T12:24:11.172Z",
+          "level": 30,
+          "itemLevel": null,
+          "honorableKills": 4,
+          "skills": {
+            "Tailoring": 139,
+            "Enchanting": 130,
+            "Cooking": 44,
+            "Fishing": 53,
+            "First Aid": 82
+          }
         }
       ],
       "person": "Alex",
@@ -412,7 +425,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -502,8 +515,12 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
+          {
+            "id": 4767,
+            "name": "Wind Rider"
+          },
           {
             "id": 372,
             "name": "At War With The Scarlet Crusade"
@@ -543,6 +560,10 @@
           {
             "id": 1061,
             "name": "The Spirits of Stonetalon"
+          },
+          {
+            "id": 98069,
+            "name": "Stolen Freewind Supplies"
           },
           {
             "id": 6541,
@@ -603,6 +624,10 @@
           {
             "id": 96652,
             "name": "The Adventurer"
+          },
+          {
+            "id": 4841,
+            "name": "Pacify the Centaur"
           },
           {
             "id": 95204,
@@ -937,6 +962,10 @@
             "name": "Rear Guard Patrol"
           },
           {
+            "id": 4821,
+            "name": "Alien Egg"
+          },
+          {
             "id": 96656,
             "name": "The Adventurer"
           },
@@ -1079,6 +1108,10 @@
           {
             "id": 879,
             "name": "Betrayal from Within"
+          },
+          {
+            "id": 1131,
+            "name": "Steelsnap"
           },
           {
             "id": 97925,
@@ -1489,6 +1522,10 @@
             "name": "Camping 101: Tailoring"
           },
           {
+            "id": 98070,
+            "name": "Stop the Screeching"
+          },
+          {
             "id": 1069,
             "name": "Deepmoss Spider Eggs"
           },
@@ -1563,6 +1600,10 @@
           {
             "id": 5730,
             "name": "Hidden Enemies"
+          },
+          {
+            "id": 1197,
+            "name": "The Sacred Flame"
           },
           {
             "id": 96896,
@@ -3007,6 +3048,41 @@
             "id": 1196,
             "name": "The Sacred Flame",
             "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 4767,
+            "name": "Wind Rider",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 98069,
+            "name": "Stolen Freewind Supplies",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 4841,
+            "name": "Pacify the Centaur",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 4821,
+            "name": "Alien Egg",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1131,
+            "name": "Steelsnap",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 98070,
+            "name": "Stop the Screeching",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1197,
+            "name": "The Sacred Flame",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
           }
         ]
       }
@@ -3014,7 +3090,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3059,8 +3135,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 26.19,
-        "levelsPerDay": 0.46
+        "daysTracked": 26.44,
+        "levelsPerDay": 0.45
       },
       "snapshots": [
         {
@@ -3227,7 +3303,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3277,7 +3353,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 821,
@@ -4997,7 +5073,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5042,7 +5118,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 26.19,
+        "daysTracked": 26.44,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5073,7 +5149,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5093,7 +5169,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 95314,
@@ -6147,7 +6223,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6155,7 +6231,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T03:09:22Z",
+        "lastUpdated": "2026-12-06T06:36:56Z",
         "professions": [
           {
             "name": "Mining",
@@ -6192,7 +6268,7 @@
         "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 26.19,
+        "daysTracked": 26.44,
         "levelsPerDay": 0.61
       },
       "snapshots": [
@@ -6409,7 +6485,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6494,8 +6570,12 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
+          {
+            "id": 4767,
+            "name": "Wind Rider"
+          },
           {
             "id": 372,
             "name": "At War With The Scarlet Crusade"
@@ -6527,6 +6607,10 @@
           {
             "id": 1061,
             "name": "The Spirits of Stonetalon"
+          },
+          {
+            "id": 98069,
+            "name": "Stolen Freewind Supplies"
           },
           {
             "id": 6541,
@@ -6591,6 +6675,10 @@
           {
             "id": 96652,
             "name": "The Adventurer"
+          },
+          {
+            "id": 4841,
+            "name": "Pacify the Centaur"
           },
           {
             "id": 868,
@@ -6805,6 +6893,10 @@
             "name": "Rear Guard Patrol"
           },
           {
+            "id": 4821,
+            "name": "Alien Egg"
+          },
+          {
             "id": 96656,
             "name": "The Adventurer"
           },
@@ -6917,6 +7009,10 @@
             "name": "Continue Your Training"
           },
           {
+            "id": 1131,
+            "name": "Steelsnap"
+          },
+          {
             "id": 1058,
             "name": "Jin'Zil's Forest Magic"
           },
@@ -6935,6 +7031,10 @@
           {
             "id": 405,
             "name": "The Prodigal Lich"
+          },
+          {
+            "id": 1196,
+            "name": "The Sacred Flame"
           },
           {
             "id": 91294,
@@ -7205,6 +7305,10 @@
             "name": "The Ashenvale Hunt"
           },
           {
+            "id": 98070,
+            "name": "Stop the Screeching"
+          },
+          {
             "id": 1069,
             "name": "Deepmoss Spider Eggs"
           },
@@ -7259,6 +7363,10 @@
           {
             "id": 5730,
             "name": "Hidden Enemies"
+          },
+          {
+            "id": 1197,
+            "name": "The Sacred Flame"
           },
           {
             "id": 91282,
@@ -8324,6 +8432,46 @@
             "id": 96294,
             "name": "A Darker Truth",
             "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 4767,
+            "name": "Wind Rider",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 98069,
+            "name": "Stolen Freewind Supplies",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 4841,
+            "name": "Pacify the Centaur",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 4821,
+            "name": "Alien Egg",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1131,
+            "name": "Steelsnap",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1196,
+            "name": "The Sacred Flame",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 98070,
+            "name": "Stop the Screeching",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1197,
+            "name": "The Sacred Flame",
+            "firstSeen": "2026-12-06T12:24:11.172Z"
           }
         ]
       }
@@ -8331,7 +8479,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -8382,8 +8530,8 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 25.3,
-        "levelsPerDay": 0.83
+        "daysTracked": 25.55,
+        "levelsPerDay": 0.82
       },
       "snapshots": [
         {
@@ -8793,7 +8941,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -8893,7 +9041,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 372,
@@ -11789,7 +11937,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -11834,8 +11982,8 @@
         "levelsGained": 13,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 25,
-        "levelsPerDay": 0.52
+        "daysTracked": 25.25,
+        "levelsPerDay": 0.51
       },
       "snapshots": [
         {
@@ -12003,7 +12151,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -12073,7 +12221,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 481,
@@ -13847,7 +13995,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -13892,8 +14040,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 23.31,
-        "levelsPerDay": 0.6
+        "daysTracked": 23.56,
+        "levelsPerDay": 0.59
       },
       "snapshots": [
         {
@@ -14193,7 +14341,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -14263,7 +14411,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 4767,
@@ -22600,7 +22748,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-06T06:27:30.874Z",
+      "lastSeen": "2026-12-06T12:24:11.172Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -22645,7 +22793,7 @@
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 19.99,
+        "daysTracked": 20.24,
         "levelsPerDay": 0.15
       },
       "snapshots": [
@@ -22886,9 +23034,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T06:27:30.874Z",
+      "lastChecked": "2026-12-06T12:24:11.172Z",
       "questLog": {
-        "updatedAt": "2026-12-06T06:27:30.874Z",
+        "updatedAt": "2026-12-06T12:24:11.172Z",
         "completed": [
           {
             "id": 372,
