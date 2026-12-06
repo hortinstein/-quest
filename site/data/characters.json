@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T12:24:11.172Z",
+  "generatedAt": "2026-12-06T18:21:22.770Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T06:39:30Z",
+        "lastUpdated": "2026-12-06T17:54:28Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -55,8 +55,8 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 26.48,
-        "levelsPerDay": 0.68
+        "daysTracked": 26.72,
+        "levelsPerDay": 0.67
       },
       "snapshots": [
         {
@@ -425,7 +425,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -515,7 +515,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 4767,
@@ -806,6 +806,10 @@
             "name": "Rot Hide Origins"
           },
           {
+            "id": 5659,
+            "name": "<NYI> Touch of Weakness"
+          },
+          {
             "id": 5679,
             "name": "Dark Sacrifice"
           },
@@ -868,6 +872,10 @@
           {
             "id": 370,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 5662,
+            "name": "Touch of Weakness"
           },
           {
             "id": 359,
@@ -1214,6 +1222,10 @@
             "name": "The Mills Overrun"
           },
           {
+            "id": 5661,
+            "name": "Touch of Weakness"
+          },
+          {
             "id": 376,
             "name": "The Damned"
           },
@@ -1394,6 +1406,10 @@
             "name": "That Shadowvale Green Elixir"
           },
           {
+            "id": 5663,
+            "name": "Touch of Weakness"
+          },
+          {
             "id": 366,
             "name": "Return the Book"
           },
@@ -1514,6 +1530,10 @@
             "name": "Dark Sacrifice"
           },
           {
+            "id": 5660,
+            "name": "Touch of Weakness"
+          },
+          {
             "id": 6383,
             "name": "The Ashenvale Hunt"
           },
@@ -1568,6 +1588,10 @@
           {
             "id": 96294,
             "name": "A Darker Truth"
+          },
+          {
+            "id": 5658,
+            "name": "Touch of Weakness"
           },
           {
             "id": 96057,
@@ -3083,6 +3107,36 @@
             "id": 1197,
             "name": "The Sacred Flame",
             "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 5659,
+            "name": "<NYI> Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 5662,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 5661,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 5663,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 5660,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 5658,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
           }
         ]
       }
@@ -3090,7 +3144,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3135,7 +3189,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 26.44,
+        "daysTracked": 26.69,
         "levelsPerDay": 0.45
       },
       "snapshots": [
@@ -3303,7 +3357,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3353,7 +3407,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 821,
@@ -5073,7 +5127,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5118,7 +5172,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 26.44,
+        "daysTracked": 26.69,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5149,7 +5203,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5169,7 +5223,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 95314,
@@ -6223,7 +6277,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6268,8 +6322,8 @@
         "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 26.44,
-        "levelsPerDay": 0.61
+        "daysTracked": 26.69,
+        "levelsPerDay": 0.6
       },
       "snapshots": [
         {
@@ -6485,7 +6539,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6570,7 +6624,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 4767,
@@ -8479,7 +8533,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -8487,7 +8541,7 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T05:26:09Z",
+        "lastUpdated": "2026-12-06T18:19:18Z",
         "professions": [
           {
             "name": "Skinning",
@@ -8496,7 +8550,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 89,
+            "skill": 90,
             "max": 150
           },
           {
@@ -8522,7 +8576,7 @@
       "stats": {
         "skillsGained": {
           "Skinning": 111,
-          "Herbalism": 85,
+          "Herbalism": 86,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
@@ -8530,8 +8584,8 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 25.55,
-        "levelsPerDay": 0.82
+        "daysTracked": 25.8,
+        "levelsPerDay": 0.81
       },
       "snapshots": [
         {
@@ -8931,6 +8985,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-12-06T18:21:22.770Z",
+          "level": 37,
+          "itemLevel": null,
+          "honorableKills": 506,
+          "skills": {
+            "Skinning": 224,
+            "Herbalism": 90,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -8941,7 +9008,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -9041,7 +9108,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 372,
@@ -9518,6 +9585,10 @@
           {
             "id": 363,
             "name": "Rude Awakening"
+          },
+          {
+            "id": 1051,
+            "name": "Vorrel's Revenge"
           },
           {
             "id": 481,
@@ -11930,6 +12001,11 @@
             "id": 1048,
             "name": "Into The Scarlet Monastery",
             "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 1051,
+            "name": "Vorrel's Revenge",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
           }
         ]
       }
@@ -11937,7 +12013,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -11945,11 +12021,11 @@
         "race": "Tauren",
         "className": "Warrior",
         "ruleset": "PvP",
-        "lastUpdated": "2026-11-30T03:10:49Z",
+        "lastUpdated": "2026-12-06T18:09:24Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 116,
+            "skill": 120,
             "max": 150
           },
           {
@@ -11964,26 +12040,26 @@
           },
           {
             "name": "First Aid",
-            "skill": 129,
+            "skill": 138,
             "max": 150
           }
         ],
-        "level": 24,
+        "level": 25,
         "itemLevel": null,
         "honorableKills": 37
       },
       "stats": {
         "skillsGained": {
-          "Mining": 60,
+          "Mining": 64,
           "Blacksmithing": 63,
           "Cooking": 70,
-          "First Aid": 75
+          "First Aid": 84
         },
-        "levelsGained": 13,
+        "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 25.25,
-        "levelsPerDay": 0.51
+        "daysTracked": 25.5,
+        "levelsPerDay": 0.55
       },
       "snapshots": [
         {
@@ -12141,6 +12217,18 @@
             "Cooking": 71,
             "First Aid": 129
           }
+        },
+        {
+          "t": "2026-12-06T18:21:22.770Z",
+          "level": 25,
+          "itemLevel": null,
+          "honorableKills": 37,
+          "skills": {
+            "Mining": 120,
+            "Blacksmithing": 100,
+            "Cooking": 71,
+            "First Aid": 138
+          }
         }
       ],
       "person": "Whalen",
@@ -12151,7 +12239,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -12217,115 +12305,189 @@
             "hd": "screenshots/ravzar-goldhorn_us/20261203_ravzar-goldhorn_LEVEL24_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-06T18:21:22.770Z",
+          "level": 25,
+          "path": "screenshots/ravzar-goldhorn_us/20261206_ravzar-goldhorn_LEVEL25_SD.png",
+          "variants": {
+            "sd": "screenshots/ravzar-goldhorn_us/20261206_ravzar-goldhorn_LEVEL25_SD.png",
+            "hd": "screenshots/ravzar-goldhorn_us/20261206_ravzar-goldhorn_LEVEL25_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
-            "id": 481,
-            "name": "Dalar's Analysis"
+            "id": 758,
+            "name": "Thunderhorn Cleansing"
           },
           {
-            "id": 1498,
-            "name": "Path of Defense"
-          },
-          {
-            "id": 6421,
-            "name": "Boulderslide Ravine"
-          },
-          {
-            "id": 898,
-            "name": "Free From the Hold"
-          },
-          {
-            "id": 6362,
-            "name": "Ride to Thunder Bluff"
-          },
-          {
-            "id": 97246,
-            "name": "Meal Appeal"
-          },
-          {
-            "id": 96652,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 902,
-            "name": "Samophlange"
-          },
-          {
-            "id": 1491,
-            "name": "Smart Drinks"
-          },
-          {
-            "id": 96626,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96047,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 96656,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 96627,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 775,
-            "name": "Journey into Thunder Bluff"
-          },
-          {
-            "id": 95805,
-            "name": "Grace of An'she and Mu'sha"
-          },
-          {
-            "id": 745,
-            "name": "Sharing the Land"
+            "id": 877,
+            "name": "The Stagnant Oasis"
           },
           {
             "id": 97931,
             "name": "Camping 101: First Aid"
           },
           {
-            "id": 1486,
-            "name": "Deviate Hides"
+            "id": 1093,
+            "name": "Super Reaper 6000"
           },
           {
-            "id": 96044,
+            "id": 6541,
+            "name": "Report to Kadrak"
+          },
+          {
+            "id": 907,
+            "name": "Enraged Thunder Lizards"
+          },
+          {
+            "id": 97916,
             "name": "Camping 101: Blacksmithing"
           },
           {
-            "id": 853,
-            "name": "Apothecary Zamah"
+            "id": 895,
+            "name": "WANTED: Baron Longshore"
+          },
+          {
+            "id": 97253,
+            "name": "Parts and Pieces"
+          },
+          {
+            "id": 1503,
+            "name": "Forged Steel"
+          },
+          {
+            "id": 98093,
+            "name": "Field to Clear"
+          },
+          {
+            "id": 1490,
+            "name": "Nara Wildmane"
+          },
+          {
+            "id": 833,
+            "name": "A Sacred Burial"
+          },
+          {
+            "id": 96652,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 773,
+            "name": "Rite of Wisdom"
+          },
+          {
+            "id": 868,
+            "name": "Egg Hunt"
+          },
+          {
+            "id": 900,
+            "name": "Samophlange"
+          },
+          {
+            "id": 775,
+            "name": "Journey into Thunder Bluff"
+          },
+          {
+            "id": 887,
+            "name": "Southsea Freebooters"
+          },
+          {
+            "id": 99080,
+            "name": "Drive Them Out"
+          },
+          {
+            "id": 763,
+            "name": "Rites of the Earthmother"
+          },
+          {
+            "id": 3091,
+            "name": "Simple Note"
+          },
+          {
+            "id": 97955,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96634,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 97959,
+            "name": "Camping 101: Mining"
+          },
+          {
+            "id": 97965,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 3301,
+            "name": "Mura Runetotem"
           },
           {
             "id": 896,
             "name": "Miner's Fortune"
           },
           {
-            "id": 96646,
+            "id": 875,
+            "name": "Harpy Lieutenants"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation"
+          },
+          {
+            "id": 767,
+            "name": "Rite of Vision"
+          },
+          {
+            "id": 96630,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 1094,
+            "name": "Further Instructions"
+          },
+          {
+            "id": 867,
+            "name": "Harpy Raiders"
+          },
+          {
+            "id": 96638,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 771,
+            "name": "Rite of Vision"
+          },
+          {
+            "id": 95508,
+            "name": "Unwelcome Guests"
+          },
+          {
+            "id": 872,
+            "name": "The Disruption Ends"
+          },
+          {
+            "id": 96626,
             "name": "Camping 101: Cooking"
           },
           {
-            "id": 776,
-            "name": "Rites of the Earthmother"
+            "id": 888,
+            "name": "Stolen Booty"
           },
           {
-            "id": 3369,
-            "name": "In Nightmares"
+            "id": 860,
+            "name": "Sergra Darkthorn"
           },
           {
-            "id": 97942,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 97948,
-            "name": "Camping 101: Mining"
+            "id": 8429,
+            "name": "Battle of Warsong Gulch"
           },
           {
             "id": 96655,
@@ -12336,288 +12498,100 @@
             "name": "The Glowing Shard"
           },
           {
-            "id": 892,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 446,
-            "name": "Thule Ravenclaw"
-          },
-          {
-            "id": 761,
-            "name": "Swoop Hunting"
-          },
-          {
-            "id": 97955,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 748,
-            "name": "Poison Water"
-          },
-          {
-            "id": 3261,
-            "name": "Jorn Skyseer"
-          },
-          {
-            "id": 3921,
-            "name": "Wenikee Boltbucket"
-          },
-          {
-            "id": 3376,
-            "name": "Break Sharptusk!"
-          },
-          {
-            "id": 97003,
-            "name": "Chol'aruk the Ravener"
-          },
-          {
-            "id": 99080,
-            "name": "Drive Them Out"
-          },
-          {
-            "id": 876,
-            "name": "Serena Bloodfeather"
-          },
-          {
-            "id": 749,
-            "name": "The Ravaged Caravan"
-          },
-          {
-            "id": 861,
-            "name": "The Hunter's Way"
-          },
-          {
-            "id": 96604,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 95495,
-            "name": "The Hermit Tanner"
-          },
-          {
-            "id": 1656,
-            "name": "A Task Unfinished"
-          },
-          {
-            "id": 1505,
-            "name": "Veteran Uzzek"
-          },
-          {
-            "id": 767,
-            "name": "Rite of Vision"
-          },
-          {
-            "id": 441,
-            "name": "Raleigh and the Undercity"
-          },
-          {
-            "id": 96606,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 97900,
-            "name": "Camping 101: Blacksmithing"
-          },
-          {
-            "id": 477,
-            "name": "Border Crossings"
-          },
-          {
-            "id": 448,
-            "name": "Report to Hadrec"
-          },
-          {
-            "id": 98248,
-            "name": "Shipping Label"
-          },
-          {
-            "id": 440,
-            "name": "The Engraved Ring"
-          },
-          {
-            "id": 900,
-            "name": "Samophlange"
-          },
-          {
-            "id": 97970,
+            "id": 97923,
             "name": "Camping 101: Mining"
-          },
-          {
-            "id": 5041,
-            "name": "Supplies for the Crossroads"
-          },
-          {
-            "id": 780,
-            "name": "The Battleboars"
-          },
-          {
-            "id": 894,
-            "name": "Samophlange"
-          },
-          {
-            "id": 1824,
-            "name": "Trial at the Field of Giants"
-          },
-          {
-            "id": 6548,
-            "name": "Avenge My Village"
-          },
-          {
-            "id": 1490,
-            "name": "Nara Wildmane"
-          },
-          {
-            "id": 96046,
-            "name": "Camping 101: Mining"
-          },
-          {
-            "id": 765,
-            "name": "Supervisor Fizsprocket"
-          },
-          {
-            "id": 97916,
-            "name": "Camping 101: Blacksmithing"
-          },
-          {
-            "id": 868,
-            "name": "Egg Hunt"
-          },
-          {
-            "id": 96628,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 743,
-            "name": "Dangers of the Windfury"
-          },
-          {
-            "id": 881,
-            "name": "Echeyakee"
-          },
-          {
-            "id": 867,
-            "name": "Harpy Raiders"
-          },
-          {
-            "id": 96608,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 878,
-            "name": "Tribes at War"
-          },
-          {
-            "id": 858,
-            "name": "Ignition"
-          },
-          {
-            "id": 744,
-            "name": "Preparation for Ceremony"
-          },
-          {
-            "id": 96638,
-            "name": "The Adventurer"
-          },
-          {
-            "id": 875,
-            "name": "Harpy Lieutenants"
-          },
-          {
-            "id": 99101,
-            "name": "Our Ancient Enemy"
-          },
-          {
-            "id": 96658,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 746,
-            "name": "Dwarven Digging"
-          },
-          {
-            "id": 1503,
-            "name": "Forged Steel"
-          },
-          {
-            "id": 478,
-            "name": "Maps and Runes"
-          },
-          {
-            "id": 1487,
-            "name": "Deviate Eradication"
-          },
-          {
-            "id": 3922,
-            "name": "Nugget Slugs"
-          },
-          {
-            "id": 8426,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 903,
-            "name": "Prowlers of the Barrens"
-          },
-          {
-            "id": 871,
-            "name": "Disrupt the Attacks"
           },
           {
             "id": 460,
             "name": "Resting in Pieces"
           },
           {
-            "id": 98247,
-            "name": "Shipping Label"
+            "id": 444,
+            "name": "Rot Hide Origins"
           },
           {
-            "id": 97326,
-            "name": "Rocks to Rests"
+            "id": 750,
+            "name": "The Hunt Continues"
           },
           {
-            "id": 877,
-            "name": "The Stagnant Oasis"
+            "id": 8368,
+            "name": "Battle of Warsong Gulch"
           },
           {
-            "id": 97952,
-            "name": "Camping 101: Blacksmithing"
+            "id": 772,
+            "name": "Rite of Vision"
           },
           {
-            "id": 99411,
-            "name": "Kyle's Gone Missing!"
+            "id": 844,
+            "name": "Plainstrider Menace"
           },
           {
-            "id": 962,
-            "name": "Serpentbloom"
+            "id": 1483,
+            "name": "Ziz Fizziks"
           },
           {
-            "id": 895,
-            "name": "WANTED: Baron Longshore"
+            "id": 96607,
+            "name": "The Great Outdoors"
           },
           {
-            "id": 880,
-            "name": "Altered Beings"
+            "id": 8428,
+            "name": "Battle of Warsong Gulch"
           },
           {
-            "id": 764,
-            "name": "The Venture Co."
+            "id": 865,
+            "name": "Raptor Horns"
           },
           {
-            "id": 97249,
-            "name": "Favorite Food"
+            "id": 876,
+            "name": "Serena Bloodfeather"
           },
           {
             "id": 863,
             "name": "The Escape"
           },
           {
-            "id": 97965,
-            "name": "Camping 101: First Aid"
+            "id": 3376,
+            "name": "Break Sharptusk!"
           },
           {
-            "id": 888,
-            "name": "Stolen Booty"
+            "id": 96606,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 97928,
+            "name": "Camping 101: Blacksmithing"
+          },
+          {
+            "id": 97948,
+            "name": "Camping 101: Mining"
+          },
+          {
+            "id": 754,
+            "name": "Winterhoof Cleansing"
+          },
+          {
+            "id": 92706,
+            "name": "WANTED: Bruuz"
+          },
+          {
+            "id": 96874,
+            "name": "This Is Spinal Axe"
+          },
+          {
+            "id": 890,
+            "name": "The Missing Shipment"
+          },
+          {
+            "id": 853,
+            "name": "Apothecary Zamah"
+          },
+          {
+            "id": 5052,
+            "name": "Blood Shards of Agamaggan"
+          },
+          {
+            "id": 478,
+            "name": "Maps and Runes"
           },
           {
             "id": 97935,
@@ -12628,384 +12602,556 @@
             "name": "Camping 101: First Aid"
           },
           {
-            "id": 755,
-            "name": "Rites of the Earthmother"
+            "id": 96646,
+            "name": "Camping 101: Cooking"
           },
           {
-            "id": 8429,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 6364,
-            "name": "Return to Jahan"
-          },
-          {
-            "id": 772,
-            "name": "Rite of Vision"
-          },
-          {
-            "id": 97919,
-            "name": "Camping 101: First Aid"
-          },
-          {
-            "id": 747,
-            "name": "The Hunt Begins"
-          },
-          {
-            "id": 97923,
-            "name": "Camping 101: Mining"
-          },
-          {
-            "id": 887,
-            "name": "Southsea Freebooters"
-          },
-          {
-            "id": 95494,
-            "name": "Bruised Pride and Lion Hides"
-          },
-          {
-            "id": 1060,
-            "name": "Letter to Jin'Zil"
-          },
-          {
-            "id": 771,
-            "name": "Rite of Vision"
-          },
-          {
-            "id": 6629,
-            "name": "Kill Grundig Darkcloud"
-          },
-          {
-            "id": 758,
-            "name": "Thunderhorn Cleansing"
-          },
-          {
-            "id": 756,
-            "name": "Thunderhorn Totem"
-          },
-          {
-            "id": 1130,
-            "name": "Melor Sends Word"
-          },
-          {
-            "id": 96874,
-            "name": "This Is Spinal Axe"
-          },
-          {
-            "id": 899,
-            "name": "Consumed by Hatred"
-          },
-          {
-            "id": 891,
-            "name": "The Guns of Northwatch"
-          },
-          {
-            "id": 1819,
-            "name": "Ulag the Cleaver"
-          },
-          {
-            "id": 96130,
-            "name": "Chakuyak"
-          },
-          {
-            "id": 854,
-            "name": "Journey to the Crossroads"
-          },
-          {
-            "id": 913,
-            "name": "Cry of the Thunderhawk"
-          },
-          {
-            "id": 97959,
-            "name": "Camping 101: Mining"
-          },
-          {
-            "id": 6363,
-            "name": "Tal the Wind Rider Master"
-          },
-          {
-            "id": 95998,
-            "name": "The Great Outdoors"
+            "id": 765,
+            "name": "Supervisor Fizsprocket"
           },
           {
             "id": 96605,
             "name": "The Great Outdoors"
           },
           {
-            "id": 754,
-            "name": "Winterhoof Cleansing"
-          },
-          {
-            "id": 443,
-            "name": "Rot Hide Ichor"
-          },
-          {
             "id": 1502,
             "name": "Thun'grim Firegaze"
           },
           {
-            "id": 97964,
+            "id": 97003,
+            "name": "Chol'aruk the Ravener"
+          },
+          {
+            "id": 97952,
             "name": "Camping 101: Blacksmithing"
-          },
-          {
-            "id": 99081,
-            "name": "Grim Tidings"
-          },
-          {
-            "id": 3091,
-            "name": "Simple Note"
-          },
-          {
-            "id": 95507,
-            "name": "Vrang's Game"
-          },
-          {
-            "id": 890,
-            "name": "The Missing Shipment"
-          },
-          {
-            "id": 95508,
-            "name": "Unwelcome Guests"
-          },
-          {
-            "id": 8428,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 869,
-            "name": "Raptor Thieves"
-          },
-          {
-            "id": 5052,
-            "name": "Blood Shards of Agamaggan"
-          },
-          {
-            "id": 751,
-            "name": "The Ravaged Caravan"
-          },
-          {
-            "id": 766,
-            "name": "Mazzranache"
-          },
-          {
-            "id": 905,
-            "name": "The Angry Scytheclaws"
-          },
-          {
-            "id": 914,
-            "name": "Leaders of the Fang"
-          },
-          {
-            "id": 901,
-            "name": "Samophlange"
-          },
-          {
-            "id": 6361,
-            "name": "A Bundle of Hides"
-          },
-          {
-            "id": 3281,
-            "name": "Stolen Silver"
-          },
-          {
-            "id": 92706,
-            "name": "WANTED: Bruuz"
-          },
-          {
-            "id": 763,
-            "name": "Rites of the Earthmother"
-          },
-          {
-            "id": 848,
-            "name": "Fungal Spores"
           },
           {
             "id": 479,
             "name": "Ambermill Investigations"
           },
           {
-            "id": 96634,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 96101,
-            "name": "The Great Outdoors"
-          },
-          {
-            "id": 3923,
-            "name": "Rilli Greasygob"
-          },
-          {
-            "id": 96629,
-            "name": "Camping 101: Cooking"
+            "id": 903,
+            "name": "Prowlers of the Barrens"
           },
           {
             "id": 753,
             "name": "A Humble Task"
           },
           {
-            "id": 96630,
+            "id": 97249,
+            "name": "Favorite Food"
+          },
+          {
+            "id": 1062,
+            "name": "Goblin Invaders"
+          },
+          {
+            "id": 97964,
+            "name": "Camping 101: Blacksmithing"
+          },
+          {
+            "id": 96656,
             "name": "The Adventurer"
           },
           {
-            "id": 1825,
-            "name": "Speak with Thun'grim"
+            "id": 743,
+            "name": "Dangers of the Windfury"
           },
           {
-            "id": 99079,
-            "name": "Longwalker Malah"
+            "id": 481,
+            "name": "Dalar's Analysis"
           },
           {
-            "id": 845,
-            "name": "The Zhevra"
+            "id": 96046,
+            "name": "Camping 101: Mining"
+          },
+          {
+            "id": 440,
+            "name": "The Engraved Ring"
+          },
+          {
+            "id": 746,
+            "name": "Dwarven Digging"
+          },
+          {
+            "id": 96608,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 899,
+            "name": "Consumed by Hatred"
+          },
+          {
+            "id": 6421,
+            "name": "Boulderslide Ravine"
+          },
+          {
+            "id": 95494,
+            "name": "Bruised Pride and Lion Hides"
           },
           {
             "id": 99108,
             "name": "Sparring Match"
           },
           {
-            "id": 482,
-            "name": "Dalaran's Intentions"
+            "id": 745,
+            "name": "Sharing the Land"
+          },
+          {
+            "id": 1060,
+            "name": "Letter to Jin'Zil"
           },
           {
             "id": 438,
             "name": "The Decrepit Ferry"
           },
           {
-            "id": 907,
-            "name": "Enraged Thunder Lizards"
+            "id": 848,
+            "name": "Fungal Spores"
           },
           {
-            "id": 1489,
-            "name": "Hamuul Runetotem"
+            "id": 776,
+            "name": "Rites of the Earthmother"
           },
           {
-            "id": 1492,
-            "name": "Wharfmaster Dizzywig"
+            "id": 96101,
+            "name": "The Great Outdoors"
           },
           {
-            "id": 96659,
-            "name": "The Adventurer"
+            "id": 913,
+            "name": "Cry of the Thunderhawk"
           },
           {
-            "id": 870,
-            "name": "The Forgotten Pools"
-          },
-          {
-            "id": 96661,
-            "name": "Camping 101: Cooking"
-          },
-          {
-            "id": 8430,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 8427,
-            "name": "Battle of Warsong Gulch"
-          },
-          {
-            "id": 444,
-            "name": "Rot Hide Origins"
-          },
-          {
-            "id": 97928,
-            "name": "Camping 101: Blacksmithing"
-          },
-          {
-            "id": 95621,
-            "name": "Trouble in the Valley"
-          },
-          {
-            "id": 97907,
-            "name": "Camping 101: Mining"
-          },
-          {
-            "id": 844,
-            "name": "Plainstrider Menace"
-          },
-          {
-            "id": 97253,
-            "name": "Parts and Pieces"
-          },
-          {
-            "id": 3301,
-            "name": "Mura Runetotem"
-          },
-          {
-            "id": 882,
-            "name": "Ishamuhale"
-          },
-          {
-            "id": 872,
-            "name": "The Disruption Ends"
-          },
-          {
-            "id": 833,
-            "name": "A Sacred Burial"
-          },
-          {
-            "id": 99082,
-            "name": "The High Chieftain"
-          },
-          {
-            "id": 773,
-            "name": "Rite of Wisdom"
-          },
-          {
-            "id": 865,
-            "name": "Raptor Horns"
-          },
-          {
-            "id": 6541,
-            "name": "Report to Kadrak"
-          },
-          {
-            "id": 860,
-            "name": "Sergra Darkthorn"
-          },
-          {
-            "id": 439,
-            "name": "Rot Hide Clues"
+            "id": 845,
+            "name": "The Zhevra"
           },
           {
             "id": 757,
             "name": "Rite of Strength"
           },
           {
-            "id": 96607,
-            "name": "The Great Outdoors"
+            "id": 879,
+            "name": "Betrayal from Within"
+          },
+          {
+            "id": 3922,
+            "name": "Nugget Slugs"
+          },
+          {
+            "id": 97970,
+            "name": "Camping 101: Mining"
+          },
+          {
+            "id": 893,
+            "name": "Weapons of Choice"
+          },
+          {
+            "id": 97326,
+            "name": "Rocks to Rests"
+          },
+          {
+            "id": 96047,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 95507,
+            "name": "Vrang's Game"
+          },
+          {
+            "id": 905,
+            "name": "The Angry Scytheclaws"
+          },
+          {
+            "id": 3369,
+            "name": "In Nightmares"
+          },
+          {
+            "id": 962,
+            "name": "Serpentbloom"
+          },
+          {
+            "id": 751,
+            "name": "The Ravaged Caravan"
+          },
+          {
+            "id": 1825,
+            "name": "Speak with Thun'grim"
+          },
+          {
+            "id": 854,
+            "name": "Journey to the Crossroads"
+          },
+          {
+            "id": 99101,
+            "name": "Our Ancient Enemy"
+          },
+          {
+            "id": 477,
+            "name": "Border Crossings"
           },
           {
             "id": 6981,
             "name": "The Glowing Shard"
           },
           {
+            "id": 764,
+            "name": "The Venture Co."
+          },
+          {
+            "id": 766,
+            "name": "Mazzranache"
+          },
+          {
+            "id": 3921,
+            "name": "Wenikee Boltbucket"
+          },
+          {
+            "id": 446,
+            "name": "Thule Ravenclaw"
+          },
+          {
+            "id": 97246,
+            "name": "Meal Appeal"
+          },
+          {
+            "id": 96661,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 6461,
+            "name": "Blood Feeders"
+          },
+          {
+            "id": 95998,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 1489,
+            "name": "Hamuul Runetotem"
+          },
+          {
+            "id": 6481,
+            "name": "Earthen Arise"
+          },
+          {
+            "id": 443,
+            "name": "Rot Hide Ichor"
+          },
+          {
+            "id": 6548,
+            "name": "Avenge My Village"
+          },
+          {
+            "id": 1491,
+            "name": "Smart Drinks"
+          },
+          {
+            "id": 6284,
+            "name": "Arachnophobia"
+          },
+          {
+            "id": 1486,
+            "name": "Deviate Hides"
+          },
+          {
+            "id": 6364,
+            "name": "Return to Jahan"
+          },
+          {
+            "id": 96604,
+            "name": "The Great Outdoors"
+          },
+          {
+            "id": 99079,
+            "name": "Longwalker Malah"
+          },
+          {
+            "id": 98247,
+            "name": "Shipping Label"
+          },
+          {
+            "id": 97942,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 8427,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 96628,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 878,
+            "name": "Tribes at War"
+          },
+          {
+            "id": 871,
+            "name": "Disrupt the Attacks"
+          },
+          {
+            "id": 744,
+            "name": "Preparation for Ceremony"
+          },
+          {
+            "id": 95495,
+            "name": "The Hermit Tanner"
+          },
+          {
             "id": 752,
             "name": "A Humble Task"
           },
           {
-            "id": 8368,
+            "id": 96044,
+            "name": "Camping 101: Blacksmithing"
+          },
+          {
+            "id": 780,
+            "name": "The Battleboars"
+          },
+          {
+            "id": 898,
+            "name": "Free From the Hold"
+          },
+          {
+            "id": 748,
+            "name": "Poison Water"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label"
+          },
+          {
+            "id": 902,
+            "name": "Samophlange"
+          },
+          {
+            "id": 8426,
             "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 448,
+            "name": "Report to Hadrec"
+          },
+          {
+            "id": 869,
+            "name": "Raptor Thieves"
+          },
+          {
+            "id": 747,
+            "name": "The Hunt Begins"
+          },
+          {
+            "id": 1498,
+            "name": "Path of Defense"
+          },
+          {
+            "id": 97250,
+            "name": "Wrongly Blamed, Justly Corrected"
+          },
+          {
+            "id": 97907,
+            "name": "Camping 101: Mining"
+          },
+          {
+            "id": 3923,
+            "name": "Rilli Greasygob"
+          },
+          {
+            "id": 892,
+            "name": "The Missing Shipment"
+          },
+          {
+            "id": 3261,
+            "name": "Jorn Skyseer"
+          },
+          {
+            "id": 97919,
+            "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 96627,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 882,
+            "name": "Ishamuhale"
+          },
+          {
+            "id": 99411,
+            "name": "Kyle's Gone Missing!"
+          },
+          {
+            "id": 1492,
+            "name": "Wharfmaster Dizzywig"
+          },
+          {
+            "id": 1819,
+            "name": "Ulag the Cleaver"
+          },
+          {
+            "id": 756,
+            "name": "Thunderhorn Totem"
+          },
+          {
+            "id": 914,
+            "name": "Leaders of the Fang"
+          },
+          {
+            "id": 482,
+            "name": "Dalaran's Intentions"
+          },
+          {
+            "id": 749,
+            "name": "The Ravaged Caravan"
           },
           {
             "id": 97939,
             "name": "Camping 101: Blacksmithing"
           },
           {
-            "id": 750,
-            "name": "The Hunt Continues"
+            "id": 3281,
+            "name": "Stolen Silver"
           },
           {
-            "id": 1483,
-            "name": "Ziz Fizziks"
+            "id": 8430,
+            "name": "Battle of Warsong Gulch"
+          },
+          {
+            "id": 881,
+            "name": "Echeyakee"
+          },
+          {
+            "id": 1487,
+            "name": "Deviate Eradication"
+          },
+          {
+            "id": 870,
+            "name": "The Forgotten Pools"
+          },
+          {
+            "id": 761,
+            "name": "Swoop Hunting"
+          },
+          {
+            "id": 1130,
+            "name": "Melor Sends Word"
+          },
+          {
+            "id": 439,
+            "name": "Rot Hide Clues"
+          },
+          {
+            "id": 95805,
+            "name": "Grace of An'she and Mu'sha"
+          },
+          {
+            "id": 880,
+            "name": "Altered Beings"
+          },
+          {
+            "id": 1069,
+            "name": "Deepmoss Spider Eggs"
+          },
+          {
+            "id": 99082,
+            "name": "The High Chieftain"
+          },
+          {
+            "id": 95621,
+            "name": "Trouble in the Valley"
+          },
+          {
+            "id": 6362,
+            "name": "Ride to Thunder Bluff"
+          },
+          {
+            "id": 6629,
+            "name": "Kill Grundig Darkcloud"
+          },
+          {
+            "id": 437,
+            "name": "The Dead Fields"
+          },
+          {
+            "id": 6361,
+            "name": "A Bundle of Hides"
+          },
+          {
+            "id": 6363,
+            "name": "Tal the Wind Rider Master"
+          },
+          {
+            "id": 97900,
+            "name": "Camping 101: Blacksmithing"
           },
           {
             "id": 3924,
             "name": "Samophlange Manual"
           },
           {
-            "id": 437,
-            "name": "The Dead Fields"
+            "id": 96629,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 5041,
+            "name": "Supplies for the Crossroads"
+          },
+          {
+            "id": 891,
+            "name": "The Guns of Northwatch"
+          },
+          {
+            "id": 1656,
+            "name": "A Task Unfinished"
+          },
+          {
+            "id": 901,
+            "name": "Samophlange"
+          },
+          {
+            "id": 1824,
+            "name": "Trial at the Field of Giants"
+          },
+          {
+            "id": 96658,
+            "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 858,
+            "name": "Ignition"
+          },
+          {
+            "id": 96659,
+            "name": "The Adventurer"
+          },
+          {
+            "id": 894,
+            "name": "Samophlange"
+          },
+          {
+            "id": 755,
+            "name": "Rites of the Earthmother"
+          },
+          {
+            "id": 96130,
+            "name": "Chakuyak"
+          },
+          {
+            "id": 99081,
+            "name": "Grim Tidings"
+          },
+          {
+            "id": 1505,
+            "name": "Veteran Uzzek"
+          },
+          {
+            "id": 441,
+            "name": "Raleigh and the Undercity"
+          },
+          {
+            "id": 861,
+            "name": "The Hunter's Way"
           }
         ],
         "history": [
@@ -13988,6 +14134,66 @@
             "id": 868,
             "name": "Egg Hunt",
             "firstSeen": "2026-11-30T06:40:00.530Z"
+          },
+          {
+            "id": 1093,
+            "name": "Super Reaper 6000",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 98093,
+            "name": "Field to Clear",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 1094,
+            "name": "Further Instructions",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 1062,
+            "name": "Goblin Invaders",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 879,
+            "name": "Betrayal from Within",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 893,
+            "name": "Weapons of Choice",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 6461,
+            "name": "Blood Feeders",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 6481,
+            "name": "Earthen Arise",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 6284,
+            "name": "Arachnophobia",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 97250,
+            "name": "Wrongly Blamed, Justly Corrected",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 1069,
+            "name": "Deepmoss Spider Eggs",
+            "firstSeen": "2026-12-06T18:21:22.770Z"
           }
         ]
       }
@@ -13995,7 +14201,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -14003,7 +14209,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "Normal",
-        "lastUpdated": "2026-12-06T04:43:27Z",
+        "lastUpdated": "2026-12-06T16:55:23Z",
         "professions": [
           {
             "name": "Mining",
@@ -14040,7 +14246,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 23.56,
+        "daysTracked": 23.81,
         "levelsPerDay": 0.59
       },
       "snapshots": [
@@ -14341,7 +14547,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -14411,7 +14617,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 4767,
@@ -22748,7 +22954,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-06T12:24:11.172Z",
+      "lastSeen": "2026-12-06T18:21:22.770Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -22756,16 +22962,16 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T05:23:52Z",
+        "lastUpdated": "2026-12-06T18:11:19Z",
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 144,
+            "skill": 145,
             "max": 150
           },
           {
             "name": "Enchanting",
-            "skill": 33,
+            "skill": 34,
             "max": 75
           },
           {
@@ -22775,7 +22981,7 @@
           },
           {
             "name": "First Aid",
-            "skill": 60,
+            "skill": 61,
             "max": 150
           }
         ],
@@ -22785,15 +22991,15 @@
       },
       "stats": {
         "skillsGained": {
-          "Tailoring": 74,
-          "Enchanting": 20,
+          "Tailoring": 75,
+          "Enchanting": 21,
           "Cooking": 2,
-          "First Aid": 55
+          "First Aid": 56
         },
         "levelsGained": 3,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 20.24,
+        "daysTracked": 20.49,
         "levelsPerDay": 0.15
       },
       "snapshots": [
@@ -23024,6 +23230,18 @@
             "Cooking": 3,
             "First Aid": 60
           }
+        },
+        {
+          "t": "2026-12-06T18:21:22.770Z",
+          "level": 13,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Tailoring": 145,
+            "Enchanting": 34,
+            "Cooking": 3,
+            "First Aid": 61
+          }
         }
       ],
       "person": "Dan",
@@ -23034,9 +23252,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T12:24:11.172Z",
+      "lastChecked": "2026-12-06T18:21:22.770Z",
       "questLog": {
-        "updatedAt": "2026-12-06T12:24:11.172Z",
+        "updatedAt": "2026-12-06T18:21:22.770Z",
         "completed": [
           {
             "id": 372,
