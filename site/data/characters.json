@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T18:21:22.770Z",
+  "generatedAt": "2026-12-07T00:42:15.299Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -55,7 +55,7 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 26.72,
+        "daysTracked": 26.99,
         "levelsPerDay": 0.67
       },
       "snapshots": [
@@ -425,7 +425,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -515,7 +515,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 4767,
@@ -3144,7 +3144,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3189,7 +3189,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 26.69,
+        "daysTracked": 26.95,
         "levelsPerDay": 0.45
       },
       "snapshots": [
@@ -3357,7 +3357,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3407,7 +3407,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 821,
@@ -5127,7 +5127,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5172,7 +5172,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 26.69,
+        "daysTracked": 26.95,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5203,7 +5203,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5223,7 +5223,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 95314,
@@ -6277,7 +6277,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6322,8 +6322,8 @@
         "levelsGained": 16,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 26.69,
-        "levelsPerDay": 0.6
+        "daysTracked": 26.95,
+        "levelsPerDay": 0.59
       },
       "snapshots": [
         {
@@ -6539,7 +6539,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6624,7 +6624,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 4767,
@@ -8533,7 +8533,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -8584,7 +8584,7 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 25.8,
+        "daysTracked": 26.06,
         "levelsPerDay": 0.81
       },
       "snapshots": [
@@ -9008,7 +9008,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -9108,7 +9108,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 372,
@@ -12013,7 +12013,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -12058,8 +12058,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 25.5,
-        "levelsPerDay": 0.55
+        "daysTracked": 25.76,
+        "levelsPerDay": 0.54
       },
       "snapshots": [
         {
@@ -12239,7 +12239,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -12319,7 +12319,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 758,
@@ -14201,7 +14201,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -14209,16 +14209,16 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "Normal",
-        "lastUpdated": "2026-12-06T16:55:23Z",
+        "lastUpdated": "2026-12-06T22:16:30Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 273,
+            "skill": 300,
             "max": 300
           },
           {
             "name": "Blacksmithing",
-            "skill": 237,
+            "skill": 250,
             "max": 300
           },
           {
@@ -14238,16 +14238,16 @@
       },
       "stats": {
         "skillsGained": {
-          "Mining": 74,
-          "Blacksmithing": 81,
+          "Mining": 101,
+          "Blacksmithing": 94,
           "Cooking": 0,
           "First Aid": 150
         },
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 23.81,
-        "levelsPerDay": 0.59
+        "daysTracked": 24.07,
+        "levelsPerDay": 0.58
       },
       "snapshots": [
         {
@@ -14537,6 +14537,18 @@
             "Cooking": 15,
             "First Aid": 300
           }
+        },
+        {
+          "t": "2026-12-07T00:42:15.299Z",
+          "level": 60,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Mining": 300,
+            "Blacksmithing": 250,
+            "Cooking": 15,
+            "First Aid": 300
+          }
         }
       ],
       "person": "Howard",
@@ -14547,7 +14559,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -14617,7 +14629,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 4767,
@@ -14852,6 +14864,10 @@
             "name": "The Vile Reef"
           },
           {
+            "id": 93444,
+            "name": "Bait the Beast"
+          },
+          {
             "id": 7728,
             "name": "STOLEN: Smithing Tuyere and Lookout's Spyglass"
           },
@@ -14870,6 +14886,10 @@
           {
             "id": 95793,
             "name": "Stemming the Demon Tide"
+          },
+          {
+            "id": 97319,
+            "name": "A Cousin Abroad"
           },
           {
             "id": 1153,
@@ -15108,6 +15128,10 @@
             "name": "Helcular's Revenge"
           },
           {
+            "id": 96301,
+            "name": "Power Wash"
+          },
+          {
             "id": 843,
             "name": "Gann's Reclamation"
           },
@@ -15130,6 +15154,10 @@
           {
             "id": 94438,
             "name": "A Lesson in Divinity"
+          },
+          {
+            "id": 93127,
+            "name": "Summit Sentries"
           },
           {
             "id": 3373,
@@ -15198,6 +15226,10 @@
           {
             "id": 1365,
             "name": "Khan Dez'hepah"
+          },
+          {
+            "id": 92169,
+            "name": "Paying Back the Pact"
           },
           {
             "id": 91500,
@@ -15640,6 +15672,10 @@
             "name": "Curse These Fat Fingers"
           },
           {
+            "id": 93584,
+            "name": "Cult Closure"
+          },
+          {
             "id": 94745,
             "name": "Carving a Path"
           },
@@ -15804,6 +15840,10 @@
             "name": "Stealing Knowledge"
           },
           {
+            "id": 92842,
+            "name": "A Cousin Abroad"
+          },
+          {
             "id": 1186,
             "name": "The Eighteenth Pilot"
           },
@@ -15898,6 +15938,10 @@
           {
             "id": 643,
             "name": "Sigil of Arathor"
+          },
+          {
+            "id": 93521,
+            "name": "Challenger of the Gods"
           },
           {
             "id": 890,
@@ -16296,6 +16340,10 @@
             "name": "Sticks and Bones"
           },
           {
+            "id": 96302,
+            "name": "Arch Absolution"
+          },
+          {
             "id": 2605,
             "name": "The Thirsty Goblin"
           },
@@ -16450,6 +16498,10 @@
           {
             "id": 517,
             "name": "Elixir of Agony"
+          },
+          {
+            "id": 93848,
+            "name": "Work Well Done"
           },
           {
             "id": 3481,
@@ -16728,6 +16780,10 @@
             "name": "To Show Due Judgment"
           },
           {
+            "id": 93422,
+            "name": "Blackthorne Blackout"
+          },
+          {
             "id": 98203,
             "name": "Witch Doctor Ti'ik"
           },
@@ -16770,6 +16826,10 @@
           {
             "id": 1178,
             "name": "Goblin Sponsorship"
+          },
+          {
+            "id": 92017,
+            "name": "Cleansing Winds"
           },
           {
             "id": 5726,
@@ -17180,6 +17240,10 @@
             "name": "Ott's Masterwork"
           },
           {
+            "id": 92833,
+            "name": "Ve'han's Fall"
+          },
+          {
             "id": 4243,
             "name": "Chasing A-Me 01"
           },
@@ -17242,6 +17306,10 @@
           {
             "id": 94483,
             "name": "Show Them How It's Done"
+          },
+          {
+            "id": 92533,
+            "name": "Twisted Tools"
           },
           {
             "id": 91883,
@@ -17472,6 +17540,10 @@
             "name": "Andron's Payment to Jediga"
           },
           {
+            "id": 99670,
+            "name": "Return to Jereman"
+          },
+          {
             "id": 97183,
             "name": "Blessed Arcanite Barding"
           },
@@ -17600,6 +17672,10 @@
             "name": "In Good Taste"
           },
           {
+            "id": 92016,
+            "name": "Rootwork"
+          },
+          {
             "id": 5561,
             "name": "Kodo Roundup"
           },
@@ -17696,6 +17772,10 @@
             "name": "Hemet Nesingwary"
           },
           {
+            "id": 93407,
+            "name": "A Thorn in the Paw"
+          },
+          {
             "id": 3281,
             "name": "Stolen Silver"
           },
@@ -17726,6 +17806,10 @@
           {
             "id": 567,
             "name": "Dangerous!"
+          },
+          {
+            "id": 93547,
+            "name": "A Thorny Solution"
           },
           {
             "id": 95036,
@@ -18094,6 +18178,10 @@
           {
             "id": 97331,
             "name": "Zimmix's Great Escape"
+          },
+          {
+            "id": 96303,
+            "name": "Memory Mist"
           },
           {
             "id": 1197,
@@ -22947,6 +23035,101 @@
             "id": 6582,
             "name": "The Test of Skulls, Scryer",
             "firstSeen": "2026-12-06T06:27:30.874Z"
+          },
+          {
+            "id": 93444,
+            "name": "Bait the Beast",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 97319,
+            "name": "A Cousin Abroad",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 96301,
+            "name": "Power Wash",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93127,
+            "name": "Summit Sentries",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92169,
+            "name": "Paying Back the Pact",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93584,
+            "name": "Cult Closure",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92842,
+            "name": "A Cousin Abroad",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93521,
+            "name": "Challenger of the Gods",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 96302,
+            "name": "Arch Absolution",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93848,
+            "name": "Work Well Done",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93422,
+            "name": "Blackthorne Blackout",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92017,
+            "name": "Cleansing Winds",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92833,
+            "name": "Ve'han's Fall",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92533,
+            "name": "Twisted Tools",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 99670,
+            "name": "Return to Jereman",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 92016,
+            "name": "Rootwork",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93407,
+            "name": "A Thorn in the Paw",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 93547,
+            "name": "A Thorny Solution",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 96303,
+            "name": "Memory Mist",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
           }
         ]
       }
@@ -22954,7 +23137,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-06T18:21:22.770Z",
+      "lastSeen": "2026-12-07T00:42:15.299Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -22962,7 +23145,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T18:11:19Z",
+        "lastUpdated": "2026-12-07T00:34:45Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -22985,7 +23168,7 @@
             "max": 150
           }
         ],
-        "level": 13,
+        "level": 14,
         "itemLevel": null,
         "honorableKills": 0
       },
@@ -22996,11 +23179,11 @@
           "Cooking": 2,
           "First Aid": 56
         },
-        "levelsGained": 3,
+        "levelsGained": 4,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 20.49,
-        "levelsPerDay": 0.15
+        "daysTracked": 20.75,
+        "levelsPerDay": 0.19
       },
       "snapshots": [
         {
@@ -23242,6 +23425,18 @@
             "Cooking": 3,
             "First Aid": 61
           }
+        },
+        {
+          "t": "2026-12-07T00:42:15.299Z",
+          "level": 14,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Tailoring": 145,
+            "Enchanting": 34,
+            "Cooking": 3,
+            "First Aid": 61
+          }
         }
       ],
       "person": "Dan",
@@ -23252,9 +23447,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-06T18:21:22.770Z",
+      "lastChecked": "2026-12-07T00:42:15.299Z",
       "questLog": {
-        "updatedAt": "2026-12-06T18:21:22.770Z",
+        "updatedAt": "2026-12-07T00:42:15.299Z",
         "completed": [
           {
             "id": 372,
@@ -23321,12 +23516,20 @@
             "name": "Hides for the Forsaken"
           },
           {
+            "id": 445,
+            "name": "Delivery to Silverpine Forest"
+          },
+          {
             "id": 96634,
             "name": "Camping 101: Cooking"
           },
           {
             "id": 97965,
             "name": "Camping 101: First Aid"
+          },
+          {
+            "id": 6323,
+            "name": "Ride to the Undercity"
           },
           {
             "id": 96630,
@@ -23377,6 +23580,10 @@
             "name": "The Scarlet Crusade"
           },
           {
+            "id": 5659,
+            "name": "<NYI> Touch of Weakness"
+          },
+          {
             "id": 380,
             "name": "Night Web's Hollow"
           },
@@ -23405,6 +23612,10 @@
             "name": "At War With The Scarlet Crusade"
           },
           {
+            "id": 5662,
+            "name": "Touch of Weakness"
+          },
+          {
             "id": 359,
             "name": "Forsaken Duties"
           },
@@ -23415,6 +23626,10 @@
           {
             "id": 364,
             "name": "The Mindless Ones"
+          },
+          {
+            "id": 478,
+            "name": "Maps and Runes"
           },
           {
             "id": 97903,
@@ -23449,6 +23664,10 @@
             "name": "Rude Awakening"
           },
           {
+            "id": 481,
+            "name": "Dalar's Analysis"
+          },
+          {
             "id": 86784,
             "name": "Sticks and Bones"
           },
@@ -23467,6 +23686,14 @@
           {
             "id": 360,
             "name": "Return to the Magistrate"
+          },
+          {
+            "id": 1359,
+            "name": "Zinge's Delivery"
+          },
+          {
+            "id": 429,
+            "name": "Wild Hearts"
           },
           {
             "id": 383,
@@ -23489,6 +23716,10 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 6321,
+            "name": "Supplying the Sepulcher"
+          },
+          {
             "id": 97925,
             "name": "Camping 101: Tailoring"
           },
@@ -23509,12 +23740,20 @@
             "name": "A New Plague"
           },
           {
+            "id": 477,
+            "name": "Border Crossings"
+          },
+          {
             "id": 411,
             "name": "The Prodigal Lich Returns"
           },
           {
             "id": 426,
             "name": "The Mills Overrun"
+          },
+          {
+            "id": 5661,
+            "name": "Touch of Weakness"
           },
           {
             "id": 376,
@@ -23561,8 +23800,20 @@
             "name": "Camping 101: Tailoring"
           },
           {
+            "id": 449,
+            "name": "The Deathstalkers' Report"
+          },
+          {
+            "id": 421,
+            "name": "Prove Your Worth"
+          },
+          {
             "id": 492,
             "name": "A New Plague"
+          },
+          {
+            "id": 5663,
+            "name": "Touch of Weakness"
           },
           {
             "id": 366,
@@ -23593,12 +23844,20 @@
             "name": "Camping 101: Enchanting"
           },
           {
+            "id": 482,
+            "name": "Dalaran's Intentions"
+          },
+          {
             "id": 98389,
             "name": "A Light in the Darkness"
           },
           {
             "id": 362,
             "name": "The Haunted Mills"
+          },
+          {
+            "id": 435,
+            "name": "Escorting Erland"
           },
           {
             "id": 404,
@@ -23613,6 +23872,10 @@
             "name": "Tomb Weed"
           },
           {
+            "id": 5660,
+            "name": "Touch of Weakness"
+          },
+          {
             "id": 97972,
             "name": "Camping 101: Tailoring"
           },
@@ -23621,8 +23884,20 @@
             "name": "Deaths in the Family"
           },
           {
+            "id": 3221,
+            "name": "Speak with Renferrel"
+          },
+          {
+            "id": 437,
+            "name": "The Dead Fields"
+          },
+          {
             "id": 371,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 5658,
+            "name": "Touch of Weakness"
           },
           {
             "id": 96057,
@@ -23635,6 +23910,10 @@
           {
             "id": 590,
             "name": "A Rogue's Deal"
+          },
+          {
+            "id": 6322,
+            "name": "Michael Garrett"
           },
           {
             "id": 96658,
@@ -24148,6 +24427,111 @@
             "id": 411,
             "name": "The Prodigal Lich Returns",
             "firstSeen": "2026-12-01T00:56:11.848Z"
+          },
+          {
+            "id": 445,
+            "name": "Delivery to Silverpine Forest",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 6323,
+            "name": "Ride to the Undercity",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5659,
+            "name": "<NYI> Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5662,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 478,
+            "name": "Maps and Runes",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 481,
+            "name": "Dalar's Analysis",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 1359,
+            "name": "Zinge's Delivery",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 429,
+            "name": "Wild Hearts",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 6321,
+            "name": "Supplying the Sepulcher",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 477,
+            "name": "Border Crossings",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5661,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 449,
+            "name": "The Deathstalkers' Report",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 421,
+            "name": "Prove Your Worth",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5663,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 482,
+            "name": "Dalaran's Intentions",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 435,
+            "name": "Escorting Erland",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5660,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 3221,
+            "name": "Speak with Renferrel",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 437,
+            "name": "The Dead Fields",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 5658,
+            "name": "Touch of Weakness",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
+          },
+          {
+            "id": 6322,
+            "name": "Michael Garrett",
+            "firstSeen": "2026-12-07T00:42:15.299Z"
           }
         ]
       },
@@ -24174,6 +24558,16 @@
           "variants": {
             "sd": "screenshots/vivamus-defenestrata_us/20261203_vivamus-defenestrata_LEVEL13_SD.png",
             "hd": "screenshots/vivamus-defenestrata_us/20261203_vivamus-defenestrata_LEVEL13_HD.png"
+          },
+          "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-07T00:42:15.299Z",
+          "level": 14,
+          "path": "screenshots/vivamus-defenestrata_us/20261207_vivamus-defenestrata_LEVEL14_SD.png",
+          "variants": {
+            "sd": "screenshots/vivamus-defenestrata_us/20261207_vivamus-defenestrata_LEVEL14_SD.png",
+            "hd": "screenshots/vivamus-defenestrata_us/20261207_vivamus-defenestrata_LEVEL14_HD.png"
           },
           "renderMode": "sd-hd"
         }
