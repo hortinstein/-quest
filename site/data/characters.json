@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T00:42:15.299Z",
+  "generatedAt": "2026-12-07T06:39:13.278Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T17:54:28Z",
+        "lastUpdated": "2026-12-07T04:29:58Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -32,7 +32,7 @@
           {
             "name": "Fishing",
             "skill": 53,
-            "max": 75
+            "max": 150
           },
           {
             "name": "First Aid",
@@ -55,8 +55,8 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 26.99,
-        "levelsPerDay": 0.67
+        "daysTracked": 27.24,
+        "levelsPerDay": 0.66
       },
       "snapshots": [
         {
@@ -425,7 +425,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -515,7 +515,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 4767,
@@ -622,6 +622,10 @@
             "name": "The Ashenvale Hunt"
           },
           {
+            "id": 1153,
+            "name": "A New Ore Sample"
+          },
+          {
             "id": 96652,
             "name": "The Adventurer"
           },
@@ -708,6 +712,10 @@
           {
             "id": 408,
             "name": "The Family Crypt"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation"
           },
           {
             "id": 96630,
@@ -972,6 +980,10 @@
           {
             "id": 4821,
             "name": "Alien Egg"
+          },
+          {
+            "id": 1361,
+            "name": "Regthar Deathgate"
           },
           {
             "id": 96656,
@@ -1254,6 +1266,10 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 6571,
+            "name": "Warsong Supplies"
+          },
+          {
             "id": 6481,
             "name": "Earthen Arise"
           },
@@ -1286,6 +1302,10 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 98247,
+            "name": "Shipping Label"
+          },
+          {
             "id": 97281,
             "name": "A Simmering Storm"
           },
@@ -1316,6 +1336,10 @@
           {
             "id": 834,
             "name": "Winds in the Desert"
+          },
+          {
+            "id": 824,
+            "name": "Je'neu of the Earthen Ring"
           },
           {
             "id": 97956,
@@ -1360,6 +1384,10 @@
           {
             "id": 96241,
             "name": "Talkin' bout Toxins, Mon"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label"
           },
           {
             "id": 97908,
@@ -1444,6 +1472,10 @@
           {
             "id": 97891,
             "name": "Prompt Potion Runner"
+          },
+          {
+            "id": 97985,
+            "name": "Thundering Hearts"
           },
           {
             "id": 1492,
@@ -3137,6 +3169,46 @@
             "id": 5658,
             "name": "Touch of Weakness",
             "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 1153,
+            "name": "A New Ore Sample",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 1361,
+            "name": "Regthar Deathgate",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 6571,
+            "name": "Warsong Supplies",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 98247,
+            "name": "Shipping Label",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 824,
+            "name": "Je'neu of the Earthen Ring",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 97985,
+            "name": "Thundering Hearts",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
           }
         ]
       }
@@ -3144,7 +3216,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3189,8 +3261,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 26.95,
-        "levelsPerDay": 0.45
+        "daysTracked": 27.2,
+        "levelsPerDay": 0.44
       },
       "snapshots": [
         {
@@ -3357,7 +3429,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3407,7 +3479,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 821,
@@ -5127,7 +5199,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5172,7 +5244,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 26.95,
+        "daysTracked": 27.2,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5203,7 +5275,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5223,7 +5295,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 95314,
@@ -6277,7 +6349,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6285,15 +6357,20 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T06:36:56Z",
+        "lastUpdated": "2026-12-07T04:30:31Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 57,
+            "skill": 58,
             "max": 75
           },
           {
             "name": "Blacksmithing",
+            "skill": 1,
+            "max": 75
+          },
+          {
+            "name": "Cooking",
             "skill": 1,
             "max": 75
           },
@@ -6308,22 +6385,23 @@
             "max": 75
           }
         ],
-        "level": 28,
+        "level": 29,
         "itemLevel": null,
         "honorableKills": 1
       },
       "stats": {
         "skillsGained": {
-          "Mining": 56,
+          "Mining": 57,
           "Blacksmithing": 0,
+          "Cooking": 0,
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 16,
+        "levelsGained": 17,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 26.95,
-        "levelsPerDay": 0.59
+        "daysTracked": 27.2,
+        "levelsPerDay": 0.63
       },
       "snapshots": [
         {
@@ -6529,6 +6607,19 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-07T06:39:13.278Z",
+          "level": 29,
+          "itemLevel": null,
+          "honorableKills": 1,
+          "skills": {
+            "Mining": 58,
+            "Blacksmithing": 1,
+            "Cooking": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -6539,7 +6630,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6620,11 +6711,21 @@
             "hd": "screenshots/atlasian-nwen_us/20261206_atlasian-nwen_LEVEL28_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-07T06:39:13.278Z",
+          "level": 29,
+          "path": "screenshots/atlasian-nwen_us/20261207_atlasian-nwen_LEVEL29_SD.png",
+          "variants": {
+            "sd": "screenshots/atlasian-nwen_us/20261207_atlasian-nwen_LEVEL29_SD.png",
+            "hd": "screenshots/atlasian-nwen_us/20261207_atlasian-nwen_LEVEL29_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 4767,
@@ -6719,6 +6820,10 @@
             "name": "The Ashenvale Hunt"
           },
           {
+            "id": 1153,
+            "name": "A New Ore Sample"
+          },
+          {
             "id": 94427,
             "name": "A Lesson in Divinity"
           },
@@ -6769,6 +6874,10 @@
           {
             "id": 408,
             "name": "The Family Crypt"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation"
           },
           {
             "id": 94438,
@@ -7055,6 +7164,10 @@
             "name": "Time To Strike"
           },
           {
+            "id": 6562,
+            "name": "Trouble in the Deeps"
+          },
+          {
             "id": 879,
             "name": "Betrayal from Within"
           },
@@ -7105,6 +7218,10 @@
           {
             "id": 97292,
             "name": "Unending Torment"
+          },
+          {
+            "id": 6504,
+            "name": "The Lost Pages"
           },
           {
             "id": 962,
@@ -7179,6 +7296,10 @@
             "name": "The Great Outdoors"
           },
           {
+            "id": 98247,
+            "name": "Shipping Label"
+          },
+          {
             "id": 97281,
             "name": "A Simmering Storm"
           },
@@ -7215,6 +7336,10 @@
             "name": "Return to Thunder Bluff"
           },
           {
+            "id": 824,
+            "name": "Je'neu of the Earthen Ring"
+          },
+          {
             "id": 398,
             "name": "WANTED: Maggot Eye"
           },
@@ -7237,6 +7362,10 @@
           {
             "id": 96241,
             "name": "Talkin' bout Toxins, Mon"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label"
           },
           {
             "id": 96899,
@@ -7289,6 +7418,10 @@
           {
             "id": 1918,
             "name": "The Befouled Element"
+          },
+          {
+            "id": 6641,
+            "name": "Vorsha the Lasher"
           },
           {
             "id": 96627,
@@ -7457,6 +7590,10 @@
           {
             "id": 407,
             "name": "Fields of Grief"
+          },
+          {
+            "id": 1145,
+            "name": "The Swarm Grows"
           },
           {
             "id": 94434,
@@ -8526,6 +8663,51 @@
             "id": 1197,
             "name": "The Sacred Flame",
             "firstSeen": "2026-12-06T12:24:11.172Z"
+          },
+          {
+            "id": 1153,
+            "name": "A New Ore Sample",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 843,
+            "name": "Gann's Reclamation",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 6562,
+            "name": "Trouble in the Deeps",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 6504,
+            "name": "The Lost Pages",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 98247,
+            "name": "Shipping Label",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 824,
+            "name": "Je'neu of the Earthen Ring",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 98248,
+            "name": "Shipping Label",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 6641,
+            "name": "Vorsha the Lasher",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
+          },
+          {
+            "id": 1145,
+            "name": "The Swarm Grows",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
           }
         ]
       }
@@ -8533,7 +8715,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -8541,16 +8723,16 @@
         "race": "Undead",
         "className": "Mage",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-06T18:19:18Z",
+        "lastUpdated": "2026-12-07T01:32:33Z",
         "professions": [
           {
             "name": "Skinning",
-            "skill": 224,
+            "skill": 225,
             "max": 225
           },
           {
             "name": "Herbalism",
-            "skill": 90,
+            "skill": 91,
             "max": 150
           },
           {
@@ -8569,23 +8751,23 @@
             "max": 150
           }
         ],
-        "level": 37,
+        "level": 38,
         "itemLevel": null,
         "honorableKills": 506
       },
       "stats": {
         "skillsGained": {
-          "Skinning": 111,
-          "Herbalism": 86,
+          "Skinning": 112,
+          "Herbalism": 87,
           "Cooking": 174,
           "Fishing": 106,
           "First Aid": 39
         },
-        "levelsGained": 21,
+        "levelsGained": 22,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 26.06,
-        "levelsPerDay": 0.81
+        "daysTracked": 26.31,
+        "levelsPerDay": 0.84
       },
       "snapshots": [
         {
@@ -8998,6 +9180,19 @@
             "Fishing": 108,
             "First Aid": 111
           }
+        },
+        {
+          "t": "2026-12-07T06:39:13.278Z",
+          "level": 38,
+          "itemLevel": null,
+          "honorableKills": 506,
+          "skills": {
+            "Skinning": 225,
+            "Herbalism": 91,
+            "Cooking": 225,
+            "Fishing": 108,
+            "First Aid": 111
+          }
         }
       ],
       "person": "Dan",
@@ -9008,7 +9203,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -9104,11 +9299,21 @@
             "hd": "screenshots/ignivomous-defenestrata_us/20261206_ignivomous-defenestrata_LEVEL37_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-07T06:39:13.278Z",
+          "level": 38,
+          "path": "screenshots/ignivomous-defenestrata_us/20261207_ignivomous-defenestrata_LEVEL38_SD.png",
+          "variants": {
+            "sd": "screenshots/ignivomous-defenestrata_us/20261207_ignivomous-defenestrata_LEVEL38_SD.png",
+            "hd": "screenshots/ignivomous-defenestrata_us/20261207_ignivomous-defenestrata_LEVEL38_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 372,
@@ -9217,6 +9422,10 @@
           {
             "id": 4542,
             "name": "Message to Freewind Post"
+          },
+          {
+            "id": 507,
+            "name": "Lord Aliden Perenolde"
           },
           {
             "id": 97955,
@@ -12006,6 +12215,11 @@
             "id": 1051,
             "name": "Vorrel's Revenge",
             "firstSeen": "2026-12-06T18:21:22.770Z"
+          },
+          {
+            "id": 507,
+            "name": "Lord Aliden Perenolde",
+            "firstSeen": "2026-12-07T06:39:13.278Z"
           }
         ]
       }
@@ -12013,7 +12227,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -12058,7 +12272,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 25.76,
+        "daysTracked": 26.01,
         "levelsPerDay": 0.54
       },
       "snapshots": [
@@ -12239,7 +12453,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -12319,7 +12533,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 758,
@@ -14201,7 +14415,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -14246,7 +14460,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 24.07,
+        "daysTracked": 24.32,
         "levelsPerDay": 0.58
       },
       "snapshots": [
@@ -14559,7 +14773,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -14629,7 +14843,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 4767,
@@ -23137,7 +23351,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-07T00:42:15.299Z",
+      "lastSeen": "2026-12-07T06:39:13.278Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -23182,7 +23396,7 @@
         "levelsGained": 4,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 20.75,
+        "daysTracked": 21,
         "levelsPerDay": 0.19
       },
       "snapshots": [
@@ -23447,9 +23661,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-07T00:42:15.299Z",
+      "lastChecked": "2026-12-07T06:39:13.278Z",
       "questLog": {
-        "updatedAt": "2026-12-07T00:42:15.299Z",
+        "updatedAt": "2026-12-07T06:39:13.278Z",
         "completed": [
           {
             "id": 372,
