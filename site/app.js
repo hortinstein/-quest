@@ -404,7 +404,7 @@ function openGearHistory(character) {
   $('gear-note').textContent = character.captureError
     ? `${character.captureError} The next collection will retry the current level.`
     : captures.length
-      ? 'Saved at the first capture and each observed level change. Levels between checks may be skipped.'
+      ? 'Saved on level changes and at level 60 when equipped items or permanent enchants change. Changes between checks may be missed.'
       : 'The first screenshot will appear after a successful capture in the next collection.';
   const gallery = $('gear-gallery');
   const figure = $('gear-figure');
@@ -427,7 +427,13 @@ function openGearHistory(character) {
 
 
   const captureUrl = (capture) => variantPath(capture).split('/').map(encodeURIComponent).join('/');
-  const captureLabel = (capture) => `Level ${capture.level} · ${dateTime.format(new Date(capture.t))}`;
+  function captureLabel(capture) {
+    const label = `Level ${capture.level} · ${dateTime.format(new Date(capture.t))}`;
+    if (!capture.gear) return label;
+    if (!capture.changedSlots?.length) return label + ' · Gear baseline';
+    const slots = capture.changedSlots.map(slot => slot.replace(/([A-Z])/g, ' $1').toLowerCase());
+    return label + ' · Changed ' + slots.join(', ');
+  }
   function showCapture(capture) {
     selectedCapture = capture;
     qualityButtons();
