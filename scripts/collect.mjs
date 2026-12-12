@@ -7,6 +7,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+import { gearSnapshot, changedSlots } from './gear.mjs';
 import { createQuestLookup } from './quests.mjs';
 
 const REGIONS = new Set(['us', 'eu', 'kr', 'tw']);
@@ -114,7 +115,10 @@ async function lookup(entry, http) {
     if (!response.ok) return { status: 'error', message: `Armory returned HTTP ${response.status}.` };
     const character = extractCharacter(await response.text());
     if (!character) return { status: 'error', message: 'No character data on the armory page. Its format may have changed.' };
-    return { status: 'ok', profile: toProfile(character) };
+    return {
+      status: 'ok', profile: toProfile(character),
+      gear: character.level === 60 ? gearSnapshot(character.gear) : null,
+    };
   } catch (error) {
     return { status: 'error', message: `Request failed: ${error.message}` };
   }
@@ -248,13 +252,24 @@ export async function collect({
       // Missing history seeds existing characters too. Compare with the last
       // successful capture so a failed screenshot is retried on the next run.
       const lastCapture = character.gearCaptures?.at(-1);
+      const gear = outcome.gear;
+      const priorGear = lastCapture?.level === 60 ? lastCapture.gear : null;
+      const changes = gear && priorGear ? changedSlots(priorGear, gear) : [];
+      // Older captures have no equipment metadata. Seed a fresh pair once.
       const needsCapture = lastCapture?.level !== level
+        || (gear && (!priorGear || changes.length > 0))
         || (gearRenderMode && lastCapture?.renderMode !== gearRenderMode);
-      if (captureGear && Number.isInteger(level) && needsCapture) {
+      if (captureGear && level === 60 && !gear) {
+        character.captureError = 'Level 60 equipment unavailable. Gear comparison will retry next run.';
+      } else if (captureGear && Number.isInteger(level) && needsCapture) {
         try {
-          const captured = await captureGear(character, now);
+          const captured = await captureGear(character, now, gear);
           const image = typeof captured === 'string' ? { path: captured } : captured;
-          (character.gearCaptures ??= []).push({ t: timestamp, level, ...image, ...(gearRenderMode ? { renderMode: gearRenderMode } : {}) });
+          (character.gearCaptures ??= []).push({
+            t: timestamp, level, ...image,
+            ...(gearRenderMode ? { renderMode: gearRenderMode } : {}),
+            ...(gear ? { gear, changedSlots: changes } : {}),
+          });
           character.captureError = null;
         } catch (error) {
           capturesFailed += 1;

@@ -215,3 +215,59 @@ test('refreshes a legacy render once for paired SD/HD mode and retries failures 
   });
   assert.equal(unchanged.data.characters[0].gearCaptures.length, 2);
 });
+
+test('level 60 tracks item and enchant changes against the last saved pair', async () => {
+  const legacy = { level: 60, path: 'old.png', renderMode: 'sd-hd' };
+  const previous = { characters: [{ key: entries[0].key, snapshots: [], gearCaptures: [legacy] }] };
+  const history = previous.characters[0].gearCaptures;
+  let attempts = 0;
+  const check = (gear, fail = false) => collect({
+    entries, previous, sleep, gearRenderMode: 'sd-hd',
+    fetchImpl: site(() => page(character(60, { gear }))).fetchImpl,
+    captureGear: async (_, now, expected) => {
+      attempts++;
+      assert.ok(expected);
+      if (fail) throw new Error('HD failed');
+      const sd = attempts + '_SD.png';
+      return { path: sd, variants: { sd, hd: attempts + '_HD.png' } };
+    },
+  });
+  const chest = { item: { id: 12108 } };
+  const initial = { chest, weapon: { id: 12969 } };
+  await check(initial);
+  assert.equal(history.length, 2);
+  assert.deepEqual(history[1].changedSlots, []);
+  await check({ weapon: { id: 12969, durability: 3, enchantments: [
+    { enchantment_id: 1703, enchantment_slot: { type: 'TEMPORARY' } },
+  ] }, chest });
+  for (const missing of [undefined, {}, { chest, weapon: {} }]) await check(missing);
+  assert.equal(attempts, 1);
+  const swap = { chest, weapon: { id: 13983 } };
+  assert.equal((await check(swap, true)).capturesFailed, 1);
+  assert.equal(history.length, 2);
+  await check(swap);
+  assert.deepEqual(history.at(-1).changedSlots, ['weapon']);
+  assert.equal(history.at(-1).variants.hd, '3_HD.png');
+  await check(swap);
+  assert.equal(attempts, 3);
+  const enchanted = { ...chest, enchantments: [{ enchantment_id: 101, enchantment_slot: { type: 'PERMANENT' } }] };
+  await check({ ...swap, chest: enchanted });
+  assert.deepEqual(history.at(-1).changedSlots, ['chest']);
+  await check({ chest: enchanted });
+  assert.deepEqual(history.at(-1).changedSlots, ['weapon']);
+  await check(initial);
+  assert.deepEqual(history.at(-1).changedSlots, ['chest', 'weapon']);
+  assert.deepEqual(history[0], { level: 60, path: 'old.png', renderMode: 'sd-hd' });
+});
+
+test('leveling captures still happen once per observed level including reaching 60', async () => {
+  let previous;
+  const captured = [];
+  for (const [level, id] of [[59, 1], [59, 2], [60, 2], [60, 2], [60, 3]]) {
+    previous = (await collect({
+      entries, previous, sleep, fetchImpl: site(() => page(character(level, { gear: { chest: { id } } }))).fetchImpl,
+      captureGear: async () => { captured.push([level, id]); return 'test.png'; },
+    })).data;
+  }
+  assert.deepEqual(captured, [[59, 1], [60, 2], [60, 3]]);
+});
