@@ -1,7 +1,7 @@
-import { dungeonQuests } from './dungeons.js';
 import { loadQuestCatalog } from './quest-catalog.js';
 import { eligibleIncompleteQuests, questChains, questPartners, sharedQuests } from './quest-planner.js';
-import { zonePositions, dungeonRanges } from './leveling-data.js';
+import { dungeonQuests } from './dungeons.js';
+import { dungeonRanges, zonePositions } from './leveling-data.js';
 
 function node(tag, text, props = {}) {
   return Object.assign(document.createElement(tag), { textContent: text }, props);
@@ -58,41 +58,8 @@ export function setupQuestLog(characters) {
   let catalogError = false;
   let byId = new Map();
   let chains = new Map();
-  let first = 0;
   let dungeonIds = new Set();
-  let typeFilter = '';
-  const types = { '': 'All types', Dungeon: 'Dungeon', Chain: 'Chain', Other: 'Other', Unknown: 'Uncataloged' };
-  const typeOf = id => dungeonIds.has(id) ? 'Dungeon' : chains.has(id) ? 'Chain' : byId.has(id) ? 'Other' : 'Unknown';
-  for (const [type, label] of Object.entries(types)) {
-    const button = node('button', label, { type: 'button' });
-    button.dataset.type = type;
-    button.addEventListener('click', () => {
-      typeFilter = type;
-      resetList();
-    });
-    $('types').append(button);
-  }
-
-  function overview(matches) {
-    detail.replaceChildren(node('h3', 'Top zones'), node('p', 'Select a zone to filter the list, or open a quest for details.', { className: 'muted' }));
-    const counts = new Map();
-    for (const { zone } of matches) {
-      if (zone) counts.set(zone, (counts.get(zone) ?? 0) + 1);
-    }
-    const top = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 6);
-    for (const [zone, count] of top) {
-      const button = node('button', zone, { className: 'zone-count', type: 'button' });
-      button.append(node('strong', count));
-      button.style.setProperty('--width', (count / top[0][1] * 100) + '%');
-      button.addEventListener('click', () => {
-        zoneFilter.value = zone;
-        resetList();
-        zoneFilter.focus();
-      });
-      detail.append(button);
-    }
-    if (!top.length) detail.replaceChildren(node('p', 'Select a quest or enter a quest ID.'));
-  }
+  let first = 0;
   const groupBy = $('quest-group');
   const zoneFilter = $('quest-zone');
   const eligibleOnly = $('quest-eligible');
@@ -139,17 +106,10 @@ export function setupQuestLog(characters) {
       ...zones.map((name) => node('option', name, { value: name })));
     if (zones.includes(zone)) zoneFilter.value = zone;
     if (view === 'party') records = sharedQuests(catalog ?? [], selectedCharacter(), characters);
-    const filtered = records.map((quest) => ({ ...byId.get(quest.id), ...quest,
+    const matches = records.map((quest) => ({ ...byId.get(quest.id), ...quest,
       name: quest.name ?? byId.get(quest.id)?.name }))
       .filter(({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
         && [id, name, zone, chains.get(id)?.name].some((value) => String(value ?? '').toLowerCase().includes(query)));
-    const matches = typeFilter ? filtered.filter(q => typeOf(q.id) === typeFilter) : filtered;
-    $('types').hidden = !catalog;
-    for (const button of $('types').children) {
-      button.setAttribute('aria-pressed', String(button.dataset.type === typeFilter));
-    }
-    $('result-count').textContent = matches.length.toLocaleString() + (matches.length === 1 ? ' quest' : ' quests');
-    if (!selection) overview(matches);
     const summary = current?.completed
       ? `${quests.length.toLocaleString()} completed · synced ${new Date(current.updatedAt).toLocaleString()}`
       : 'No quest sync available.';
@@ -190,13 +150,13 @@ export function setupQuestLog(characters) {
       if (label && label !== previousGroup) list.append(node('h4', label));
       previousGroup = label;
       const button = node('button', quest.name ?? `Quest #${quest.id}`, { type: 'button' });
-      const type = typeOf(quest.id);
-      button.dataset.type = type;
-      button.className = 'quest-entry';
-      const meta = [quest.zone, quest.level > 0 ? 'Lv. ' + quest.level : null, '#' + quest.id];
-      button.append(node('span', meta.filter(Boolean).join(' · '), { className: 'sub' }));
-      if (catalog) button.append(node('span', types[type], { className: 'badge' }));
-      if (known.has(quest.id) && !all) button.prepend(node('span', '✓', { className: 'check' }));
+      if (view === 'list' && catalog) {
+        const type = dungeonIds.has(quest.id) ? 'Dungeon' : chains.has(quest.id) ? 'Chain'
+          : byId.has(quest.id) ? 'Other' : 'Uncataloged';
+        button.className = 'completed-quest';
+        button.dataset.type = type;
+        button.append(node('span', type));
+      }
       if (quest.players) button.append(node('span', quest.players.map((player) => player.name).join(', '), { className: 'sub' }));
       button.setAttribute('aria-pressed', String(selection === quest.id));
       button.addEventListener('click', () => show(quest.id, button));
@@ -263,19 +223,6 @@ export function setupQuestLog(characters) {
       node('a', 'Wowhead Classic reference', { href: `https://www.wowhead.com/classic/quest=${id}` }),
     );
     detail.replaceChildren(title, node('p', state, { className: 'muted' }), info, links);
-    if (completed || observation) detail.children[1].dataset.progress = 'done';
-    if (matchMedia('(max-width: 640px)').matches) {
-      const back = node('button', '← Back to quests', { type: 'button' });
-      back.addEventListener('click', () => {
-        const target = list.querySelector('[aria-pressed="true"]') ?? filter;
-        target.focus({ preventScroll: true });
-        target.scrollIntoView({ block: 'center' });
-      });
-      detail.prepend(back);
-      detail.tabIndex = -1;
-      detail.focus({ preventScroll: true });
-      detail.scrollIntoView({ block: 'start' });
-    }
     if (observation) {
       const when = observation.firstSeen
         ? `First seen ${new Date(observation.firstSeen).toLocaleString()}`
@@ -325,8 +272,6 @@ export function setupQuestLog(characters) {
     if (Number.isSafeInteger(id) && id > 0) show(id);
   });
   function resetList() {
-    requestVersion++;
-    selection = undefined;
     first = 0;
     renderList();
     list.scrollTop = 0;
@@ -335,7 +280,6 @@ export function setupQuestLog(characters) {
   for (const key of views) {
     $(`quest-${key}-view`).addEventListener('click', () => {
       view = key;
-      typeFilter = '';
       for (const candidate of views) $(`quest-${candidate}-view`).setAttribute('aria-pressed', String(view === candidate));
       resetList();
     });
@@ -345,7 +289,9 @@ export function setupQuestLog(characters) {
   zoneFilter.addEventListener('change', resetList);
   eligibleOnly.addEventListener('change', resetList);
   select.addEventListener('change', () => {
-    typeFilter = '';
+    requestVersion++;
+    selection = undefined;
+    detail.replaceChildren(node('p', 'Select a quest or enter a quest ID.'));
     resetList();
   });
   renderList();
@@ -361,15 +307,15 @@ export function setupQuestLog(characters) {
       catalog = await loadQuestCatalog();
       byId = new Map(catalog.map((quest) => [quest.id, quest]));
       chains = questChains(catalog);
-      dungeonIds = new Set(dungeonRanges.flatMap(([name]) => dungeonQuests(catalog, name).quests.map(q => q.id)));
+      dungeonIds = new Set(dungeonRanges.flatMap(([name]) =>
+        dungeonQuests(catalog, name).quests.map(quest => quest.id)));
       if (selection) show(selection);
     } catch {
       catalog = undefined;
       catalogError = true;
     } finally {
       loading = false;
-      first = 0;
-      renderList();
+      resetList();
     }
   }
   retryCatalog.addEventListener('click', loadCatalog);
