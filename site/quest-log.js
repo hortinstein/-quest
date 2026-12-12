@@ -150,10 +150,10 @@ export function setupQuestLog(characters) {
       if (label && label !== previousGroup) list.append(node('h4', label));
       previousGroup = label;
       const button = node('button', quest.name ?? `Quest #${quest.id}`, { type: 'button' });
+      if (known.has(quest.id)) button.className = 'completed-quest';
       if (view === 'list' && catalog) {
         const type = dungeonIds.has(quest.id) ? 'Dungeon' : chains.has(quest.id) ? 'Chain'
           : byId.has(quest.id) ? 'Other' : 'Uncataloged';
-        button.className = 'completed-quest';
         button.dataset.type = type;
         button.append(node('span', type));
       }
@@ -223,6 +223,7 @@ export function setupQuestLog(characters) {
       node('a', 'Wowhead Classic reference', { href: `https://www.wowhead.com/classic/quest=${id}` }),
     );
     detail.replaceChildren(title, node('p', state, { className: 'muted' }), info, links);
+    if (completed || observation) detail.children[1].dataset.progress = 'done';
     if (observation) {
       const when = observation.firstSeen
         ? `First seen ${new Date(observation.firstSeen).toLocaleString()}`

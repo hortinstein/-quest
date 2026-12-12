@@ -616,8 +616,8 @@ footer {
   border: 1px solid var(--grid);
   border-left: 3px solid var(--type-color);
   border-radius: 4px;
-  background: #211b14;
-  color: var(--ink);
+  background: #193825;
+  color: #c2f5cc;
   font: inherit;
   cursor: pointer;
   overflow-wrap: anywhere;
@@ -627,4 +627,22 @@ footer {
 #quest-list .completed-quest[data-type="Other"] { --type-color: #82c5ff; }
 #quest-list .completed-quest::before { content: '✓'; color: #82dfac; }
 #quest-list .completed-quest span { margin-left: auto; color: var(--type-color); font-size: 12px; }
-#quest-list .completed-quest:is(:hover, [aria-pressed="true"]) { background: var(--wash); }
+#quest-list .completed-quest:is(:hover, [aria-pressed="true"]) { background: #285235; }
+#quest-list .quest-check-row .completed-quest::before { content: none; }
+.quest-check-row input:checked { accent-color: #82dfac; }
+[data-progress="done"], .sleeping-bag-done {
+  background: #193825;
+  color: #99efae;
+  font-weight: 600;
+}
+[data-progress="partial"] {
+  background: #493411;
+  color: #ffda84;
+  font-weight: 600;
+}
+td[data-progress="none"] { color: var(--muted); }
+td[data-progress], .sleeping-bag-done { padding-inline: 8px; }
+#quest-detail [data-progress], #dungeon-quests [data-progress] {
+  border-radius: 3px;
+  padding-inline: 4px;
+}
