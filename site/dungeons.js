@@ -100,6 +100,9 @@ export function setupDungeons(characters) {
           : result.unknown ? 'Faction unknown'
           : !result.synced ? `Unknown / ${result.total}`
           : `${result.completed} / ${result.total}`;
+        if (result.synced && result.total) {
+          cell.dataset.progress = result.completed === result.total ? 'done' : result.completed ? 'partial' : 'none';
+        }
         if (result.stale && result.synced) cell.append(node('span', 'Last known'));
       }
     }

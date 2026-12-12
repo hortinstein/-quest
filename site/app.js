@@ -409,6 +409,7 @@ function openGearHistory(character) {
   const gallery = $('gear-gallery');
   const figure = $('gear-figure');
   const back = $('gear-back');
+  const nav = $('gear-nav');
   const multiple = captures.length > 1;
   let selectedCapture;
   let mode = 'sd';
@@ -439,7 +440,8 @@ function openGearHistory(character) {
     qualityButtons();
     gallery.hidden = true;
     figure.hidden = false;
-    back.hidden = !multiple;
+    nav.hidden = !multiple;
+    $('gear-position').textContent = `${captures.indexOf(capture) + 1} / ${captures.length}`;
     const quality = capture.variants?.[mode] ? mode.toUpperCase() : 'Original saved image';
     $('gear-caption').textContent = `${captureLabel(capture)} · ${quality}`;
     $('gear-original').href = captureUrl(capture);
@@ -448,9 +450,33 @@ function openGearHistory(character) {
     $('gear-image').src = captureUrl(capture);
   }
 
+  // The gallery is newest first. Keep the chosen quality across legacy photos.
+  function move(delta) {
+    if (!multiple) return;
+    if (selectedCapture) {
+      const index = captures.indexOf(selectedCapture);
+      // Move focus before a legacy photo disables the active quality switch.
+      if ([sd, hd].includes(document.activeElement)) back.focus({ preventScroll: true });
+      showCapture(captures[(index + delta + captures.length) % captures.length]);
+    } else {
+      const photos = [...gallery.querySelectorAll('button')];
+      const index = photos.indexOf(document.activeElement);
+      const start = delta > 0 ? 0 : photos.length - 1;
+      photos[index < 0 ? start : (index + delta + photos.length) % photos.length].focus();
+    }
+  }
+  $('gear-newer').onclick = () => move(-1);
+  $('gear-older').onclick = () => move(1);
+  $('gear-dialog').onkeydown = (event) => {
+    if (!multiple || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    move(event.key === 'ArrowLeft' ? -1 : 1);
+  };
+
   back.onclick = () => {
     figure.hidden = true;
-    back.hidden = true;
+    nav.hidden = true;
     gallery.hidden = false;
     const index = captures.indexOf(selectedCapture);
     selectedCapture = undefined;
@@ -474,7 +500,7 @@ function openGearHistory(character) {
   renderGallery();
   gallery.hidden = !multiple;
   figure.hidden = true;
-  back.hidden = true;
+  nav.hidden = true;
   if (captures.length === 1) showCapture(captures[0]);
   $('gear-dialog').showModal();
 }
@@ -621,7 +647,13 @@ function renderLeveling() {
 
   function placeList(places, format, fallback) {
     if (!places?.length) return fallback;
-    return el('ul', {}, ...places.map((place) => el('li', { textContent: format(place) })));
+    const items = places.map((place) => el('li', { textContent: format(place) }));
+    if (items.length <= 2) return el('ul', {}, ...items);
+    const more = el('details', {},
+      el('summary', { textContent: `+ ${items.length - 1} more` }),
+      el('ul', {}, ...items.slice(1)));
+    more.addEventListener('click', event => event.stopPropagation());
+    return el('div', {}, el('ul', {}, items[0]), more);
   }
 
   $('leveling-rows').replaceChildren(...entries.map((entry) => {
@@ -677,6 +709,14 @@ async function start() {
   renderAttention();
   renderLeveling();
   const watched = state.characters.filter((character) => character.watched);
+  const levels = watched.map(c => c.profile?.level).filter(Number.isFinite);
+  const average = levels.length ? (levels.reduce((sum, level) => sum + level, 0) / levels.length).toFixed(1) : '—';
+  const completed = watched.reduce((sum, c) => sum + (c.questLog?.completed?.length ?? 0), 0);
+  const captures = watched.reduce((sum, c) => sum + (c.gearCaptures?.length ?? 0), 0);
+  [watched.length, average, completed.toLocaleString(), captures].forEach((value, i) => {
+    $('total-' + i).textContent = value;
+  });
+  $('totals').hidden = !watched.length;
   setupQuestLog(watched);
   setupSleepingBag(watched);
   setupDungeons(watched);
