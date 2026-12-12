@@ -28,7 +28,7 @@ npm run preview
 
 ## Gear progression screenshots
 
-The collector uses Playwright/Chromium to capture each watched character on its first successful run, including characters already tracked before screenshots were added. After that, it captures whenever the current level differs from the last successful screenshot. Gear or profession changes at the same level do not trigger another image.
+The collector uses Playwright/Chromium to capture each watched character on its first successful run, including characters already tracked before screenshots were added. After that, it captures whenever the current level differs from the last successful screenshot. At level 60 the first successful equipment check saves a new SD/HD baseline. Each subsequent check compares equipped item IDs and permanent enchants by slot with the last successful pair. Swaps, removals and enchant changes trigger a new pair even at the same average item level. Gear history lists the changed slots. Durability, temporary enchants and profession changes are ignored. Changes reversed between six-hour checks cannot be detected.
 
 Images live in `site/screenshots/CHARNAME_REGION/YYYYMMDD_CHARNAME_LEVEL#.png` (UTC date, armory name slug with accents preserved). The region keeps identically named characters separate. A timestamp suffix preserves both images if a character revisits the same level on the same day. The crop includes the character name, portrait and all equipment, ending below the bottom items; site navigation, stats and professions are excluded.
 

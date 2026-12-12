@@ -257,7 +257,20 @@ footer {
 }
 .gear-thumbnail:hover { border-color: var(--gold-soft); }
 .gear-thumbnail img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
-#gear-back { margin-top: 16px; }
+#gear-nav:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+#gear-position { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+#gear-back { margin-right: auto; }
+@media (max-width: 520px) {
+  #gear-back { flex-basis: 100%; }
+  #gear-nav { justify-content: space-between; }
+  #gear-nav button { padding-inline: 7px; }
+}
 #gear-figure { margin: 16px 0 0; }
 #gear-caption { overflow-wrap: anywhere; }
 #gear-original { display: inline-block; margin-block: 6px 12px; color: var(--gold-soft); }

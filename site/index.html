@@ -198,9 +198,14 @@
     </div>
     <p id="gear-note" class="muted"></p>
     <div id="gear-gallery" class="gear-gallery" role="group" aria-label="Screenshot gallery" hidden></div>
-    <button id="gear-back" class="gear-button" type="button" hidden>Back to gallery</button>
+    <div id="gear-nav" role="group" aria-label="Browse gear photos" hidden>
+      <button id="gear-back" class="gear-button" type="button">Back to gallery</button>
+      <button id="gear-newer" type="button" aria-keyshortcuts="ArrowLeft">← Newer</button>
+      <span id="gear-position"></span>
+      <button id="gear-older" type="button" aria-keyshortcuts="ArrowRight">Older →</button>
+    </div>
     <figure id="gear-figure" hidden>
-      <figcaption id="gear-caption"></figcaption>
+      <figcaption id="gear-caption" aria-live="polite"></figcaption>
       <a id="gear-original" target="_blank" rel="noopener">Open full-size image</a>
       <img id="gear-image" alt="">
       <p id="gear-image-error" class="muted" hidden>Could not load this screenshot. Try opening the full-size image.</p>

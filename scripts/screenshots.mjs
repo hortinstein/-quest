@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
+import { gearSnapshot, changedSlots } from './gear.mjs';
 import { chromium } from 'playwright';
 
 // Keep accents, but never allow names to introduce path separators or '..'.
@@ -11,8 +12,8 @@ export function capturePath(character, now, mode) {
   return `screenshots/${folder}/${date}_${name}_LEVEL${character.profile.level}${mode ? `_${mode.toUpperCase()}` : ''}.png`;
 }
 
-export async function capturePage(page, character, mode = 'sd') {
-    if (!['sd', 'hd'].includes(mode)) throw new Error('Unknown armory render mode');
+export async function capturePage(page, character, mode = 'sd', expectedGear) {
+  if (!['sd', 'hd'].includes(mode)) throw new Error('Unknown armory render mode');
   await page.addInitScript((quality) => {
     window.localStorage.setItem('wow-character-render-quality', quality);
   }, mode);
@@ -28,6 +29,12 @@ export async function capturePage(page, character, mode = 'sd') {
   String(mode === 'hd'), { timeout: 60_000 });
   const renderedLevel = await page.evaluate(() => window.characterProfileInitialState?.character?.level);
   if (renderedLevel !== character.profile.level) throw new Error('Armory level changed between lookup and capture.');
+  if (expectedGear) {
+    const rendered = gearSnapshot(await page.evaluate(() => window.characterProfileInitialState?.character?.gear));
+    if (!rendered || changedSlots(expectedGear, rendered).length) {
+      throw new Error('Armory equipment changed between lookup and capture.');
+    }
+  }
   await page.locator('.SummaryCharacter .Spinner').waitFor({ state: 'hidden', timeout: 60_000 });
   await page.waitForFunction(() => document.querySelector('#profile-page-background-style'), null, { timeout: 60_000 });
   await page.waitForFunction(() => {
@@ -71,13 +78,13 @@ export async function capturePage(page, character, mode = 'sd') {
 export function createGearCapturer(siteRoot) {
   let browser;
   return {
-    async capture(character, now) {
+    async capture(character, now, expectedGear) {
       browser ??= await chromium.launch({ args: ['--enable-unsafe-swiftshader'] });
       const page = await browser.newPage({ viewport: { width: 1200, height: 1600 }, deviceScaleFactor: 1 });
       page.setDefaultTimeout(60_000);
       try {
         const images = {};
-        for (const mode of ['sd', 'hd']) images[mode] = await capturePage(page, character, mode);
+        for (const mode of ['sd', 'hd']) images[mode] = await capturePage(page, character, mode, expectedGear);
         const variants = {};
         for (const mode of ['sd', 'hd']) {
           let path = capturePath(character, now, mode);

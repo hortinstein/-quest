@@ -404,11 +404,12 @@ function openGearHistory(character) {
   $('gear-note').textContent = character.captureError
     ? `${character.captureError} The next collection will retry the current level.`
     : captures.length
-      ? 'Saved at the first capture and each observed level change. Levels between checks may be skipped.'
+      ? 'Saved on level changes and at level 60 when equipped items or permanent enchants change. Changes between checks may be missed.'
       : 'The first screenshot will appear after a successful capture in the next collection.';
   const gallery = $('gear-gallery');
   const figure = $('gear-figure');
   const back = $('gear-back');
+  const nav = $('gear-nav');
   const multiple = captures.length > 1;
   let selectedCapture;
   let mode = 'sd';
@@ -427,13 +428,20 @@ function openGearHistory(character) {
 
 
   const captureUrl = (capture) => variantPath(capture).split('/').map(encodeURIComponent).join('/');
-  const captureLabel = (capture) => `Level ${capture.level} · ${dateTime.format(new Date(capture.t))}`;
+  function captureLabel(capture) {
+    const label = `Level ${capture.level} · ${dateTime.format(new Date(capture.t))}`;
+    if (!capture.gear) return label;
+    if (!capture.changedSlots?.length) return label + ' · Gear baseline';
+    const slots = capture.changedSlots.map(slot => slot.replace(/([A-Z])/g, ' $1').toLowerCase());
+    return label + ' · Changed ' + slots.join(', ');
+  }
   function showCapture(capture) {
     selectedCapture = capture;
     qualityButtons();
     gallery.hidden = true;
     figure.hidden = false;
-    back.hidden = !multiple;
+    nav.hidden = !multiple;
+    $('gear-position').textContent = `${captures.indexOf(capture) + 1} / ${captures.length}`;
     const quality = capture.variants?.[mode] ? mode.toUpperCase() : 'Original saved image';
     $('gear-caption').textContent = `${captureLabel(capture)} · ${quality}`;
     $('gear-original').href = captureUrl(capture);
@@ -442,9 +450,33 @@ function openGearHistory(character) {
     $('gear-image').src = captureUrl(capture);
   }
 
+  // The gallery is newest first. Keep the chosen quality across legacy photos.
+  function move(delta) {
+    if (!multiple) return;
+    if (selectedCapture) {
+      const index = captures.indexOf(selectedCapture);
+      // Move focus before a legacy photo disables the active quality switch.
+      if ([sd, hd].includes(document.activeElement)) back.focus({ preventScroll: true });
+      showCapture(captures[(index + delta + captures.length) % captures.length]);
+    } else {
+      const photos = [...gallery.querySelectorAll('button')];
+      const index = photos.indexOf(document.activeElement);
+      const start = delta > 0 ? 0 : photos.length - 1;
+      photos[index < 0 ? start : (index + delta + photos.length) % photos.length].focus();
+    }
+  }
+  $('gear-newer').onclick = () => move(-1);
+  $('gear-older').onclick = () => move(1);
+  $('gear-dialog').onkeydown = (event) => {
+    if (!multiple || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    move(event.key === 'ArrowLeft' ? -1 : 1);
+  };
+
   back.onclick = () => {
     figure.hidden = true;
-    back.hidden = true;
+    nav.hidden = true;
     gallery.hidden = false;
     const index = captures.indexOf(selectedCapture);
     selectedCapture = undefined;
@@ -468,7 +500,7 @@ function openGearHistory(character) {
   renderGallery();
   gallery.hidden = !multiple;
   figure.hidden = true;
-  back.hidden = true;
+  nav.hidden = true;
   if (captures.length === 1) showCapture(captures[0]);
   $('gear-dialog').showModal();
 }
