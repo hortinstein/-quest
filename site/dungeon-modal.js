@@ -35,12 +35,16 @@ export function setupDungeonModal(characters, completion) {
       const details = element('details');
       const title = element('summary', quest.name);
       details.append(title, element('p', quest.objectives || 'Objectives unavailable.'));
-      const status = selected.map((character) => {
+      const status = element('p');
+      selected.forEach((character, index) => {
         const result = completion([quest], character, faction.checked);
         const name = character.profile?.name ?? character.name;
-        return `${name}: ${result.unknown || !result.synced ? 'unknown' : !result.total ? 'other faction' : result.completed ? 'completed' : 'incomplete'}`;
+        const label = element('span', `${name}: ${result.unknown || !result.synced ? 'unknown' : !result.total ? 'other faction' : result.completed ? 'completed' : 'incomplete'}`);
+        if (result.synced && result.completed) label.dataset.progress = 'done';
+        if (index) status.append(' · ');
+        status.append(label);
       });
-      details.append(element('p', status.join(' · ')));
+      details.append(status);
       if (quest.allOf?.length || quest.anyOf?.length) {
         details.append(element('p', `Prerequisites: ${quest.allOf?.length ? 'all of ' + quest.allOf.join(', ') : 'one of ' + quest.anyOf.join(', ')}`));
       }
