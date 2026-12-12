@@ -111,6 +111,7 @@ export function setupAreaQuests(recommendations, characters, initialSelection) {
           if (row.hidden) continue;
           count++;
           const names = group.filter(({ key }) => done?.has(key)).map(({ name }) => name);
+          cell.dataset.progress = !names.length ? 'none' : names.length === group.length ? 'done' : 'partial';
           cell.textContent = group.length === 1
             ? names[0] ?? 'None reported'
             : `${names.length} of ${group.length} completed${names.length ? ` · ${names.join(', ')}` : ''}`;

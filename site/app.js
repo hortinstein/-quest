@@ -615,7 +615,13 @@ function renderLeveling() {
 
   function placeList(places, format, fallback) {
     if (!places?.length) return fallback;
-    return el('ul', {}, ...places.map((place) => el('li', { textContent: format(place) })));
+    const items = places.map((place) => el('li', { textContent: format(place) }));
+    if (items.length <= 2) return el('ul', {}, ...items);
+    const more = el('details', {},
+      el('summary', { textContent: `+ ${items.length - 1} more` }),
+      el('ul', {}, ...items.slice(1)));
+    more.addEventListener('click', event => event.stopPropagation());
+    return el('div', {}, el('ul', {}, items[0]), more);
   }
 
   $('leveling-rows').replaceChildren(...entries.map((entry) => {
@@ -671,6 +677,14 @@ async function start() {
   renderAttention();
   renderLeveling();
   const watched = state.characters.filter((character) => character.watched);
+  const levels = watched.map(c => c.profile?.level).filter(Number.isFinite);
+  const average = levels.length ? (levels.reduce((sum, level) => sum + level, 0) / levels.length).toFixed(1) : '—';
+  const completed = watched.reduce((sum, c) => sum + (c.questLog?.completed?.length ?? 0), 0);
+  const captures = watched.reduce((sum, c) => sum + (c.gearCaptures?.length ?? 0), 0);
+  [watched.length, average, completed.toLocaleString(), captures].forEach((value, i) => {
+    $('total-' + i).textContent = value;
+  });
+  $('totals').hidden = !watched.length;
   setupQuestLog(watched);
   setupSleepingBag(watched);
   setupDungeons(watched);
