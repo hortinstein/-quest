@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T00:49:44.126Z",
+  "generatedAt": "2026-12-14T06:45:21.293Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -55,8 +55,8 @@
         "levelsGained": 19,
         "itemLevelGained": null,
         "honorableKillsGained": 4,
-        "daysTracked": 33.99,
-        "levelsPerDay": 0.56
+        "daysTracked": 34.24,
+        "levelsPerDay": 0.55
       },
       "snapshots": [
         {
@@ -438,7 +438,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -538,7 +538,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 95314,
@@ -3401,7 +3401,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3446,7 +3446,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 33.96,
+        "daysTracked": 34.2,
         "levelsPerDay": 0.35
       },
       "snapshots": [
@@ -3614,7 +3614,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3664,7 +3664,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 821,
@@ -5384,7 +5384,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5429,7 +5429,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 33.96,
+        "daysTracked": 34.2,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5460,7 +5460,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5480,7 +5480,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 95314,
@@ -6534,7 +6534,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6585,7 +6585,7 @@
         "levelsGained": 18,
         "itemLevelGained": null,
         "honorableKillsGained": 1,
-        "daysTracked": 33.96,
+        "daysTracked": 34.2,
         "levelsPerDay": 0.53
       },
       "snapshots": [
@@ -6854,7 +6854,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6959,7 +6959,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 95314,
@@ -9030,7 +9030,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -9081,8 +9081,8 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 506,
-        "daysTracked": 33.07,
-        "levelsPerDay": 0.7
+        "daysTracked": 33.31,
+        "levelsPerDay": 0.69
       },
       "snapshots": [
         {
@@ -9544,7 +9544,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -9664,7 +9664,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 95314,
@@ -12668,7 +12668,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -12713,8 +12713,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 32.76,
-        "levelsPerDay": 0.43
+        "daysTracked": 33.01,
+        "levelsPerDay": 0.42
       },
       "snapshots": [
         {
@@ -12894,7 +12894,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -12974,7 +12974,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 758,
@@ -14856,7 +14856,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -14901,7 +14901,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 31.08,
+        "daysTracked": 31.32,
         "levelsPerDay": 0.45
       },
       "snapshots": [
@@ -15214,7 +15214,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -15418,7 +15418,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 95314,
@@ -23926,7 +23926,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-14T00:49:44.126Z",
+      "lastSeen": "2026-12-14T06:45:21.293Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -23934,7 +23934,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-12T16:07:23Z",
+        "lastUpdated": "2026-12-14T02:08:37Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -23943,7 +23943,7 @@
           },
           {
             "name": "Enchanting",
-            "skill": 43,
+            "skill": 44,
             "max": 75
           },
           {
@@ -23957,22 +23957,22 @@
             "max": 150
           }
         ],
-        "level": 16,
+        "level": 17,
         "itemLevel": null,
         "honorableKills": 0
       },
       "stats": {
         "skillsGained": {
           "Tailoring": 80,
-          "Enchanting": 30,
+          "Enchanting": 31,
           "Cooking": 2,
           "First Aid": 56
         },
-        "levelsGained": 6,
+        "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 27.76,
-        "levelsPerDay": 0.22
+        "daysTracked": 28,
+        "levelsPerDay": 0.25
       },
       "snapshots": [
         {
@@ -24250,6 +24250,18 @@
             "Cooking": 3,
             "First Aid": 61
           }
+        },
+        {
+          "t": "2026-12-14T06:45:21.293Z",
+          "level": 17,
+          "itemLevel": null,
+          "honorableKills": 0,
+          "skills": {
+            "Tailoring": 150,
+            "Enchanting": 44,
+            "Cooking": 3,
+            "First Aid": 61
+          }
         }
       ],
       "person": "Dan",
@@ -24260,9 +24272,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-14T00:49:44.126Z",
+      "lastChecked": "2026-12-14T06:45:21.293Z",
       "questLog": {
-        "updatedAt": "2026-12-14T00:49:44.126Z",
+        "updatedAt": "2026-12-14T06:45:21.293Z",
         "completed": [
           {
             "id": 3902,
@@ -24289,8 +24301,16 @@
             "name": "Prove Your Worth"
           },
           {
+            "id": 423,
+            "name": "Arugal's Folly"
+          },
+          {
             "id": 355,
             "name": "Speak with Sevren"
+          },
+          {
+            "id": 422,
+            "name": "Arugal's Folly"
           },
           {
             "id": 481,
@@ -24299,6 +24319,10 @@
           {
             "id": 99134,
             "name": "Discipline"
+          },
+          {
+            "id": 441,
+            "name": "Raleigh and the Undercity"
           },
           {
             "id": 369,
@@ -24369,6 +24393,10 @@
             "name": "The Mills Overrun"
           },
           {
+            "id": 440,
+            "name": "The Engraved Ring"
+          },
+          {
             "id": 360,
             "name": "Return to the Magistrate"
           },
@@ -24391,6 +24419,14 @@
           {
             "id": 376,
             "name": "The Damned"
+          },
+          {
+            "id": 447,
+            "name": "A Recipe For Death"
+          },
+          {
+            "id": 425,
+            "name": "Ivar the Foul"
           },
           {
             "id": 372,
@@ -24417,6 +24453,10 @@
             "name": "A New Plague"
           },
           {
+            "id": 438,
+            "name": "The Decrepit Ferry"
+          },
+          {
             "id": 840,
             "name": "Conscript of the Horde"
           },
@@ -24433,6 +24473,10 @@
             "name": "Proving Allegiance"
           },
           {
+            "id": 430,
+            "name": "Return to Quinn"
+          },
+          {
             "id": 370,
             "name": "At War With The Scarlet Crusade"
           },
@@ -24443,6 +24487,10 @@
           {
             "id": 427,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 439,
+            "name": "Rot Hide Clues"
           },
           {
             "id": 375,
@@ -24499,6 +24547,10 @@
           {
             "id": 5761,
             "name": "Slaying the Beast"
+          },
+          {
+            "id": 6324,
+            "name": "Return to Podrig"
           },
           {
             "id": 5728,
@@ -24727,6 +24779,14 @@
           {
             "id": 97558,
             "name": "Hides for the Forsaken"
+          },
+          {
+            "id": 91920,
+            "name": "Wild Eyes"
+          },
+          {
+            "id": 91921,
+            "name": "Return to Quinn (Again)"
           },
           {
             "id": 97891,
@@ -25489,6 +25549,66 @@
             "id": 5728,
             "name": "Hidden Enemies",
             "firstSeen": "2026-12-09T06:35:23.364Z"
+          },
+          {
+            "id": 423,
+            "name": "Arugal's Folly",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 422,
+            "name": "Arugal's Folly",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 441,
+            "name": "Raleigh and the Undercity",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 440,
+            "name": "The Engraved Ring",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 447,
+            "name": "A Recipe For Death",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 425,
+            "name": "Ivar the Foul",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 438,
+            "name": "The Decrepit Ferry",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 430,
+            "name": "Return to Quinn",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 439,
+            "name": "Rot Hide Clues",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 6324,
+            "name": "Return to Podrig",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 91920,
+            "name": "Wild Eyes",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
+          },
+          {
+            "id": 91921,
+            "name": "Return to Quinn (Again)",
+            "firstSeen": "2026-12-14T06:45:21.293Z"
           }
         ]
       },
@@ -25535,6 +25655,16 @@
           "variants": {
             "sd": "screenshots/vivamus-defenestrata_us/20261209_vivamus-defenestrata_LEVEL16_SD.png",
             "hd": "screenshots/vivamus-defenestrata_us/20261209_vivamus-defenestrata_LEVEL16_HD.png"
+          },
+          "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-14T06:45:21.293Z",
+          "level": 17,
+          "path": "screenshots/vivamus-defenestrata_us/20261214_vivamus-defenestrata_LEVEL17_SD.png",
+          "variants": {
+            "sd": "screenshots/vivamus-defenestrata_us/20261214_vivamus-defenestrata_LEVEL17_SD.png",
+            "hd": "screenshots/vivamus-defenestrata_us/20261214_vivamus-defenestrata_LEVEL17_HD.png"
           },
           "renderMode": "sd-hd"
         }
