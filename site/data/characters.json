@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T00:34:10.808Z",
+  "generatedAt": "2026-12-19T06:24:30.901Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-18T04:10:38Z",
+        "lastUpdated": "2026-12-19T02:56:28Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -55,7 +55,7 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 5,
-        "daysTracked": 38.98,
+        "daysTracked": 39.23,
         "levelsPerDay": 0.54
       },
       "snapshots": [
@@ -477,7 +477,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -597,7 +597,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 365,
@@ -1206,6 +1206,10 @@
           {
             "id": 867,
             "name": "Harpy Raiders"
+          },
+          {
+            "id": 95682,
+            "name": "Open the Maw"
           },
           {
             "id": 5881,
@@ -3615,6 +3619,11 @@
             "id": 95663,
             "name": "Dragonmaw Rumors",
             "firstSeen": "2026-12-18T06:27:16.858Z"
+          },
+          {
+            "id": 95682,
+            "name": "Open the Maw",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
           }
         ]
       }
@@ -3622,7 +3631,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3667,7 +3676,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 38.94,
+        "daysTracked": 39.19,
         "levelsPerDay": 0.31
       },
       "snapshots": [
@@ -3835,7 +3844,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3885,7 +3894,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 821,
@@ -5605,7 +5614,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5650,7 +5659,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 38.94,
+        "daysTracked": 39.19,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5681,7 +5690,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5701,7 +5710,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 95314,
@@ -6755,7 +6764,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6763,11 +6772,11 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-18T04:08:11Z",
+        "lastUpdated": "2026-12-19T03:01:50Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 60,
+            "skill": 61,
             "max": 75
           },
           {
@@ -6791,23 +6800,23 @@
             "max": 75
           }
         ],
-        "level": 32,
+        "level": 33,
         "itemLevel": null,
         "honorableKills": 2
       },
       "stats": {
         "skillsGained": {
-          "Mining": 59,
+          "Mining": 60,
           "Blacksmithing": 0,
           "Cooking": 0,
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 20,
+        "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 2,
-        "daysTracked": 38.94,
-        "levelsPerDay": 0.51
+        "daysTracked": 39.19,
+        "levelsPerDay": 0.54
       },
       "snapshots": [
         {
@@ -7091,6 +7100,19 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-19T06:24:30.901Z",
+          "level": 33,
+          "itemLevel": null,
+          "honorableKills": 2,
+          "skills": {
+            "Mining": 61,
+            "Blacksmithing": 1,
+            "Cooking": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -7101,7 +7123,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7222,11 +7244,21 @@
             "hd": "screenshots/atlasian-nwen_us/20261218_atlasian-nwen_LEVEL32_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-19T06:24:30.901Z",
+          "level": 33,
+          "path": "screenshots/atlasian-nwen_us/20261219_atlasian-nwen_LEVEL33_SD.png",
+          "variants": {
+            "sd": "screenshots/atlasian-nwen_us/20261219_atlasian-nwen_LEVEL33_SD.png",
+            "hd": "screenshots/atlasian-nwen_us/20261219_atlasian-nwen_LEVEL33_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 365,
@@ -7447,6 +7479,10 @@
           {
             "id": 492,
             "name": "A New Plague"
+          },
+          {
+            "id": 502,
+            "name": "Elixir of Pain"
           },
           {
             "id": 1098,
@@ -7709,6 +7745,10 @@
             "name": "Hidden Enemies"
           },
           {
+            "id": 544,
+            "name": "Prison Break In"
+          },
+          {
             "id": 3901,
             "name": "Rattling the Rattlecages"
           },
@@ -7819,6 +7859,10 @@
           {
             "id": 1145,
             "name": "The Swarm Grows"
+          },
+          {
+            "id": 95664,
+            "name": "Elder Knowledge"
           },
           {
             "id": 96638,
@@ -8021,6 +8065,10 @@
             "name": "The Red Messenger"
           },
           {
+            "id": 93680,
+            "name": "Key to the City"
+          },
+          {
             "id": 865,
             "name": "Raptor Horns"
           },
@@ -8051,6 +8099,10 @@
           {
             "id": 92401,
             "name": "A Frightened Request"
+          },
+          {
+            "id": 567,
+            "name": "Dangerous!"
           },
           {
             "id": 6563,
@@ -9515,6 +9567,31 @@
             "id": 6565,
             "name": "Allegiance to the Old Gods",
             "firstSeen": "2026-12-18T06:27:16.858Z"
+          },
+          {
+            "id": 502,
+            "name": "Elixir of Pain",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
+          },
+          {
+            "id": 544,
+            "name": "Prison Break In",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
+          },
+          {
+            "id": 95664,
+            "name": "Elder Knowledge",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
+          },
+          {
+            "id": 93680,
+            "name": "Key to the City",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
+          },
+          {
+            "id": 567,
+            "name": "Dangerous!",
+            "firstSeen": "2026-12-19T06:24:30.901Z"
           }
         ]
       }
@@ -9522,7 +9599,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -9573,7 +9650,7 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 976,
-        "daysTracked": 38.06,
+        "daysTracked": 38.3,
         "levelsPerDay": 0.6
       },
       "snapshots": [
@@ -10075,7 +10152,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10195,7 +10272,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 365,
@@ -13217,7 +13294,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -13262,7 +13339,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 37.75,
+        "daysTracked": 38,
         "levelsPerDay": 0.37
       },
       "snapshots": [
@@ -13443,7 +13520,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -13523,7 +13600,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 758,
@@ -15405,7 +15482,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -15450,7 +15527,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 36.07,
+        "daysTracked": 36.31,
         "levelsPerDay": 0.39
       },
       "snapshots": [
@@ -15763,7 +15840,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -15967,7 +16044,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 92833,
@@ -24475,7 +24552,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-19T00:34:10.808Z",
+      "lastSeen": "2026-12-19T06:24:30.901Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -24520,7 +24597,7 @@
         "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 32.74,
+        "daysTracked": 32.99,
         "levelsPerDay": 0.21
       },
       "snapshots": [
@@ -24821,9 +24898,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T00:34:10.808Z",
+      "lastChecked": "2026-12-19T06:24:30.901Z",
       "questLog": {
-        "updatedAt": "2026-12-19T00:34:10.808Z",
+        "updatedAt": "2026-12-19T06:24:30.901Z",
         "completed": [
           {
             "id": 3902,
