@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T06:24:30.901Z",
+  "generatedAt": "2026-12-19T12:21:30.199Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -55,8 +55,8 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 5,
-        "daysTracked": 39.23,
-        "levelsPerDay": 0.54
+        "daysTracked": 39.48,
+        "levelsPerDay": 0.53
       },
       "snapshots": [
         {
@@ -477,7 +477,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -597,7 +597,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 365,
@@ -3631,7 +3631,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3676,8 +3676,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 39.19,
-        "levelsPerDay": 0.31
+        "daysTracked": 39.44,
+        "levelsPerDay": 0.3
       },
       "snapshots": [
         {
@@ -3844,7 +3844,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3894,7 +3894,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 821,
@@ -5614,7 +5614,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5659,7 +5659,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 39.19,
+        "daysTracked": 39.44,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5690,7 +5690,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5710,7 +5710,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 95314,
@@ -6764,7 +6764,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6815,8 +6815,8 @@
         "levelsGained": 21,
         "itemLevelGained": null,
         "honorableKillsGained": 2,
-        "daysTracked": 39.19,
-        "levelsPerDay": 0.54
+        "daysTracked": 39.44,
+        "levelsPerDay": 0.53
       },
       "snapshots": [
         {
@@ -7123,7 +7123,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7258,7 +7258,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 365,
@@ -9599,7 +9599,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -9650,7 +9650,7 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 976,
-        "daysTracked": 38.3,
+        "daysTracked": 38.55,
         "levelsPerDay": 0.6
       },
       "snapshots": [
@@ -10152,7 +10152,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10272,7 +10272,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 365,
@@ -13294,7 +13294,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -13339,7 +13339,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 38,
+        "daysTracked": 38.25,
         "levelsPerDay": 0.37
       },
       "snapshots": [
@@ -13520,7 +13520,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -13600,7 +13600,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 758,
@@ -15482,7 +15482,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -15527,8 +15527,8 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 36.31,
-        "levelsPerDay": 0.39
+        "daysTracked": 36.56,
+        "levelsPerDay": 0.38
       },
       "snapshots": [
         {
@@ -15840,7 +15840,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -16044,7 +16044,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 92833,
@@ -24552,7 +24552,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-19T06:24:30.901Z",
+      "lastSeen": "2026-12-19T12:21:30.199Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -24597,7 +24597,7 @@
         "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 32.99,
+        "daysTracked": 33.24,
         "levelsPerDay": 0.21
       },
       "snapshots": [
@@ -24898,9 +24898,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-19T06:24:30.901Z",
+      "lastChecked": "2026-12-19T12:21:30.199Z",
       "questLog": {
-        "updatedAt": "2026-12-19T06:24:30.901Z",
+        "updatedAt": "2026-12-19T12:21:30.199Z",
         "completed": [
           {
             "id": 3902,
