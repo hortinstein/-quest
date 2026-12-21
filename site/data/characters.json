@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T00:42:00.098Z",
+  "generatedAt": "2026-12-21T06:34:46.582Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-19T20:11:43Z",
+        "lastUpdated": "2026-12-21T04:00:50Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -40,7 +40,7 @@
             "max": 150
           }
         ],
-        "level": 34,
+        "level": 35,
         "itemLevel": null,
         "honorableKills": 5
       },
@@ -52,11 +52,11 @@
           "Fishing": 49,
           "First Aid": 80
         },
-        "levelsGained": 22,
+        "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 5,
-        "daysTracked": 40.99,
-        "levelsPerDay": 0.54
+        "daysTracked": 41.23,
+        "levelsPerDay": 0.56
       },
       "snapshots": [
         {
@@ -480,6 +480,19 @@
             "Fishing": 53,
             "First Aid": 82
           }
+        },
+        {
+          "t": "2026-12-21T06:34:46.582Z",
+          "level": 35,
+          "itemLevel": null,
+          "honorableKills": 5,
+          "skills": {
+            "Tailoring": 139,
+            "Enchanting": 130,
+            "Cooking": 55,
+            "Fishing": 53,
+            "First Aid": 82
+          }
         }
       ],
       "person": "Alex",
@@ -490,7 +503,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -616,11 +629,21 @@
             "hd": "screenshots/thè-demiurge_us/20261220_thè-demiurge_LEVEL34_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-21T06:34:46.582Z",
+          "level": 35,
+          "path": "screenshots/thè-demiurge_us/20261221_thè-demiurge_LEVEL35_SD.png",
+          "variants": {
+            "sd": "screenshots/thè-demiurge_us/20261221_thè-demiurge_LEVEL35_SD.png",
+            "hd": "screenshots/thè-demiurge_us/20261221_thè-demiurge_LEVEL35_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 365,
@@ -759,6 +782,10 @@
             "name": "Dalaran's Intentions"
           },
           {
+            "id": 79007,
+            "name": "... and that note you found"
+          },
+          {
             "id": 96056,
             "name": "Camping 101: Skinning"
           },
@@ -781,6 +808,10 @@
           {
             "id": 98545,
             "name": "Leonid's Letter"
+          },
+          {
+            "id": 556,
+            "name": "Stone Tokens"
           },
           {
             "id": 96630,
@@ -883,6 +914,10 @@
             "name": "Unending Torment"
           },
           {
+            "id": 6561,
+            "name": "Blackfathom Villainy"
+          },
+          {
             "id": 894,
             "name": "Samophlange"
           },
@@ -945,6 +980,10 @@
           {
             "id": 6543,
             "name": "The Warsong Reports"
+          },
+          {
+            "id": 95697,
+            "name": "Changing Tastes"
           },
           {
             "id": 97925,
@@ -1031,6 +1070,10 @@
             "name": "Sharptalon's Claw"
           },
           {
+            "id": 6964,
+            "name": "The Reason for the Season"
+          },
+          {
             "id": 96661,
             "name": "Camping 101: Cooking"
           },
@@ -1057,6 +1100,10 @@
           {
             "id": 96655,
             "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 5361,
+            "name": "Family Tree"
           },
           {
             "id": 6383,
@@ -1113,6 +1160,10 @@
           {
             "id": 96646,
             "name": "Camping 101: Cooking"
+          },
+          {
+            "id": 7061,
+            "name": "The Feast of Winter Veil"
           },
           {
             "id": 96658,
@@ -1203,6 +1254,10 @@
             "name": "Shadumbra's Head"
           },
           {
+            "id": 545,
+            "name": "Dalaran Patrols"
+          },
+          {
             "id": 908,
             "name": "Amongst the Ruins"
           },
@@ -1261,6 +1316,10 @@
           {
             "id": 5151,
             "name": "Hypercapacitor Gizmo"
+          },
+          {
+            "id": 79980,
+            "name": "Scramble"
           },
           {
             "id": 97289,
@@ -1403,6 +1462,10 @@
             "name": "At War With The Scarlet Crusade"
           },
           {
+            "id": 79192,
+            "name": "Stepping Stones"
+          },
+          {
             "id": 6441,
             "name": "Satyr Horns"
           },
@@ -1465,6 +1528,10 @@
           {
             "id": 1145,
             "name": "The Swarm Grows"
+          },
+          {
+            "id": 95664,
+            "name": "Elder Knowledge"
           },
           {
             "id": 96638,
@@ -1627,6 +1694,10 @@
             "name": "Baron Aquanis"
           },
           {
+            "id": 98823,
+            "name": "Earthen Echo"
+          },
+          {
             "id": 383,
             "name": "Vital Intelligence"
           },
@@ -1653,6 +1724,10 @@
           {
             "id": 357,
             "name": "The Lich's Identity"
+          },
+          {
+            "id": 1362,
+            "name": "The Kolkar of Desolace"
           },
           {
             "id": 850,
@@ -1947,8 +2022,16 @@
             "name": "Helcular's Revenge"
           },
           {
+            "id": 6565,
+            "name": "Allegiance to the Old Gods"
+          },
+          {
             "id": 96259,
             "name": "Defending the Dead"
+          },
+          {
+            "id": 1136,
+            "name": "Frostmaw"
           },
           {
             "id": 5728,
@@ -3692,6 +3775,81 @@
             "id": 552,
             "name": "Helcular's Revenge",
             "firstSeen": "2026-12-20T00:35:51.039Z"
+          },
+          {
+            "id": 79007,
+            "name": "... and that note you found",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 556,
+            "name": "Stone Tokens",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 6561,
+            "name": "Blackfathom Villainy",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 95697,
+            "name": "Changing Tastes",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 6964,
+            "name": "The Reason for the Season",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 5361,
+            "name": "Family Tree",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 7061,
+            "name": "The Feast of Winter Veil",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 545,
+            "name": "Dalaran Patrols",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 79980,
+            "name": "Scramble",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 79192,
+            "name": "Stepping Stones",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 95664,
+            "name": "Elder Knowledge",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 98823,
+            "name": "Earthen Echo",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 1362,
+            "name": "The Kolkar of Desolace",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 6565,
+            "name": "Allegiance to the Old Gods",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 1136,
+            "name": "Frostmaw",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
           }
         ]
       }
@@ -3699,7 +3857,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3744,7 +3902,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 40.95,
+        "daysTracked": 41.2,
         "levelsPerDay": 0.29
       },
       "snapshots": [
@@ -3912,7 +4070,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -3962,7 +4120,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 821,
@@ -5682,7 +5840,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5727,7 +5885,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 40.95,
+        "daysTracked": 41.2,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5758,7 +5916,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5778,7 +5936,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 95314,
@@ -6832,7 +6990,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6840,11 +6998,11 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-19T20:34:24Z",
+        "lastUpdated": "2026-12-21T03:56:57Z",
         "professions": [
           {
             "name": "Mining",
-            "skill": 61,
+            "skill": 64,
             "max": 75
           },
           {
@@ -6868,23 +7026,23 @@
             "max": 75
           }
         ],
-        "level": 33,
+        "level": 34,
         "itemLevel": null,
         "honorableKills": 2
       },
       "stats": {
         "skillsGained": {
-          "Mining": 60,
+          "Mining": 63,
           "Blacksmithing": 0,
           "Cooking": 0,
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 21,
+        "levelsGained": 22,
         "itemLevelGained": null,
         "honorableKillsGained": 2,
-        "daysTracked": 40.95,
-        "levelsPerDay": 0.51
+        "daysTracked": 41.19,
+        "levelsPerDay": 0.53
       },
       "snapshots": [
         {
@@ -7181,6 +7339,19 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-21T06:34:46.582Z",
+          "level": 34,
+          "itemLevel": null,
+          "honorableKills": 2,
+          "skills": {
+            "Mining": 64,
+            "Blacksmithing": 1,
+            "Cooking": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -7191,7 +7362,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7322,11 +7493,21 @@
             "hd": "screenshots/atlasian-nwen_us/20261219_atlasian-nwen_LEVEL33_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-21T06:34:46.582Z",
+          "level": 34,
+          "path": "screenshots/atlasian-nwen_us/20261221_atlasian-nwen_LEVEL34_SD.png",
+          "variants": {
+            "sd": "screenshots/atlasian-nwen_us/20261221_atlasian-nwen_LEVEL34_SD.png",
+            "hd": "screenshots/atlasian-nwen_us/20261221_atlasian-nwen_LEVEL34_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 365,
@@ -7415,6 +7596,10 @@
           {
             "id": 878,
             "name": "Tribes at War"
+          },
+          {
+            "id": 79007,
+            "name": "... and that note you found"
           },
           {
             "id": 4841,
@@ -7589,6 +7774,10 @@
             "name": "The Ashenvale Hunt"
           },
           {
+            "id": 95697,
+            "name": "Changing Tastes"
+          },
+          {
             "id": 92421,
             "name": "Light's Justice"
           },
@@ -7663,6 +7852,10 @@
           {
             "id": 5481,
             "name": "Gordo's Task"
+          },
+          {
+            "id": 1361,
+            "name": "Regthar Deathgate"
           },
           {
             "id": 6541,
@@ -7789,6 +7982,10 @@
             "name": "Hypercapacitor Gizmo"
           },
           {
+            "id": 79980,
+            "name": "Scramble"
+          },
+          {
             "id": 97289,
             "name": "Unending Torment"
           },
@@ -7887,6 +8084,10 @@
           {
             "id": 427,
             "name": "At War With The Scarlet Crusade"
+          },
+          {
+            "id": 79192,
+            "name": "Stepping Stones"
           },
           {
             "id": 96628,
@@ -8061,6 +8262,10 @@
             "name": "Baron Aquanis"
           },
           {
+            "id": 98823,
+            "name": "Earthen Echo"
+          },
+          {
             "id": 383,
             "name": "Vital Intelligence"
           },
@@ -8091,6 +8296,10 @@
           {
             "id": 357,
             "name": "The Lich's Identity"
+          },
+          {
+            "id": 1362,
+            "name": "The Kolkar of Desolace"
           },
           {
             "id": 850,
@@ -8347,6 +8556,10 @@
           {
             "id": 96259,
             "name": "Defending the Dead"
+          },
+          {
+            "id": 1136,
+            "name": "Frostmaw"
           },
           {
             "id": 91285,
@@ -9705,6 +9918,46 @@
             "id": 78143,
             "name": "Secrets of the Dreamers",
             "firstSeen": "2026-12-20T00:35:51.039Z"
+          },
+          {
+            "id": 79007,
+            "name": "... and that note you found",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 95697,
+            "name": "Changing Tastes",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 1361,
+            "name": "Regthar Deathgate",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 79980,
+            "name": "Scramble",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 79192,
+            "name": "Stepping Stones",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 98823,
+            "name": "Earthen Echo",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 1362,
+            "name": "The Kolkar of Desolace",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 1136,
+            "name": "Frostmaw",
+            "firstSeen": "2026-12-21T06:34:46.582Z"
           }
         ]
       }
@@ -9712,7 +9965,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -9763,7 +10016,7 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 976,
-        "daysTracked": 40.06,
+        "daysTracked": 40.31,
         "levelsPerDay": 0.57
       },
       "snapshots": [
@@ -10265,7 +10518,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10385,7 +10638,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 365,
@@ -13407,7 +13660,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -13452,7 +13705,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 39.76,
+        "daysTracked": 40,
         "levelsPerDay": 0.35
       },
       "snapshots": [
@@ -13633,7 +13886,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -13713,7 +13966,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 758,
@@ -15595,7 +15848,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -15603,7 +15856,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "Normal",
-        "lastUpdated": "2026-12-18T02:36:04Z",
+        "lastUpdated": "2026-12-21T04:13:28Z",
         "professions": [
           {
             "name": "Mining",
@@ -15640,7 +15893,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 38.07,
+        "daysTracked": 38.32,
         "levelsPerDay": 0.37
       },
       "snapshots": [
@@ -15953,7 +16206,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -16153,11 +16406,79 @@
             "leftFinger",
             "weapon"
           ]
+        },
+        {
+          "t": "2026-12-21T06:34:46.582Z",
+          "level": 60,
+          "path": "screenshots/holojack-natesdad_us/20261221_holojack-natesdad_LEVEL60_SD.png",
+          "variants": {
+            "sd": "screenshots/holojack-natesdad_us/20261221_holojack-natesdad_LEVEL60_SD.png",
+            "hd": "screenshots/holojack-natesdad_us/20261221_holojack-natesdad_LEVEL60_HD.png"
+          },
+          "renderMode": "sd-hd",
+          "gear": {
+            "back": [
+              272411
+            ],
+            "chest": [
+              12108
+            ],
+            "foot": [
+              14616
+            ],
+            "hand": [
+              16724,
+              931
+            ],
+            "head": [
+              18718
+            ],
+            "leftFinger": [
+              279512
+            ],
+            "leftTrinket": [
+              13965
+            ],
+            "leg": [
+              18380
+            ],
+            "neck": [
+              278933
+            ],
+            "ranged": [
+              22400
+            ],
+            "rightFinger": [
+              22255
+            ],
+            "rightTrinket": [
+              19120
+            ],
+            "shirt": [
+              6125
+            ],
+            "shoulder": [
+              13257
+            ],
+            "waist": [
+              16723
+            ],
+            "weapon": [
+              12969,
+              34
+            ],
+            "wrist": [
+              13135
+            ]
+          },
+          "changedSlots": [
+            "neck"
+          ]
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 92833,
@@ -24665,7 +24986,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-21T00:42:00.098Z",
+      "lastSeen": "2026-12-21T06:34:46.582Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -24710,7 +25031,7 @@
         "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 34.75,
+        "daysTracked": 35,
         "levelsPerDay": 0.2
       },
       "snapshots": [
@@ -25011,9 +25332,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-21T00:42:00.098Z",
+      "lastChecked": "2026-12-21T06:34:46.582Z",
       "questLog": {
-        "updatedAt": "2026-12-21T00:42:00.098Z",
+        "updatedAt": "2026-12-21T06:34:46.582Z",
         "completed": [
           {
             "id": 3902,
