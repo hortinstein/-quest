@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T00:35:47.694Z",
+  "generatedAt": "2026-12-22T06:27:56.561Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-21T04:00:50Z",
+        "lastUpdated": "2026-12-22T03:59:31Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -55,8 +55,8 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 5,
-        "daysTracked": 41.98,
-        "levelsPerDay": 0.55
+        "daysTracked": 42.23,
+        "levelsPerDay": 0.54
       },
       "snapshots": [
         {
@@ -503,7 +503,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -643,7 +643,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 365,
@@ -878,6 +878,10 @@
             "name": "Geomancy: The Stone-Cold Truth"
           },
           {
+            "id": 509,
+            "name": "Elixir of Agony"
+          },
+          {
             "id": 1487,
             "name": "Deviate Eradication"
           },
@@ -940,6 +944,10 @@
           {
             "id": 5644,
             "name": "Dark Sacrifice"
+          },
+          {
+            "id": 79974,
+            "name": "Wet Job"
           },
           {
             "id": 492,
@@ -1146,6 +1154,10 @@
             "name": "Echeyakee"
           },
           {
+            "id": 553,
+            "name": "Helcular's Revenge"
+          },
+          {
             "id": 1195,
             "name": "The Sacred Flame"
           },
@@ -1318,6 +1330,10 @@
             "name": "Hypercapacitor Gizmo"
           },
           {
+            "id": 547,
+            "name": "Humbert's Sword"
+          },
+          {
             "id": 79980,
             "name": "Scramble"
           },
@@ -1478,6 +1494,10 @@
             "name": "Deviate Hides"
           },
           {
+            "id": 79976,
+            "name": "This Must Be The Place"
+          },
+          {
             "id": 97282,
             "name": "Stormy Potential"
           },
@@ -1556,6 +1576,10 @@
           {
             "id": 97932,
             "name": "Camping 101: Fishing"
+          },
+          {
+            "id": 79975,
+            "name": "Eagle's Fist"
           },
           {
             "id": 97950,
@@ -1648,6 +1672,10 @@
           {
             "id": 97249,
             "name": "Favorite Food"
+          },
+          {
+            "id": 555,
+            "name": "Soothing Turtle Bisque"
           },
           {
             "id": 421,
@@ -1788,6 +1816,10 @@
           {
             "id": 6283,
             "name": "Bloodfury Bloodline"
+          },
+          {
+            "id": 7321,
+            "name": "Soothing Turtle Bisque"
           },
           {
             "id": 95981,
@@ -3850,6 +3882,46 @@
             "id": 1136,
             "name": "Frostmaw",
             "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 509,
+            "name": "Elixir of Agony",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79974,
+            "name": "Wet Job",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 553,
+            "name": "Helcular's Revenge",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 547,
+            "name": "Humbert's Sword",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79976,
+            "name": "This Must Be The Place",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79975,
+            "name": "Eagle's Fist",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 555,
+            "name": "Soothing Turtle Bisque",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 7321,
+            "name": "Soothing Turtle Bisque",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
           }
         ]
       }
@@ -3857,7 +3929,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -3902,8 +3974,8 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 41.95,
-        "levelsPerDay": 0.29
+        "daysTracked": 42.19,
+        "levelsPerDay": 0.28
       },
       "snapshots": [
         {
@@ -4070,7 +4142,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4120,7 +4192,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 821,
@@ -5840,7 +5912,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5885,7 +5957,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 41.95,
+        "daysTracked": 42.19,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -5916,7 +5988,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -5936,7 +6008,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 95314,
@@ -6990,7 +7062,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -6998,7 +7070,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-21T03:56:57Z",
+        "lastUpdated": "2026-12-22T03:45:25Z",
         "professions": [
           {
             "name": "Mining",
@@ -7041,7 +7113,7 @@
         "levelsGained": 22,
         "itemLevelGained": null,
         "honorableKillsGained": 2,
-        "daysTracked": 41.95,
+        "daysTracked": 42.19,
         "levelsPerDay": 0.52
       },
       "snapshots": [
@@ -7362,7 +7434,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7507,7 +7579,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 365,
@@ -7690,6 +7762,10 @@
             "name": "Geomancy: The Stone-Cold Truth"
           },
           {
+            "id": 509,
+            "name": "Elixir of Agony"
+          },
+          {
             "id": 1487,
             "name": "Deviate Eradication"
           },
@@ -7736,6 +7812,10 @@
           {
             "id": 1184,
             "name": "Parts of the Swarm"
+          },
+          {
+            "id": 79974,
+            "name": "Wet Job"
           },
           {
             "id": 492,
@@ -7874,6 +7954,10 @@
             "name": "Echeyakee"
           },
           {
+            "id": 553,
+            "name": "Helcular's Revenge"
+          },
+          {
             "id": 1195,
             "name": "The Sacred Flame"
           },
@@ -7980,6 +8064,10 @@
           {
             "id": 5151,
             "name": "Hypercapacitor Gizmo"
+          },
+          {
+            "id": 547,
+            "name": "Humbert's Sword"
           },
           {
             "id": 79980,
@@ -8098,6 +8186,10 @@
             "name": "Deviate Hides"
           },
           {
+            "id": 79976,
+            "name": "This Must Be The Place"
+          },
+          {
             "id": 97282,
             "name": "Stormy Potential"
           },
@@ -8164,6 +8256,10 @@
           {
             "id": 1153,
             "name": "A New Ore Sample"
+          },
+          {
+            "id": 79975,
+            "name": "Eagle's Fist"
           },
           {
             "id": 356,
@@ -8364,6 +8460,10 @@
           {
             "id": 93680,
             "name": "Key to the City"
+          },
+          {
+            "id": 513,
+            "name": "Elixir of Agony"
           },
           {
             "id": 865,
@@ -9958,6 +10058,41 @@
             "id": 1136,
             "name": "Frostmaw",
             "firstSeen": "2026-12-21T06:34:46.582Z"
+          },
+          {
+            "id": 509,
+            "name": "Elixir of Agony",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79974,
+            "name": "Wet Job",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 553,
+            "name": "Helcular's Revenge",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 547,
+            "name": "Humbert's Sword",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79976,
+            "name": "This Must Be The Place",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 79975,
+            "name": "Eagle's Fist",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
+          },
+          {
+            "id": 513,
+            "name": "Elixir of Agony",
+            "firstSeen": "2026-12-22T06:27:56.561Z"
           }
         ]
       }
@@ -9965,7 +10100,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -10016,7 +10151,7 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 976,
-        "daysTracked": 41.06,
+        "daysTracked": 41.3,
         "levelsPerDay": 0.56
       },
       "snapshots": [
@@ -10518,7 +10653,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10638,7 +10773,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 365,
@@ -13660,7 +13795,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -13705,7 +13840,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 40.76,
+        "daysTracked": 41,
         "levelsPerDay": 0.34
       },
       "snapshots": [
@@ -13886,7 +14021,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -13966,7 +14101,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 758,
@@ -15848,7 +15983,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -15893,7 +16028,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 39.07,
+        "daysTracked": 39.31,
         "levelsPerDay": 0.36
       },
       "snapshots": [
@@ -16206,7 +16341,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -16478,7 +16613,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 92833,
@@ -24986,7 +25121,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-22T00:35:47.694Z",
+      "lastSeen": "2026-12-22T06:27:56.561Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -25031,8 +25166,8 @@
         "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 35.75,
-        "levelsPerDay": 0.2
+        "daysTracked": 35.99,
+        "levelsPerDay": 0.19
       },
       "snapshots": [
         {
@@ -25332,9 +25467,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-22T00:35:47.694Z",
+      "lastChecked": "2026-12-22T06:27:56.561Z",
       "questLog": {
-        "updatedAt": "2026-12-22T00:35:47.694Z",
+        "updatedAt": "2026-12-22T06:27:56.561Z",
         "completed": [
           {
             "id": 3902,
