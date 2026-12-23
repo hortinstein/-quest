@@ -1,0 +1,106 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { gunzipSync } from 'node:zlib';
+import { planDungeon } from '../site/dungeon-plan.js';
+import { dungeonRanges, dungeonEntrances } from '../site/leveling-data.js';
+import {
+  groupConflict, groupQuests, isOnLevel, missingPrerequisites, questReadiness, recommendedQuests, sharedQuests,
+} from '../site/quest-planner.js';
+import { questTimeline } from '../site/quest-timeline.js';
+
+const catalog = JSON.parse(gunzipSync(readFileSync(new URL('../site/data/quest-catalog.json.gz', import.meta.url))));
+const start = { name: 'Giver', zone: 'The Barrens', x: 10, y: 20 };
+const base = { name: 'Quest', zone: 'The Barrens', level: 20, minLevel: 10, starts: [start] };
+const player = (key, level, profile = {}, done = []) => ({
+  key, person: key, region: 'us', name: key, snapshots: [],
+  profile: { name: key, level, faction: 'Horde', race: 'Orc', className: 'Warrior', ruleset: 'PvP', ...profile },
+  questLog: { completed: done.map((id) => ({ id })) },
+});
+const ids = (quests) => quests.map(({ id }) => id);
+
+test('recommends only quests near the character level', () => {
+  assert.ok(isOnLevel({ level: 35 }, 35));
+  assert.ok(!isOnLevel({ level: 27 }, 35));
+  assert.ok(!isOnLevel({ level: 39 }, 35));
+  assert.deepEqual(ids(recommendedQuests([
+    { ...base, id: 1 }, { ...base, id: 2, level: 5 }, { ...base, id: 3, level: 30 },
+    { ...base, id: 4, starts: [] }, { ...base, id: 5, repeatable: true },
+    { ...base, id: 6, starts: [{ ...start, zone: 'Stormwind City' }] },
+  ], player('a', 20))), [1]);
+});
+
+test('offers class quests to the right class and professions at the right skill', () => {
+  const quests = [{ ...base, id: 1, classMask: 1 }, { ...base, id: 2, classMask: 128 }, { ...base, id: 3, skill: ['Cooking', 50] }];
+  assert.deepEqual(ids(recommendedQuests(quests, player('a', 20))), [1]);
+  assert.deepEqual(ids(recommendedQuests(quests, player('b', 20, {
+    className: 'Mage', professions: [{ name: 'Cooking', skill: 60 }],
+  }))), [2, 3]);
+});
+
+test('groups must match in level, ruleset and person', () => {
+  const quests = [{ ...base, id: 1 }];
+  const [low, high] = [player('low', 20), player('high', 39)];
+  assert.deepEqual(groupQuests(quests, [low, high]), []);
+  assert.deepEqual(ids(groupQuests(quests, [low, player('friend', 21)])), [1]);
+  assert.match(groupConflict([low, player('pve', 20, { ruleset: 'Normal' })]), /rulesets \(PvP and Normal\)/);
+  assert.match(groupConflict([low, { ...player('alt', 20), person: 'low' }]), /more than one/);
+  const near = { ...player('near', 21), person: 'friend' };
+  const far = { ...player('far', 22), person: 'friend' };
+  assert.deepEqual(sharedQuests(quests, low, [low, far, near])[0].players.map(({ key }) => key), ['low', 'near']);
+});
+
+test('prerequisites are listed in order, skipping branches for others', () => {
+  const quests = [
+    { ...base, id: 1 }, { ...base, id: 2, anyOf: [1] }, { ...base, id: 3, raceMask: 4294967373 },
+    { ...base, id: 4, anyOf: [3, 2] }, { ...base, id: 5, allOf: [6] }, { ...base, id: 6, allOf: [5] },
+  ];
+  const byId = new Map(quests.map((quest) => [quest.id, quest]));
+  assert.deepEqual(ids(missingPrerequisites(byId.get(4), player('a', 20), byId)), [1, 2]);
+  assert.equal(questReadiness(byId.get(4), player('a', 20, {}, [2]), byId).state, 'ready');
+  assert.ok(missingPrerequisites(byId.get(5), player('a', 20), byId).length < 3, 'loops end');
+});
+
+test('dungeon prep sorts quests by what to do first', () => {
+  const at = (zone) => ({ ...start, zone });
+  const quests = [
+    { ...base, id: 1, zone: 'Dungeon', starts: [at('Orgrimmar')] },
+    { ...base, id: 2, zone: 'Dungeon', starts: [at('Orgrimmar'), at('Durotar')] },
+    { ...base, id: 3, zone: 'Dungeon', anyOf: [90] },
+    { ...base, id: 4, zone: 'Dungeon', starts: [{ name: 'Prisoner', zone: 'Dungeon' }] },
+    { ...base, id: 5, zone: 'Dungeon', minLevel: 40 },
+    { ...base, id: 6, zone: 'Dungeon', anyOf: [1] },
+    { ...base, id: 7, zone: 'Dungeon' },
+  ];
+  const byId = new Map([...quests, { ...base, id: 90 }].map((quest) => [quest.id, quest]));
+  const plan = planDungeon(quests, [player('a', 20, {}, [7])], byId);
+  assert.deepEqual(plan.stops.map(({ zone, quests: list }) => [zone, ids(list.map(({ quest }) => quest))]), [['Orgrimmar', [1, 2]]]);
+  for (const [key, id] of [['leadIns', 3], ['inside', 4], ['later', 5], ['followUps', 6]]) {
+    assert.deepEqual(plan[key].map(({ quest }) => quest.id), [id], key);
+  }
+});
+
+test('timeline merges players, keeps level-ups and drops completions the character could not earn', () => {
+  const t = '2026-12-01T12:00:00Z';
+  const byId = new Map([[1, { ...base, id: 1 }], [2, { ...base, id: 2, raceMask: 4294967373 }]]);
+  const make = (key) => ({
+    ...player(key, 20), snapshots: [{ t: '2026-11-30T12:00:00Z', level: 19 }, { t, level: 20 }],
+    questLog: { history: [{ id: 1, firstSeen: t }, { id: 2, firstSeen: t }, { id: 9, name: 'Old', firstSeen: null }] },
+  });
+  const { days, before } = questTimeline([make('a'), make('b')], byId);
+  assert.equal(days.length, 1);
+  assert.deepEqual(days[0].quests.map(({ id, characters }) => [id, characters.length]), [[1, 2]]);
+  assert.deepEqual(days[0].levels.map(({ to }) => to), [20, 20]);
+  assert.deepEqual(ids(before), [9]);
+});
+
+test('catalog files dungeon quests under their dungeon and knows the givers', () => {
+  const byId = new Map(catalog.map((quest) => [quest.id, quest]));
+  assert.equal(byId.get(2841).zone, 'Gnomeregan');
+  assert.equal(byId.get(1221).zone, 'Razorfen Kraul');
+  assert.equal(byId.get(94968).zone, "Krol'dok Stronghold");
+  assert.equal(byId.get(1144).restricted, undefined, 'escort quests are not restricted');
+  const forever = catalog.filter(({ id }) => id > 91000);
+  assert.ok(forever.filter(({ starts, items }) => starts.length || items).length > forever.length * 0.95);
+  for (const [name] of dungeonRanges) assert.ok(dungeonEntrances[name], name);
+});

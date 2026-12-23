@@ -1,11 +1,19 @@
 import { loadQuestCatalog } from './quest-catalog.js';
-import { eligibleIncompleteQuests, questChains, questPartners, sharedQuests } from './quest-planner.js';
+import {
+  completedQuestIds, eligibleIncompleteQuests, groupConflict, pickupText, questChains, questPartners, questReadiness,
+  recommendedQuests, sharedQuests,
+} from './quest-planner.js';
+import { questTimeline } from './quest-timeline.js';
 import { dungeonQuests } from './dungeons.js';
 import { dungeonRanges, zonePositions } from './leveling-data.js';
 
 function node(tag, text, props = {}) {
   return Object.assign(document.createElement(tag), { textContent: text }, props);
 }
+
+const DAYS_PER_PAGE = 10;
+const nameOf = (character) => character.profile?.name ?? character.name;
+const plural = (count, noun) => `${count.toLocaleString()} ${noun}${count === 1 ? '' : 's'}`;
 
 function sourceLink(value) {
   try {
@@ -53,7 +61,8 @@ export function setupQuestLog(characters) {
   const status = $('quest-status');
   const cache = new Map();
   let selection;
-  let view = 'list';
+  let view = 'next';
+  let shownDays = DAYS_PER_PAGE;
   let catalog;
   let catalogError = false;
   let byId = new Map();
@@ -63,6 +72,8 @@ export function setupQuestLog(characters) {
   const groupBy = $('quest-group');
   const zoneFilter = $('quest-zone');
   const eligibleOnly = $('quest-eligible');
+  const partner = $('quest-partner');
+  const everyone = $('quest-everyone');
   const viewNote = $('quest-view-note');
   const retryCatalog = $('quest-catalog-retry');
   const selectedCharacter = () => characters[select.selectedIndex];
@@ -80,9 +91,10 @@ export function setupQuestLog(characters) {
     const query = filter.value.trim().toLowerCase();
     const timeline = view === 'timeline';
     const all = view === 'all';
-    const planner = all || view === 'open' || view === 'party';
+    const suggesting = view === 'next' || view === 'party';
+    const planner = all || view === 'open' || suggesting;
     const known = new Set([...quests, ...(current?.history ?? [])].map(({ id }) => id));
-    let records = timeline ? current?.history ?? quests : quests;
+    let records = quests;
     if (all) {
       const uncataloged = new Map([...quests, ...(current?.history ?? [])]
         .filter(({ id }) => !byId.has(id)).map((quest) => [quest.id, quest]));
@@ -90,6 +102,9 @@ export function setupQuestLog(characters) {
     }
     const eligible = (all || view === 'open') && eligibleOnly.checked;
     $('quest-eligible-control').hidden = !all && view !== 'open';
+    $('quest-partner-control').hidden = view !== 'party';
+    $('quest-everyone-control').hidden = !timeline;
+    $('quest-group-control').hidden = timeline;
     eligibleOnly.disabled = !catalog;
     if (all && eligible) {
       const available = new Set(eligibleIncompleteQuests(catalog ?? [], selectedCharacter()).map(({ id }) => id));
@@ -99,13 +114,16 @@ export function setupQuestLog(characters) {
       records = eligible ? eligibleIncompleteQuests(catalog ?? [], selectedCharacter())
         : current?.completed ? (catalog ?? []).filter((quest) => !known.has(quest.id)) : [];
     }
-    const zones = [...new Set((eligible ? records : catalog ?? []).map((quest) => quest.zone).filter(Boolean))]
+    if (view === 'next') records = recommendedQuests(catalog ?? [], selectedCharacter());
+    if (view === 'party') {
+      records = sharedQuests(catalog ?? [], selectedCharacter(), characters.filter(({ key }) => !partner.value || key === partner.value));
+    }
+    const zones = [...new Set((eligible || suggesting ? records : catalog ?? []).map((quest) => quest.zone).filter(Boolean))]
       .sort((a, b) => a.localeCompare(b));
     const zone = zoneFilter.value;
-    zoneFilter.replaceChildren(node('option', eligible ? 'All eligible zones' : 'All zones', { value: '' }),
+    zoneFilter.replaceChildren(node('option', eligible || suggesting ? 'All available zones' : 'All zones', { value: '' }),
       ...zones.map((name) => node('option', name, { value: name })));
     if (zones.includes(zone)) zoneFilter.value = zone;
-    if (view === 'party') records = sharedQuests(catalog ?? [], selectedCharacter(), characters);
     const matches = records.map((quest) => ({ ...byId.get(quest.id), ...quest,
       name: quest.name ?? byId.get(quest.id)?.name }))
       .filter(({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
@@ -116,19 +134,21 @@ export function setupQuestLog(characters) {
     status.textContent = current?.error ? `${summary} Latest sync failed (${current.error}).` : summary;
 
     const group = (quest) => {
-      if (timeline) return quest.firstSeen
-        ? new Date(quest.firstSeen).toLocaleDateString(undefined, { dateStyle: 'long' })
-        : 'Completed before tracking began';
-      if (groupBy.value === 'zone') return quest.zone ?? 'Zone unknown';
+      if (groupBy.value === 'zone') return quest.zone ?? (quest.classMask ? 'Class quests' : 'Other quests');
       if (groupBy.value === 'chain') {
         const chain = chains.get(quest.id);
         return chain ? `${chain.name} (#${chain.id})` : 'No known chain';
       }
       return '';
     };
-    if (timeline) matches.sort((a, b) => (b.firstSeen ?? '').localeCompare(a.firstSeen ?? ''));
-    else if (groupBy.value !== 'none') matches.sort((a, b) => group(a).localeCompare(group(b)));
-    groupBy.disabled = timeline || !catalog;
+    const groupSizes = new Map();
+    for (const quest of matches) groupSizes.set(group(quest), (groupSizes.get(group(quest)) ?? 0) + 1);
+    if (groupBy.value !== 'none') {
+      // Suggestions lead with the busiest zone. Every other view is alphabetical.
+      matches.sort((a, b) => (suggesting ? groupSizes.get(group(b)) - groupSizes.get(group(a)) : 0)
+        || group(a).localeCompare(group(b)) || (a.level ?? 0) - (b.level ?? 0));
+    }
+    groupBy.disabled = !catalog;
     zoneFilter.disabled = !catalog;
     retryCatalog.hidden = !catalogError;
     viewNote.textContent = catalogError ? 'Could not load the quest catalog. Retry to load quest grouping and planning.'
@@ -136,18 +156,23 @@ export function setupQuestLog(characters) {
       : all && !current?.completed ? 'Completion status is unavailable until this character syncs.'
       : eligible ? 'Showing quests that meet known faction, level, race, and prerequisite checks, plus recorded completions in All quests.'
       : view === 'open' ? 'Catalog quests with no completion recorded for this character. Some have eligibility requirements.'
-      : view === 'party' ? 'Suggested for characters on the same region, ruleset, and faction who meet known level and prerequisite checks. Check availability in-game.'
-      : timeline ? 'First seen during a sync. Dates are shown in your local time.' : '';
+      : view === 'next' ? `${plural(records.length, 'quest')} at a good level that ${nameOf(selectedCharacter())} can pick up now. Zones with the most quests come first.`
+      : view === 'party' ? 'Quests at a good level for everyone named, that each of them can pick up now.'
+      : timeline ? 'Days are when a sync first saw a quest or level, up to six hours after it happened, in your local time.' : '';
 
     list.setAttribute('aria-label', {
-      all: 'All quests', list: 'Completed quests', open: 'Incomplete quests', party: 'Shared quest suggestions', timeline: 'Quest timeline',
+      all: 'All quests', list: 'Completed quests', open: 'Incomplete quests', party: 'Shared quest suggestions', next: 'Recommended quests', timeline: 'Quest timeline',
     }[view]);
     list.replaceChildren();
+    if (timeline) {
+      renderTimeline(query);
+      return;
+    }
     let previousGroup;
     const end = Math.min(matches.length, first + 100);
     for (const quest of matches.slice(first, end)) {
       const label = group(quest);
-      if (label && label !== previousGroup) list.append(node('h4', label));
+      if (label && label !== previousGroup) list.append(node('h4', `${label} · ${groupSizes.get(label)}`));
       previousGroup = label;
       const button = node('button', quest.name ?? `Quest #${quest.id}`, { type: 'button' });
       if (known.has(quest.id)) button.className = 'completed-quest';
@@ -157,7 +182,8 @@ export function setupQuestLog(characters) {
         button.dataset.type = type;
         button.append(node('span', type));
       }
-      if (quest.players) button.append(node('span', quest.players.map((player) => player.name).join(', '), { className: 'sub' }));
+      if (quest.players) button.append(node('span', `Level ${quest.level} · ${quest.players.map(nameOf).join(', ')}`, { className: 'sub' }));
+      else if (suggesting) button.append(node('span', `Level ${quest.level} · ${pickupText(quest, selectedCharacter().profile.faction)}`, { className: 'sub' }));
       button.setAttribute('aria-pressed', String(selection === quest.id));
       button.addEventListener('click', () => show(quest.id, button));
       if (all) {
@@ -190,11 +216,103 @@ export function setupQuestLog(characters) {
     if (!matches.length && current?.completed && (!planner || catalog)) {
       const message = view !== 'party' ? (eligible ? 'No eligible incomplete quests match these filters.' : 'No matching quests.')
         : !questPartners(selectedCharacter(), characters).length
-          ? 'No other tracked player with a successful quest sync matches this character’s region, ruleset, and faction.'
-          : 'No shared suggestions for these filters.';
+          ? `Nobody else tracked can group with ${nameOf(selectedCharacter())}. ${conflictReason()}`
+          : 'No quests suit both levels right now. Try another partner or character.';
       list.append(node('p', message));
     } else if (!current?.completed && !all && planner && catalog) {
       list.append(node('p', 'This character needs a successful Blizzard quest sync.'));
+    }
+  }
+
+  function conflictReason() {
+    const others = characters.filter(({ person }) => person !== selectedCharacter().person);
+    return others.length ? groupConflict([selectedCharacter(), others[0]]) ?? '' : '';
+  }
+
+  function renderPartners() {
+    const chosen = partner.value;
+    const partners = questPartners(selectedCharacter(), characters);
+    partner.replaceChildren(node('option', 'Anyone', { value: '' }), ...partners.map((character) =>
+      node('option', `${nameOf(character)} (${character.profile.level})`, { value: character.key })));
+    if (partners.some(({ key }) => key === chosen)) partner.value = chosen;
+  }
+
+  function timelineQuest(quest, showNames) {
+    const button = node('button', quest.name ?? `Quest #${quest.id}`, { type: 'button', className: 'timeline-quest' });
+    const detailText = [quest.zone, showNames ? quest.characters.map(nameOf).join(', ') : ''].filter(Boolean).join(' · ');
+    if (detailText) button.append(node('span', detailText, { className: 'sub' }));
+    button.setAttribute('aria-pressed', String(selection === quest.id));
+    button.addEventListener('click', () => show(quest.id, button));
+    return button;
+  }
+
+  function renderTimeline(query) {
+    const shown = everyone.checked ? characters : [selectedCharacter()].filter(Boolean);
+    const { days, before } = questTimeline(shown, byId);
+    const filtered = !!query || !!zoneFilter.value;
+    const matching = (quests) => quests.filter(({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
+      && [id, name, zone].some((value) => String(value ?? '').toLowerCase().includes(query)));
+    const visible = days.map((day) => ({ ...day, quests: matching(day.quests) }))
+      .filter(({ quests, levels }) => quests.length || (!filtered && levels.length));
+    for (const { date, quests, levels } of visible.slice(0, shownDays)) {
+      const section = node('section', '', { className: 'timeline-day' });
+      section.append(node('h4', date.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })));
+      for (const { character, to } of levels) {
+        section.append(node('p', `${everyone.checked ? `${nameOf(character)} reached` : 'Reached'} level ${to}`, { className: 'timeline-level' }));
+      }
+      if (quests.length) {
+        const zones = new Map();
+        for (const { zone } of quests) if (zone) zones.set(zone, (zones.get(zone) ?? 0) + 1);
+        const busiest = [...zones].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([zone, count]) => `${zone} ${count}`);
+        section.append(node('p', [plural(quests.length, 'quest'), ...busiest].join(' · '), { className: 'muted' }),
+          ...quests.map((quest) => timelineQuest(quest, everyone.checked)));
+      }
+      list.append(section);
+    }
+    if (visible.length > shownDays) {
+      const more = node('button', `Show ${Math.min(DAYS_PER_PAGE, visible.length - shownDays)} earlier days`, { type: 'button' });
+      more.addEventListener('click', () => {
+        const next = shownDays;
+        shownDays += DAYS_PER_PAGE;
+        renderList();
+        list.querySelectorAll('.timeline-day')[next]?.querySelector('button')?.focus();
+      });
+      list.append(more);
+    }
+    const earlier = matching(before);
+    if (earlier.length) {
+      const details = node('details', '');
+      details.append(node('summary', `${plural(earlier.length, 'quest')} completed before tracking began`));
+      details.addEventListener('toggle', () => {
+        if (details.open && details.childElementCount === 1) {
+          details.append(...earlier.map((quest) => timelineQuest(quest, everyone.checked)));
+        }
+      });
+      list.append(details);
+    }
+    if (!visible.length && !earlier.length) {
+      list.append(node('p', filtered ? 'Nothing on the timeline matches these filters.' : 'Nothing tracked yet.'));
+    }
+  }
+
+  function addReadiness(info, quest) {
+    const character = selectedCharacter();
+    if (!quest || !character?.questLog?.completed) return;
+    const { state, detail: need, steps } = questReadiness(quest, character, byId, completedQuestIds(character));
+    const name = nameOf(character);
+    const text = {
+      ready: `${name} can pick this up now.`,
+      level: `${name} needs level ${need}.`,
+      requirement: `${name} also needs: ${need}.`,
+      unavailable: `Not offered to ${name}’s race, class or faction.`,
+      closed: `No longer available to ${name}: a later or alternative quest is done.`,
+    }[state];
+    if (text) info.append(node('p', text));
+    if (state !== 'done') info.append(node('p', `Pick up: ${pickupText(quest, character.profile?.faction)}`));
+    if (steps?.length) {
+      const items = node('ol', '');
+      items.append(...steps.map((step) => node('li', `${step.name} (${pickupText(step, character.profile?.faction)})`)));
+      info.append(node('h4', 'Do first'), items);
     }
   }
 
@@ -233,6 +351,7 @@ export function setupQuestLog(characters) {
     function renderDetails(remote, message) {
       const quest = { ...local, ...remote, objectives: remote?.objectives || local?.objectives };
       info.replaceChildren();
+      addReadiness(info, local);
       for (const [label, field] of [['Objectives', 'objectives'], ['Quest dialog', 'description'], ['Turn-in dialog', 'completion']]) {
         if (typeof quest[field] === 'string' && quest[field].trim()) {
           info.append(node('h4', label), node('p', quest[field], { className: 'quest-dialog-text' }));
@@ -274,10 +393,11 @@ export function setupQuestLog(characters) {
   });
   function resetList() {
     first = 0;
+    shownDays = DAYS_PER_PAGE;
     renderList();
     list.scrollTop = 0;
   }
-  const views = ['all', 'list', 'open', 'party', 'timeline'];
+  const views = ['next', 'party', 'timeline', 'list', 'open', 'all'];
   for (const key of views) {
     $(`quest-${key}-view`).addEventListener('click', () => {
       view = key;
@@ -289,12 +409,16 @@ export function setupQuestLog(characters) {
   groupBy.addEventListener('change', resetList);
   zoneFilter.addEventListener('change', resetList);
   eligibleOnly.addEventListener('change', resetList);
+  partner.addEventListener('change', resetList);
+  everyone.addEventListener('change', resetList);
   select.addEventListener('change', () => {
     requestVersion++;
     selection = undefined;
     detail.replaceChildren(node('p', 'Select a quest or enter a quest ID.'));
+    renderPartners();
     resetList();
   });
+  if (characters.length) renderPartners();
   renderList();
 
   let loading = false;

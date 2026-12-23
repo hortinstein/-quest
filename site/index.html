@@ -75,6 +75,7 @@
       <div class="leveling-overview">
         <div class="leveling-map">
           <p id="map-character" class="map-character"></p>
+          <p id="group-summary" class="group-summary" role="status"></p>
           <svg id="world-map" viewBox="0 0 1497 855" role="img" aria-labelledby="map-title">
             <title id="map-title">Recommended locations in Kalimdor and the Eastern Kingdoms</title>
             <image id="world-art" width="1497" height="855" />
@@ -84,11 +85,11 @@
           <div class="map-key"><span>● Questing zones</span><span>◆ Dungeons</span></div>
         </div>
         <div class="leveling-suggestions">
-          <p class="muted">Click a character’s name to toggle selection. Select multiple characters to see shared areas.</p>
+          <p class="muted">Select one character for their own quests, or several to find quests they can all do now.</p>
           <p id="leveling-empty" class="muted">Loading watched characters…</p>
           <div class="table-scroll">
             <table class="leveling-table">
-              <thead><tr><th>Character</th><th class="num">Level</th><th>Questing next</th><th>Dungeons</th></tr></thead>
+              <thead><tr><th>Character</th><th class="num">Level</th><th>Questing next (quests)</th><th>Dungeons</th></tr></thead>
               <tbody id="leveling-rows"></tbody>
             </table>
           </div>
@@ -98,9 +99,14 @@
           </p>
         </div>
       </div>
+      <section class="quest-pairs" aria-labelledby="quest-pairs-title">
+        <h3 id="quest-pairs-title">Best questing partners</h3>
+        <ul id="quest-pairs"></ul>
+        <p id="quest-pairs-note" class="muted"></p>
+      </section>
       <section class="area-quests" aria-labelledby="area-quest-title">
-        <h3 id="area-quest-title">Quest completions by recommended area</h3>
-        <label><input id="area-quest-eligible" type="checkbox" checked> Completed or available only</label>
+        <h3 id="area-quest-title">Quests for this selection</h3>
+        <label><input id="area-quest-eligible" type="checkbox" checked> Only quests everyone selected can do now</label>
         <p id="area-quest-status" class="muted" role="status"></p>
         <button id="area-quest-retry" type="button" hidden>Retry catalog</button>
         <div id="area-quest-tables"></div>
@@ -119,16 +125,21 @@
         <button type="submit">Look up</button>
       </form>
       <div class="segmented quest-view-tabs" role="group" aria-label="Quest log view">
-        <button id="quest-all-view" type="button" aria-pressed="false">All quests</button>
-        <button id="quest-list-view" type="button" aria-pressed="true">Completed quests</button>
-        <button id="quest-open-view" type="button" aria-pressed="false">Incomplete</button>
+        <button id="quest-next-view" type="button" aria-pressed="true">Do next</button>
         <button id="quest-party-view" type="button" aria-pressed="false">Quest together</button>
         <button id="quest-timeline-view" type="button" aria-pressed="false">Timeline</button>
+        <button id="quest-list-view" type="button" aria-pressed="false">Completed</button>
+        <button id="quest-open-view" type="button" aria-pressed="false">Incomplete</button>
+        <button id="quest-all-view" type="button" aria-pressed="false">All quests</button>
       </div>
       <div class="controls quest-controls">
-        <label>Sort and group by <select id="quest-group">
-          <option value="none">None</option>
+        <label id="quest-partner-control" hidden>Quest with <select id="quest-partner"></select></label>
+        <label id="quest-everyone-control" class="quest-eligible-control" hidden>
+          <input id="quest-everyone" type="checkbox"> Show everyone
+        </label>
+        <label id="quest-group-control">Group by <select id="quest-group">
           <option value="zone">Area / zone</option>
+          <option value="none">None</option>
           <option value="chain">Quest chain</option>
         </select></label>
         <label>Zone <select id="quest-zone"><option value="">All zones</option></select></label>
@@ -140,7 +151,7 @@
       <button id="quest-catalog-retry" type="button" hidden>Retry catalog</button>
       <div class="quest-layout">
         <div id="quest-list" aria-label="Completed quests"></div>
-        <article id="quest-detail" aria-live="polite"><p>Select a completed quest or enter a quest ID.</p></article>
+        <article id="quest-detail" aria-live="polite"><p>Select a quest or enter a quest ID.</p></article>
       </div>
       <p class="muted">Quest catalog from <a href="https://github.com/Questie/QuestieDB">QuestieDB</a>.
         Additional dialog from <a href="https://thewowdb.com/">TheWoWDB</a> when available.</p>
@@ -157,11 +168,24 @@
       <p id="sleeping-bag-empty" class="muted" hidden>No watched characters available.</p>
     </section>
     <section id="dungeons" class="card" role="tabpanel" aria-labelledby="dungeons-tab" hidden>
-      <h2>Dungeon quest progress</h2>
-      <label><input id="dungeons-faction" type="checkbox" checked> Hide opposing-faction quests for each character</label>
-      <p class="muted">Completed / offered in the quest catalog. Shared wing pools repeat across wings. Unavailable means the catalog has no dungeon category.</p>
+      <h2>Dungeons</h2>
       <p id="dungeons-status" role="status" class="muted"></p>
       <button id="dungeons-retry" type="button" hidden>Retry catalog</button>
+      <section id="dungeon-prep" class="dungeon-prep" aria-labelledby="prep-title" hidden>
+        <h3 id="prep-title">Prepping for dungeon</h3>
+        <p class="muted">Pick a dungeon and who’s going to see which quests to collect first, and where.</p>
+        <div class="controls quest-controls">
+          <label>Dungeon <select id="prep-dungeon"></select></label>
+          <fieldset id="prep-party" class="prep-party"></fieldset>
+        </div>
+        <p id="prep-summary" class="group-summary" role="status"></p>
+        <p id="prep-progress" class="muted"></p>
+        <div id="prep-plan"></div>
+        <p class="muted">Ticks are saved in this browser. Blizzard reports finished quests, not ones already in a quest log.</p>
+      </section>
+      <h3>Dungeon quest progress</h3>
+      <label><input id="dungeons-faction" type="checkbox" checked> Hide quests not offered to each character’s faction, race or class</label>
+      <p class="muted">Completed / offered in the quest catalog, without repeatable quests. Wings that share a quest list show the same numbers. Select a dungeon for details.</p>
       <div class="table-scroll">
         <table id="dungeons-table" class="dungeons-table" hidden>
           <thead><tr id="dungeons-head"><th scope="col">Dungeon</th><th scope="col">Recommended level</th><th scope="col">Estimated run time</th></tr></thead>
@@ -171,14 +195,14 @@
       <p class="muted">Typical-group time estimates from <a href="https://mmonster.co/wow-forever/guides/dungeons">Mmonster</a>.
         Level recommendations from <a href="https://mobalytics.gg/wow-forever/guides/dungeon-raid-map">Mobalytics</a>.
         Quest catalog from <a href="https://github.com/Questie/QuestieDB">QuestieDB</a>.
-        Class, profession and prerequisite requirements may further limit available quests.</p>
+        Reputation and some profession requirements can’t be checked.</p>
     </section>
   </main>
   <dialog id="dungeon-dialog" aria-labelledby="dungeon-title">
-    <div class="gear-header"><h2 id="dungeon-title"></h2><button id="dungeon-close" type="button">Close</button></div>
+    <div class="gear-header"><h2 id="dungeon-title"></h2><button id="dungeon-prep-open" type="button">Prep for this dungeon</button><button id="dungeon-close" type="button">Close</button></div>
     <div class="controls">
       <label>Character <select id="dungeon-character"></select></label>
-      <label><input id="dungeon-modal-faction" type="checkbox" checked> Hide opposing-faction quests</label>
+      <label><input id="dungeon-modal-faction" type="checkbox" checked> Hide quests they can’t take</label>
     </div>
     <p id="dungeon-modal-note" class="muted"></p>
     <div class="dungeon-modal-layout">
