@@ -128,6 +128,7 @@
         <button id="quest-next-view" type="button" aria-pressed="true">Do next</button>
         <button id="quest-party-view" type="button" aria-pressed="false">Quest together</button>
         <button id="quest-timeline-view" type="button" aria-pressed="false">Timeline</button>
+        <button id="quest-map-view" type="button" aria-pressed="false">Completion map</button>
         <button id="quest-list-view" type="button" aria-pressed="false">Completed</button>
         <button id="quest-open-view" type="button" aria-pressed="false">Incomplete</button>
         <button id="quest-all-view" type="button" aria-pressed="false">All quests</button>
@@ -136,6 +137,9 @@
         <label id="quest-partner-control" hidden>Quest with <select id="quest-partner"></select></label>
         <label id="quest-everyone-control" class="quest-eligible-control" hidden>
           <input id="quest-everyone" type="checkbox" checked> Show everyone
+        </label>
+        <label id="quest-map-everyone-control" class="quest-eligible-control" hidden>
+          <input id="quest-map-everyone" type="checkbox"> Combine everyone
         </label>
         <label id="quest-group-control">Group by <select id="quest-group">
           <option value="zone">Area / zone</option>
@@ -150,7 +154,8 @@
       <p id="quest-view-note" class="muted" role="status"></p>
       <button id="quest-catalog-retry" type="button" hidden>Retry catalog</button>
       <div id="quest-heatmap" class="quest-heatmap" hidden></div>
-      <div class="quest-layout">
+      <div id="quest-layout" class="quest-layout">
+        <div id="quest-completion" class="quest-completion" hidden></div>
         <div id="quest-list" aria-label="Completed quests"></div>
         <article id="quest-detail" aria-live="polite"><p>Select a quest or enter a quest ID.</p></article>
       </div>

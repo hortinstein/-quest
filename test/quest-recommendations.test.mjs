@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
+import { completionMap } from '../site/completion-map.js';
 import { planDungeon } from '../site/dungeon-plan.js';
 import { dungeonRanges, dungeonEntrances } from '../site/leveling-data.js';
 import {
@@ -122,4 +123,23 @@ test('activity grid covers every day per character and respects filters', () => 
   const filtered = activityGrid(people, byId, ({ zone }) => zone === 'Durotar').rows[0];
   assert.deepEqual(filtered.cells.map(({ quests }) => quests.length), [0, 0, 1, 0]);
   assert.deepEqual(activityGrid([player('c', 20)]), { days: [], rows: [] });
+});
+
+test('completion map counts each finishable quest once, by region and zone', () => {
+  const quests = [
+    { ...base, id: 1 }, { ...base, id: 2, exclusive: [3] }, { ...base, id: 3, exclusive: [2] },
+    { ...base, id: 4, minLevel: 40 }, { ...base, id: 5, raceMask: 4294967373 }, { ...base, id: 6, repeatable: true },
+    { ...base, id: 7, zone: 'Westfall' }, { ...base, id: 8, zone: 'Gnomeregan' }, { ...base, id: 9, zone: undefined, classMask: 1 },
+  ];
+  const byId = new Map(quests.map((quest) => [quest.id, quest]));
+  const [a, b] = [player('a', 20, {}, [1, 2, 5]), player('b', 20, {}, [1, 3])];
+  const map = completionMap(quests, [a], byId);
+  assert.deepEqual([map.done, map.total], [2, 6]);
+  assert.deepEqual(map.regions.map(({ name, zones }) => [name, zones.map((zone) => zone.name)]), [
+    ['Kalimdor', ['The Barrens']], ['Eastern Kingdoms', ['Westfall']], ['Dungeons', ['Gnomeregan']], ['Everything else', ['Class quests']],
+  ]);
+  const barrens = map.regions[0].zones[0].entries;
+  assert.deepEqual(barrens.map(({ quest, done, later }) => [quest.id, done.length, later.length]), [[1, 1, 0], [2, 1, 0], [4, 0, 1]]);
+  const both = completionMap(quests, [a, b], byId).regions[0].zones[0].entries;
+  assert.deepEqual(both.map(({ quest, done }) => [quest.id, done.length]), [[1, 2], [2, 1], [3, 1], [4, 0]]);
 });

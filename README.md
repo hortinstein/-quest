@@ -68,6 +68,12 @@ listed as completed before tracking began. Blizzard's completion response has no
 turn-in timestamps. It also marks every faction and profession version of some quests
 as complete, so the timeline hides versions the character could not have done.
 
+**Completion map** draws a box for every quest a character can finish, grouped by region
+and zone: filled when done, outlined when they can pick it up now. Hover over a box for
+the quest's details. **Combine everyone** shades each box by how many characters have
+done it. Repeatable, holiday and profession quests are left out, as are quests closed off
+by a choice or a later step.
+
 Use **Group by** to browse quest records by zone or by linked quest chain.
 **Incomplete** compares the selected character's completion history with the
 embedded Forever catalog. Suggestions may still require in-game checks, such as

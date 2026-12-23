@@ -3,6 +3,8 @@ import {
   completedQuestIds, eligibleIncompleteQuests, groupConflict, pickupText, questChains, questPartners, questReadiness,
   recommendedQuests, sharedQuests,
 } from './quest-planner.js';
+import { completionMap } from './completion-map.js';
+import { setupCompletionView } from './completion-view.js';
 import { setupQuestHeatmap } from './quest-heatmap.js';
 import { activityGrid, questTimeline } from './quest-timeline.js';
 import { dungeonQuests } from './dungeons.js';
@@ -76,6 +78,8 @@ export function setupQuestLog(characters) {
   const eligibleOnly = $('quest-eligible');
   const partner = $('quest-partner');
   const everyone = $('quest-everyone');
+  const mapEveryone = $('quest-map-everyone');
+  const completion = $('quest-completion');
   const viewNote = $('quest-view-note');
   const retryCatalog = $('quest-catalog-retry');
   const selectedCharacter = () => characters[select.selectedIndex];
@@ -85,6 +89,8 @@ export function setupQuestLog(characters) {
     onDay: (day) => pickTimeline(null, day),
     onCharacter: (character) => pickTimeline(character, null),
   });
+
+  const renderCompletion = setupCompletionView(completion, show);
 
   /** Shows one character or everyone, for one day or all of them. Choosing the same again clears it. */
   function pickTimeline(character, day) {
@@ -111,7 +117,8 @@ export function setupQuestLog(characters) {
     const timeline = view === 'timeline';
     const all = view === 'all';
     const suggesting = view === 'next' || view === 'party';
-    const planner = all || view === 'open' || suggesting;
+    const mapping = view === 'map';
+    const planner = mapping || all || view === 'open' || suggesting;
     const known = new Set([...quests, ...(current?.history ?? [])].map(({ id }) => id));
     let records = quests;
     if (all) {
@@ -124,7 +131,11 @@ export function setupQuestLog(characters) {
     $('quest-partner-control').hidden = view !== 'party';
     $('quest-everyone-control').hidden = !timeline;
     if (!timeline) $('quest-heatmap').hidden = true;
-    $('quest-group-control').hidden = timeline;
+    $('quest-group-control').hidden = timeline || mapping;
+    $('quest-map-everyone-control').hidden = !mapping;
+    completion.hidden = !mapping;
+    list.hidden = mapping;
+    $('quest-layout').classList.toggle('completion-layout', mapping);
     eligibleOnly.disabled = !catalog;
     if (all && eligible) {
       const available = new Set(eligibleIncompleteQuests(catalog ?? [], selectedCharacter()).map(({ id }) => id));
@@ -175,15 +186,20 @@ export function setupQuestLog(characters) {
       : !catalog && planner ? 'Loading the quest catalog…'
       : all && !current?.completed ? 'Completion status is unavailable until this character syncs.'
       : eligible ? 'Showing quests that meet known faction, level, race, and prerequisite checks, plus recorded completions in All quests.'
+      : mapping ? 'One box for each quest, by zone. Hover for a summary, or select a box for full details. Repeatable, holiday, profession and unavailable quests are left out, and a quest with several versions counts once, so totals are lower than the completed count above.'
       : view === 'open' ? 'Catalog quests with no completion recorded for this character. Some have eligibility requirements.'
       : view === 'next' ? `${plural(records.length, 'quest')} at a good level that ${nameOf(selectedCharacter())} can pick up now. Zones with the most quests come first.`
       : view === 'party' ? 'Quests at a good level for everyone named, that each of them can pick up now.'
       : timeline ? 'Select a square for that day, a date for everyone, or a name for one character. Days are when a sync first saw a quest or level, up to six hours after it happened, in your local time.' : '';
 
     list.setAttribute('aria-label', {
-      all: 'All quests', list: 'Completed quests', open: 'Incomplete quests', party: 'Shared quest suggestions', next: 'Recommended quests', timeline: 'Quest timeline',
+      all: 'All quests', list: 'Completed quests', open: 'Incomplete quests', party: 'Shared quest suggestions', next: 'Recommended quests', timeline: 'Quest timeline', map: 'Completion map',
     }[view]);
     list.replaceChildren();
+    if (mapping) {
+      if (catalog) renderCompletionMap(query);
+      return;
+    }
     if (timeline) {
       renderTimeline(query);
       return;
@@ -255,6 +271,20 @@ export function setupQuestLog(characters) {
     partner.replaceChildren(node('option', 'Anyone', { value: '' }), ...partners.map((character) =>
       node('option', `${nameOf(character)} (${character.profile.level})`, { value: character.key })));
     if (partners.some(({ key }) => key === chosen)) partner.value = chosen;
+  }
+
+  function renderCompletionMap(query) {
+    const character = mapEveryone.checked ? null : selectedCharacter();
+    if (character && !character.questLog?.completed) {
+      completion.hidden = true;
+      list.hidden = false;
+      list.append(node('p', 'This character needs a successful Blizzard quest sync.'));
+      return;
+    }
+    const matches = ({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
+      && [id, name, zone, chains.get(id)?.name].some((value) => String(value ?? '').toLowerCase().includes(query));
+    renderCompletion(completionMap(catalog, character ? [character] : characters, byId, matches),
+      { character: character ?? null, characters, byId, chains, selection });
   }
 
   function timelineQuest(quest, others) {
@@ -439,7 +469,7 @@ export function setupQuestLog(characters) {
     renderList();
     list.scrollTop = 0;
   }
-  const views = ['next', 'party', 'timeline', 'list', 'open', 'all'];
+  const views = ['next', 'party', 'timeline', 'map', 'list', 'open', 'all'];
   for (const key of views) {
     $(`quest-${key}-view`).addEventListener('click', () => {
       view = key;
@@ -452,6 +482,7 @@ export function setupQuestLog(characters) {
   zoneFilter.addEventListener('change', resetList);
   eligibleOnly.addEventListener('change', resetList);
   partner.addEventListener('change', resetList);
+  mapEveryone.addEventListener('change', resetList);
   everyone.addEventListener('change', () => {
     pickedDay = null;
     resetList();

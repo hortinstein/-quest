@@ -44,8 +44,11 @@ const elsewhere = {
   'Blackmaw Hold': [99187],
 };
 
+/** The catalog's name for a dungeon. Wings of one dungeon share it. */
+export const dungeonArea = (name) => categories[name] ?? name;
+
 export function dungeonQuests(catalog, name) {
-  const area = categories[name] ?? name;
+  const area = dungeonArea(name);
   const extra = new Set(elsewhere[area]);
   return {
     quests: catalog.filter((quest) => !quest.repeatable && (quest.zone === area || extra.has(quest.id))),
