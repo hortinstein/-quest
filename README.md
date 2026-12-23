@@ -56,24 +56,47 @@ Dialog, objectives and zone information come from TheWoWDB when it has a
 matching record. The map marks the general quest zone on the existing world map,
 and guide links are available for more detailed directions.
 
-The Timeline view groups quests by the day the collector first saw them.
-Quests already present at the first sync are grouped under **Completed before
-tracking began**. Blizzard's completion response has no turn-in timestamps.
+**Do next** lists quests the character can pick up now, at a level that still gives
+good experience, busiest zone first. **Quest together** does the same for pairs and
+groups: every player named meets the level, class, race, profession and prerequisite
+checks. Players must share a region, ruleset and faction.
+
+The Timeline view is a heat chart with a row per character and a column per day, using
+the day the collector first saw each quest or level. Select a square, date or name to
+list the quests behind it. The filters apply to the chart too. Quests already present at the first sync are
+listed as completed before tracking began. Blizzard's completion response has no
+turn-in timestamps. It also marks every faction and profession version of some quests
+as complete, so the timeline hides versions the character could not have done.
 
 Use **Group by** to browse quest records by zone or by linked quest chain.
 **Incomplete** compares the selected character's completion history with the
-embedded Forever catalog. **Quest together** ranks opportunities for distinct
-watched players on the same region, ruleset and faction, using known level,
-race and quest prerequisites. Suggestions may still require in-game checks.
+embedded Forever catalog. Suggestions may still require in-game checks, such as
+reputation or quests already in a log.
+
+## Where to quest
+
+Zones are ranked by how many quests everyone selected can do now. **Best questing
+partners** lists the pairs with the most quests in common. The Mobalytics level guide
+is used when a character has no quest sync.
+
+## Prepping for dungeon
+
+On the Dungeons tab, choose a dungeon and who is going. The plan lists the quests to
+pick up, grouped into as few zones as possible, then quests that need earlier quests
+finished, quests that start inside, and quests nobody can take yet. Ticks are stored
+in the browser.
+
+## Quest catalog
 
 The catalog is based on QuestieDB revision
-[`4dbb824`](https://github.com/Questie/QuestieDB/tree/4dbb82440a27856f8dccf57094a5d792cdc7cc9b),
-using its Forever quest records and generated additions. See the upstream
-[licensing and credits](https://github.com/Questie/QuestieDB/blob/4dbb82440a27856f8dccf57094a5d792cdc7cc9b/LICENSE.md).
-To regenerate it from that checkout, use Lua 5.4 and gzip.
+[`5a68449`](https://github.com/Questie/QuestieDB/tree/5a68449a377a079b5266ded5ce8bcc132586de17),
+using its Forever records with all of its static corrections applied. See the upstream
+[licensing and credits](https://github.com/Questie/QuestieDB/blob/5a68449a377a079b5266ded5ce8bcc132586de17/LICENSE.md).
+To regenerate it, run the script from that checkout with Lua 5.1 and gzip.
 
 ```sh
-lua scripts/build-quest-catalog.lua /path/to/QuestieDB | gzip -n > site/data/quest-catalog.json.gz
+cd /path/to/QuestieDB
+lua5.1 /path/to/-quest/scripts/build-quest-catalog.lua | gzip -n > /path/to/-quest/site/data/quest-catalog.json.gz
 ```
 
 The Pages workflow and `npm run preview` unpack the catalog into JSON before serving it. Objectives and zone information load from that file. Full dialog

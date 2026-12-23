@@ -1,4 +1,5 @@
 import { zonePositions } from './leveling-data.js';
+import { isOfferedTo } from './quest-planner.js';
 
 function element(tag, text) {
   const node = document.createElement(tag);
@@ -6,7 +7,7 @@ function element(tag, text) {
   return node;
 }
 
-export function setupDungeonModal(characters, completion) {
+export function setupDungeonModal(characters, completion, openPrep) {
   const dialog = document.getElementById('dungeon-dialog');
   const list = document.getElementById('dungeon-quests');
   const map = document.getElementById('dungeon-pickup-markers');
@@ -15,6 +16,7 @@ export function setupDungeonModal(characters, completion) {
   const summary = document.getElementById('dungeon-modal-note');
   const cityZones = { 'Thunder Bluff': 'Mulgore', Orgrimmar: 'Durotar', Undercity: 'Tirisfal Glades', 'Stormwind City': 'Elwynn Forest', Ironforge: 'Dun Morogh', Darnassus: 'Teldrassil' };
   let association;
+  let byId = new Map();
   let opener;
   chooser.append(element('option', 'All tracked characters'));
   for (const character of characters) chooser.append(element('option', character.profile?.name ?? character.name));
@@ -39,21 +41,31 @@ export function setupDungeonModal(characters, completion) {
       selected.forEach((character, index) => {
         const result = completion([quest], character, faction.checked);
         const name = character.profile?.name ?? character.name;
-        const label = element('span', `${name}: ${result.unknown || !result.synced ? 'unknown' : !result.total ? 'other faction' : result.completed ? 'completed' : 'incomplete'}`);
+        const label = element('span', `${name}: ${result.unknown || !result.synced ? 'unknown' : !result.total ? 'not offered' : result.completed ? 'completed' : 'incomplete'}`);
         if (result.synced && result.completed) label.dataset.progress = 'done';
         if (index) status.append(' · ');
         status.append(label);
       });
       details.append(status);
-      if (quest.allOf?.length || quest.anyOf?.length) {
-        details.append(element('p', `Prerequisites: ${quest.allOf?.length ? 'all of ' + quest.allOf.join(', ') : 'one of ' + quest.anyOf.join(', ')}`));
+      const questName = (id) => byId.get(id)?.name ?? `Quest #${id}`;
+      if (quest.allOf?.length) details.append(element('p', `Do first: ${quest.allOf.map(questName).join(', ')}`));
+      // Skip lead-ins only offered to other races, classes or the opposing faction.
+      const leadIns = (quest.anyOf ?? []).filter((id) => !byId.has(id)
+        || selected.some(({ profile }) => isOfferedTo(byId.get(id), profile)));
+      if (leadIns.length) {
+        const steps = [...new Set(leadIns.map(questName))];
+        details.append(element('p', `Do first${steps.length > 1 ? ' (any one)' : ''}: ${steps.join(', ')}`));
       }
       const pickups = element('ul');
       for (const start of quest.starts ?? []) {
         if (!zones.has(start.zone)) zones.set(start.zone, zones.size + 1);
-        pickups.append(element('li', `${zones.get(start.zone)}. ${start.name} — ${start.zone} (${start.x.toFixed(1)}, ${start.y.toFixed(1)})`));
+        pickups.append(element('li', `${zones.get(start.zone)}. ${start.name} — ${start.zone}${start.x == null ? ' (inside)' : ` (${start.x.toFixed(1)}, ${start.y.toFixed(1)})`}`));
       }
-      details.append(pickups.childNodes.length ? pickups : element('p', 'Pickup coordinates unavailable. This quest may start from an item or require a preceding quest.'));
+      for (const item of quest.items ?? []) {
+        const source = item.drops[0];
+        pickups.append(element('li', `Starts from ${item.name}${source ? `, dropped by ${source.name}` : ''}`));
+      }
+      details.append(pickups.childNodes.length ? pickups : element('p', 'Pickup location unknown. It may follow directly from another quest.'));
       const guide = element('a', 'Open quest walkthrough');
       guide.href = `https://foreverdb.net/quest/${quest.id}`;
       guide.target = '_blank';
@@ -79,8 +91,18 @@ export function setupDungeonModal(characters, completion) {
   chooser.addEventListener('change', render);
   faction.addEventListener('change', render);
   document.getElementById('dungeon-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => opener?.focus());
-  return (name, quests, filterFaction, trigger) => {
+  let prepping = false;
+  dialog.addEventListener('close', () => {
+    if (prepping) openPrep(document.getElementById('dungeon-title').textContent);
+    else opener?.focus();
+    prepping = false;
+  });
+  document.getElementById('dungeon-prep-open').addEventListener('click', () => {
+    prepping = true;
+    dialog.close();
+  });
+  return (name, quests, filterFaction, trigger, catalog) => {
+    if (!byId.size) byId = new Map(catalog.map((quest) => [quest.id, quest]));
     association = quests;
     opener = trigger;
     faction.checked = filterFaction;

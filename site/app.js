@@ -1,13 +1,12 @@
 import { setupDungeons } from './dungeons.js';
 import { setupSleepingBag } from './sleeping-bag.js';
-import { setupAreaQuests } from './area-quests.js';
+import { setupWhereToQuest } from './where-to-quest.js';
 import { setupQuestLog } from './quest-log.js';
-import { recommendations } from './leveling.js';
+import { el, spreadLabels, svg } from './dom.js';
 
 const DAY_MS = 86_400_000;
 const MAX_SERIES = 8;
 const MAX_END_LABELS = 4;
-const SVG_NS = 'http://www.w3.org/2000/svg';
 
 const METRICS = {
   level: { label: 'Level' },
@@ -59,19 +58,6 @@ const formatDate = (iso) => (iso ? dateFormat.format(new Date(iso)) : '—');
 const formatDays = (days) => (days < 1 ? `${Math.round(days * 24)}h` : `Day ${number.format(Math.round(days * 10) / 10)}`);
 const seriesLabel = (c) => `${c.person} · ${c.profile?.name ?? c.name}`;
 const colorOf = (slot) => `var(--series-${slot})`;
-
-function el(tag, props = {}, ...children) {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children);
-  return node;
-}
-
-function svg(tag, attrs = {}, text) {
-  const node = document.createElementNS(SVG_NS, tag);
-  for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value);
-  if (text != null) node.textContent = text;
-  return node;
-}
 
 function lineKey(slot) {
   const key = el('span', { className: 'line-key' });
@@ -150,18 +136,6 @@ function valueAt(series, x) {
     value = point.y;
   }
   return value;
-}
-
-function spreadLabels(labels, minGap, top, bottom) {
-  labels.sort((a, b) => a.y - b.y);
-  labels.forEach((label, i) => {
-    label.y = Math.max(label.y, i ? labels[i - 1].y + minGap : top);
-  });
-  let limit = bottom;
-  for (let i = labels.length - 1; i >= 0; i -= 1) {
-    labels[i].y = Math.min(labels[i].y, limit);
-    limit = labels[i].y - minGap;
-  }
 }
 
 function renderChart() {
@@ -580,99 +554,6 @@ function setupTabs() {
   });
 }
 
-function renderLeveling() {
-  const entries = state.characters.filter((c) => c.watched)
-    .sort((a, b) => (b.profile?.level ?? -1) - (a.profile?.level ?? -1))
-    .map((c) => ({
-      key: c.key,
-      name: c.profile?.name ?? c.name,
-      level: c.profile?.level,
-      faction: c.profile?.faction,
-      places: recommendations(c.profile),
-    }));
-
-  $('leveling-empty').hidden = entries.length > 0;
-  $('leveling-empty').textContent = 'No watched characters available.';
-  const selected = new Set(entries.slice(0, 1));
-  const controls = new Map();
-  const setAreaCharacters = setupAreaQuests(entries, state.characters.filter((character) => character.watched), selected);
-
-  function updateMap() {
-    const active = selected.values().next().value;
-    for (const [entry, button] of controls) {
-      const pressed = selected.has(entry);
-      button.setAttribute('aria-pressed', String(pressed));
-      button.closest('tr').classList.toggle('map-active', pressed);
-    }
-    $('map-character').textContent = selected.size > 1
-      ? 'Shared recommended areas'
-      : active?.name ?? 'World map';
-    const markers = [];
-    const labels = [];
-    for (const [kind, places] of Object.entries(active?.places ?? {})) {
-      for (const place of places) {
-        if (!place.position || [...selected].some((entry) =>
-          !entry.places?.[kind]?.some(({ name }) => name === place.name))) continue;
-        const [x, y] = place.position;
-        const marker = svg('g', { class: `map-pin ${kind}`, transform: `translate(${x} ${y})` });
-        marker.append(svg('title', {}, place.name));
-        marker.append(kind === 'zones'
-          ? svg('circle', { r: 12 })
-          : svg('path', { d: 'M0 -10 L10 0 L0 10 L-10 0 Z' }));
-        markers.push(marker);
-        labels.push({ name: place.name, x, y, kind, position: place.position });
-      }
-    }
-    // Fit labels in each continent's half of the map and keep their baselines apart.
-    const annotations = [];
-    for (const side of [labels.filter((p) => p.x < 748), labels.filter((p) => p.x >= 748)]) {
-      spreadLabels(side, 30, 25, 830);
-      for (const label of side) {
-        const west = label.x < 748;
-        const [pinX, pinY] = label.position;
-        const anchor = west ? 'start' : 'end';
-        const x = pinX + (west ? 18 : -18);
-        annotations.push(
-          svg('line', { x1: pinX, y1: pinY, x2: x, y2: label.y, class: 'map-label-line' }),
-          svg('text', { x, y: label.y, 'text-anchor': anchor, 'dominant-baseline': 'central',
-            class: `map-label ${label.kind}` }, label.name),
-        );
-      }
-    }
-    $('map-markers').replaceChildren(...annotations, ...markers);
-    $('map-title').textContent = active
-      ? `Recommended locations for ${$('map-character').textContent}. See the character table for names.`
-      : 'Kalimdor and the Eastern Kingdoms';
-  }
-
-  function placeList(places, format, fallback) {
-    if (!places?.length) return fallback;
-    return el('ul', {}, ...places.map((place) => el('li', { textContent: format(place) })));
-  }
-
-  $('leveling-rows').replaceChildren(...entries.map((entry) => {
-    const button = el('button', { type: 'button', className: 'map-character-button', textContent: entry.name });
-    controls.set(entry, button);
-    button.setAttribute('aria-controls', 'world-map area-quest-tables');
-    const row = el('tr', {},
-      el('td', {}, button, el('span', { className: 'sub', textContent: entry.faction ?? '' })),
-      el('td', { className: 'num', textContent: formatValue(entry.level) }),
-      el('td', {}, placeList(entry.places?.zones,
-        (p) => p.position ? p.name : `${p.name} (off map)`,
-        entry.places ? 'No route for this character' : 'Level unavailable')),
-      el('td', {}, placeList(entry.places?.dungeons,
-        (p) => `${p.name} (${p.low}–${p.high})`, '—')),
-    );
-    row.addEventListener('click', () => {
-      if (!selected.delete(entry)) selected.add(entry);
-      setAreaCharacters(selected);
-      updateMap();
-    });
-    return row;
-  }));
-  updateMap();
-}
-
 async function start() {
   setupTabs();
   $('gear-close').addEventListener('click', () => $('gear-dialog').close());
@@ -701,8 +582,8 @@ async function start() {
   renderChart();
   renderTable();
   renderAttention();
-  renderLeveling();
   const watched = state.characters.filter((character) => character.watched);
+  setupWhereToQuest(watched);
   setupQuestLog(watched);
   setupSleepingBag(watched);
   setupDungeons(watched);
