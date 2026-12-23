@@ -7,7 +7,7 @@ import { dungeonRanges, dungeonEntrances } from '../site/leveling-data.js';
 import {
   groupConflict, groupQuests, isOnLevel, missingPrerequisites, questReadiness, recommendedQuests, sharedQuests,
 } from '../site/quest-planner.js';
-import { questTimeline } from '../site/quest-timeline.js';
+import { activityGrid, questTimeline } from '../site/quest-timeline.js';
 
 const catalog = JSON.parse(gunzipSync(readFileSync(new URL('../site/data/quest-catalog.json.gz', import.meta.url))));
 const start = { name: 'Giver', zone: 'The Barrens', x: 10, y: 20 };
@@ -103,4 +103,23 @@ test('catalog files dungeon quests under their dungeon and knows the givers', ()
   const forever = catalog.filter(({ id }) => id > 91000);
   assert.ok(forever.filter(({ starts, items }) => starts.length || items).length > forever.length * 0.95);
   for (const [name] of dungeonRanges) assert.ok(dungeonEntrances[name], name);
+});
+
+test('activity grid covers every day per character and respects filters', () => {
+  const at = (day) => `2026-12-0${day}T12:00:00Z`;
+  const make = (key, history, firstSeen) => ({
+    ...player(key, 20), firstSeen, questLog: { updatedAt: at(4), completed: [], history },
+  });
+  const byId = new Map([[1, { ...base, id: 1 }], [2, { ...base, id: 2, zone: 'Durotar' }]]);
+  const people = [
+    make('a', [{ id: 1, firstSeen: at(1) }, { id: 2, firstSeen: at(3) }], at(1)),
+    make('b', [{ id: 9, firstSeen: null }], at(3)),
+  ];
+  const { days, rows } = activityGrid(people, byId);
+  assert.equal(days.length, 4);
+  assert.deepEqual(rows[0].cells.map(({ quests }) => quests.length), [1, 0, 1, 0]);
+  assert.deepEqual(rows[1].cells.map(({ tracked }) => tracked), [false, false, true, true]);
+  const filtered = activityGrid(people, byId, ({ zone }) => zone === 'Durotar').rows[0];
+  assert.deepEqual(filtered.cells.map(({ quests }) => quests.length), [0, 0, 1, 0]);
+  assert.deepEqual(activityGrid([player('c', 20)]), { days: [], rows: [] });
 });

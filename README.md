@@ -61,8 +61,9 @@ good experience, busiest zone first. **Quest together** does the same for pairs 
 groups: every player named meets the level, class, race, profession and prerequisite
 checks. Players must share a region, ruleset and faction.
 
-The Timeline view groups quests and level-ups by the day the collector first saw
-them, for one character or everyone. Quests already present at the first sync are
+The Timeline view is a heat chart with a row per character and a column per day, using
+the day the collector first saw each quest or level. Select a square, date or name to
+list the quests behind it. The filters apply to the chart too. Quests already present at the first sync are
 listed as completed before tracking began. Blizzard's completion response has no
 turn-in timestamps. It also marks every faction and profession version of some quests
 as complete, so the timeline hides versions the character could not have done.

@@ -3,7 +3,8 @@ import {
   completedQuestIds, eligibleIncompleteQuests, groupConflict, pickupText, questChains, questPartners, questReadiness,
   recommendedQuests, sharedQuests,
 } from './quest-planner.js';
-import { questTimeline } from './quest-timeline.js';
+import { setupQuestHeatmap } from './quest-heatmap.js';
+import { activityGrid, questTimeline } from './quest-timeline.js';
 import { dungeonQuests } from './dungeons.js';
 import { dungeonRanges, zonePositions } from './leveling-data.js';
 
@@ -63,6 +64,7 @@ export function setupQuestLog(characters) {
   let selection;
   let view = 'next';
   let shownDays = DAYS_PER_PAGE;
+  let pickedDay = null;
   let catalog;
   let catalogError = false;
   let byId = new Map();
@@ -78,6 +80,23 @@ export function setupQuestLog(characters) {
   const retryCatalog = $('quest-catalog-retry');
   const selectedCharacter = () => characters[select.selectedIndex];
   let requestVersion = 0;
+  const renderHeatmap = setupQuestHeatmap($('quest-heatmap'), {
+    onCell: (character, day) => pickTimeline(character, day),
+    onDay: (day) => pickTimeline(null, day),
+    onCharacter: (character) => pickTimeline(character, null),
+  });
+
+  /** Shows one character or everyone, for one day or all of them. Choosing the same again clears it. */
+  function pickTimeline(character, day) {
+    const same = pickedDay === day && everyone.checked === !character && (!character || character === selectedCharacter());
+    everyone.checked = same || !character;
+    pickedDay = same ? null : day;
+    if (!everyone.checked && character !== selectedCharacter()) {
+      select.selectedIndex = characters.indexOf(character);
+      changeCharacter();
+    }
+    resetList();
+  }
 
   const log = () => characters[select.selectedIndex]?.questLog;
   for (const character of characters) {
@@ -104,6 +123,7 @@ export function setupQuestLog(characters) {
     $('quest-eligible-control').hidden = !all && view !== 'open';
     $('quest-partner-control').hidden = view !== 'party';
     $('quest-everyone-control').hidden = !timeline;
+    if (!timeline) $('quest-heatmap').hidden = true;
     $('quest-group-control').hidden = timeline;
     eligibleOnly.disabled = !catalog;
     if (all && eligible) {
@@ -158,7 +178,7 @@ export function setupQuestLog(characters) {
       : view === 'open' ? 'Catalog quests with no completion recorded for this character. Some have eligibility requirements.'
       : view === 'next' ? `${plural(records.length, 'quest')} at a good level that ${nameOf(selectedCharacter())} can pick up now. Zones with the most quests come first.`
       : view === 'party' ? 'Quests at a good level for everyone named, that each of them can pick up now.'
-      : timeline ? 'Days are when a sync first saw a quest or level, up to six hours after it happened, in your local time.' : '';
+      : timeline ? 'Select a square for that day, a date for everyone, or a name for one character. Days are when a sync first saw a quest or level, up to six hours after it happened, in your local time.' : '';
 
     list.setAttribute('aria-label', {
       all: 'All quests', list: 'Completed quests', open: 'Incomplete quests', party: 'Shared quest suggestions', next: 'Recommended quests', timeline: 'Quest timeline',
@@ -237,9 +257,9 @@ export function setupQuestLog(characters) {
     if (partners.some(({ key }) => key === chosen)) partner.value = chosen;
   }
 
-  function timelineQuest(quest, showNames) {
+  function timelineQuest(quest, others) {
     const button = node('button', quest.name ?? `Quest #${quest.id}`, { type: 'button', className: 'timeline-quest' });
-    const detailText = [quest.zone, showNames ? quest.characters.map(nameOf).join(', ') : ''].filter(Boolean).join(' · ');
+    const detailText = [quest.zone, others].filter(Boolean).join(' · ');
     if (detailText) button.append(node('span', detailText, { className: 'sub' }));
     button.setAttribute('aria-pressed', String(selection === quest.id));
     button.addEventListener('click', () => show(quest.id, button));
@@ -247,30 +267,51 @@ export function setupQuestLog(characters) {
   }
 
   function renderTimeline(query) {
-    const shown = everyone.checked ? characters : [selectedCharacter()].filter(Boolean);
-    const { days, before } = questTimeline(shown, byId);
+    const matches = ({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
+      && [id, name, zone].some((value) => String(value ?? '').toLowerCase().includes(query));
+    const chosen = everyone.checked ? null : selectedCharacter();
+    renderHeatmap(activityGrid(characters, byId, matches), { character: chosen, day: pickedDay });
+
+    // Everyone's timeline is always read, so one character's day can say who did the same quest.
+    const { days, before } = questTimeline(characters, byId);
+    const own = (quests) => quests.filter((quest) => matches(quest) && (!chosen || quest.characters.includes(chosen)));
+    const who = (quest) => {
+      const others = quest.characters.filter((character) => character !== chosen).map(nameOf).join(', ');
+      return chosen && others ? `same day as ${others}` : others;
+    };
     const filtered = !!query || !!zoneFilter.value;
-    const matching = (quests) => quests.filter(({ id, name, zone }) => (!zoneFilter.value || zoneFilter.value === zone)
-      && [id, name, zone].some((value) => String(value ?? '').toLowerCase().includes(query)));
-    const visible = days.map((day) => ({ ...day, quests: matching(day.quests) }))
-      .filter(({ quests, levels }) => quests.length || (!filtered && levels.length));
+    const visible = days.filter(({ key }) => !pickedDay || key === pickedDay).map((day) => ({
+      ...day, quests: own(day.quests), levels: day.levels.filter(({ character }) => !chosen || character === chosen),
+    })).filter(({ quests, levels }) => quests.length || (!filtered && levels.length));
+
+    if (chosen || pickedDay) {
+      const reset = node('button', 'Show everyone, all days', { type: 'button' });
+      reset.addEventListener('click', () => {
+        everyone.checked = true;
+        pickedDay = null;
+        resetList();
+      });
+      const bar = node('div', '', { className: 'timeline-selection' });
+      bar.append(node('strong', chosen ? nameOf(chosen) : 'Everyone'), reset);
+      list.append(bar);
+    }
     for (const { date, quests, levels } of visible.slice(0, shownDays)) {
       const section = node('section', '', { className: 'timeline-day' });
       section.append(node('h4', date.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })));
       for (const { character, to } of levels) {
-        section.append(node('p', `${everyone.checked ? `${nameOf(character)} reached` : 'Reached'} level ${to}`, { className: 'timeline-level' }));
+        section.append(node('p', `${chosen ? 'Reached' : `${nameOf(character)} reached`} level ${to}`, { className: 'timeline-level' }));
       }
       if (quests.length) {
         const zones = new Map();
         for (const { zone } of quests) if (zone) zones.set(zone, (zones.get(zone) ?? 0) + 1);
         const busiest = [...zones].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([zone, count]) => `${zone} ${count}`);
         section.append(node('p', [plural(quests.length, 'quest'), ...busiest].join(' · '), { className: 'muted' }),
-          ...quests.map((quest) => timelineQuest(quest, everyone.checked)));
+          ...quests.map((quest) => timelineQuest(quest, who(quest))));
       }
       list.append(section);
     }
     if (visible.length > shownDays) {
-      const more = node('button', `Show ${Math.min(DAYS_PER_PAGE, visible.length - shownDays)} earlier days`, { type: 'button' });
+      const more = node('button', `Show ${plural(Math.min(DAYS_PER_PAGE, visible.length - shownDays), 'earlier day')}`, { type: 'button' });
       more.addEventListener('click', () => {
         const next = shownDays;
         shownDays += DAYS_PER_PAGE;
@@ -279,19 +320,20 @@ export function setupQuestLog(characters) {
       });
       list.append(more);
     }
-    const earlier = matching(before);
+    const earlier = pickedDay ? [] : own(before);
     if (earlier.length) {
       const details = node('details', '');
       details.append(node('summary', `${plural(earlier.length, 'quest')} completed before tracking began`));
       details.addEventListener('toggle', () => {
         if (details.open && details.childElementCount === 1) {
-          details.append(...earlier.map((quest) => timelineQuest(quest, everyone.checked)));
+          details.append(...earlier.map((quest) => timelineQuest(quest, chosen ? '' : who(quest))));
         }
       });
       list.append(details);
     }
     if (!visible.length && !earlier.length) {
-      list.append(node('p', filtered ? 'Nothing on the timeline matches these filters.' : 'Nothing tracked yet.'));
+      list.append(node('p', filtered ? 'Nothing on the timeline matches these filters.'
+        : pickedDay ? 'No quests finished that day.' : 'Nothing tracked yet.'));
     }
   }
 
@@ -410,12 +452,20 @@ export function setupQuestLog(characters) {
   zoneFilter.addEventListener('change', resetList);
   eligibleOnly.addEventListener('change', resetList);
   partner.addEventListener('change', resetList);
-  everyone.addEventListener('change', resetList);
-  select.addEventListener('change', () => {
+  everyone.addEventListener('change', () => {
+    pickedDay = null;
+    resetList();
+  });
+  function changeCharacter() {
     requestVersion++;
     selection = undefined;
     detail.replaceChildren(node('p', 'Select a quest or enter a quest ID.'));
     renderPartners();
+  }
+  select.addEventListener('change', () => {
+    changeCharacter();
+    everyone.checked = false;
+    pickedDay = null;
     resetList();
   });
   if (characters.length) renderPartners();

@@ -63,3 +63,36 @@ export function questTimeline(characters, byId = new Map()) {
     before: quests(before),
   };
 }
+
+/**
+ * One row per character and one cell per local day, from the first day quests were tracked to the
+ * latest sync. `matches` filters which quests count.
+ */
+export function activityGrid(characters, byId = new Map(), matches = () => true) {
+  const synced = characters.filter(({ questLog }) => questLog?.updatedAt);
+  const seen = synced.flatMap(({ questLog }) => (questLog.history ?? []).map(({ firstSeen }) => firstSeen)).filter(Boolean).sort();
+  if (!seen.length) return { days: [], rows: [] };
+  const end = dayKey(new Date(synced.map(({ questLog }) => questLog.updatedAt).sort().at(-1)));
+  const first = new Date(seen[0]);
+  const days = [];
+  for (let offset = 0; ; offset += 1) {
+    // Noon avoids skipping or repeating a day when the clocks change.
+    const date = new Date(first.getFullYear(), first.getMonth(), first.getDate() + offset, 12);
+    const key = dayKey(date);
+    if (key > end) break;
+    days.push({ key, date });
+  }
+  const rows = characters.map((character) => {
+    const active = new Map(questTimeline([character], byId).days.map((day) => [day.key, day]));
+    const since = character.questLog?.updatedAt && character.firstSeen ? dayKey(new Date(character.firstSeen)) : '\uffff';
+    return {
+      character,
+      cells: days.map(({ key, date }) => ({
+        key, date, tracked: key >= since,
+        quests: (active.get(key)?.quests ?? []).filter(matches),
+        level: active.get(key)?.levels[0]?.to ?? null,
+      })),
+    };
+  });
+  return { days, rows };
+}
