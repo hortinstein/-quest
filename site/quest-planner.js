@@ -89,7 +89,7 @@ function hasSkill(quest, profile) {
 }
 
 /** The quest is over for good: finished, replaced by a later step, or locked out by a choice. */
-function isClosed(quest, completed) {
+export function isClosed(quest, completed) {
   return completed.has(quest.id) || completed.has(quest.next) || completed.has(quest.breadcrumb)
     || completed.has(quest.until) || !!quest.exclusive?.some((id) => completed.has(id));
 }
