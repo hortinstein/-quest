@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T01:46:06.319Z",
+  "generatedAt": "2026-12-24T06:28:10.122Z",
   "characters": [
     {
       "key": "us|thè-demiurge",
       "firstSeen": "2026-11-10T00:57:24.989Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 0,
       "profile": {
         "name": "Thè Demiurge",
@@ -12,7 +12,7 @@
         "race": "Undead",
         "className": "Priest",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-23T04:13:28Z",
+        "lastUpdated": "2026-12-24T03:58:05Z",
         "professions": [
           {
             "name": "Tailoring",
@@ -40,7 +40,7 @@
             "max": 150
           }
         ],
-        "level": 35,
+        "level": 36,
         "itemLevel": null,
         "honorableKills": 8
       },
@@ -52,11 +52,11 @@
           "Fishing": 49,
           "First Aid": 80
         },
-        "levelsGained": 23,
+        "levelsGained": 24,
         "itemLevelGained": null,
         "honorableKillsGained": 8,
-        "daysTracked": 44.03,
-        "levelsPerDay": 0.52
+        "daysTracked": 44.23,
+        "levelsPerDay": 0.54
       },
       "snapshots": [
         {
@@ -506,6 +506,19 @@
             "Fishing": 53,
             "First Aid": 82
           }
+        },
+        {
+          "t": "2026-12-24T06:28:10.122Z",
+          "level": 36,
+          "itemLevel": null,
+          "honorableKills": 8,
+          "skills": {
+            "Tailoring": 139,
+            "Enchanting": 130,
+            "Cooking": 55,
+            "Fishing": 53,
+            "First Aid": 82
+          }
         }
       ],
       "person": "Alex",
@@ -516,7 +529,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -652,11 +665,21 @@
             "hd": "screenshots/thè-demiurge_us/20261221_thè-demiurge_LEVEL35_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-24T06:28:10.122Z",
+          "level": 36,
+          "path": "screenshots/thè-demiurge_us/20261224_thè-demiurge_LEVEL36_SD.png",
+          "variants": {
+            "sd": "screenshots/thè-demiurge_us/20261224_thè-demiurge_LEVEL36_SD.png",
+            "hd": "screenshots/thè-demiurge_us/20261224_thè-demiurge_LEVEL36_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 95314,
@@ -721,6 +744,14 @@
           {
             "id": 369,
             "name": "A New Plague"
+          },
+          {
+            "id": 629,
+            "name": "The Vile Reef"
+          },
+          {
+            "id": 189,
+            "name": "Bloodscalp Ears"
           },
           {
             "id": 374,
@@ -859,6 +890,10 @@
             "name": "Prison Break In"
           },
           {
+            "id": 568,
+            "name": "The Defense of Grom'gol"
+          },
+          {
             "id": 887,
             "name": "Southsea Freebooters"
           },
@@ -879,6 +914,10 @@
             "name": "Helcular's Revenge"
           },
           {
+            "id": 569,
+            "name": "The Defense of Grom'gol"
+          },
+          {
             "id": 902,
             "name": "Samophlange"
           },
@@ -893,6 +932,10 @@
           {
             "id": 962,
             "name": "Serpentbloom"
+          },
+          {
+            "id": 581,
+            "name": "Hunt for Yenniku"
           },
           {
             "id": 492,
@@ -921,6 +964,10 @@
           {
             "id": 819,
             "name": "Chen's Empty Keg"
+          },
+          {
+            "id": 570,
+            "name": "Mok'thardin's Enchantment"
           },
           {
             "id": 1196,
@@ -3953,6 +4000,36 @@
             "id": 97453,
             "name": "Weed Whacked",
             "firstSeen": "2026-12-23T06:30:12.864Z"
+          },
+          {
+            "id": 629,
+            "name": "The Vile Reef",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 189,
+            "name": "Bloodscalp Ears",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 568,
+            "name": "The Defense of Grom'gol",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 569,
+            "name": "The Defense of Grom'gol",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 581,
+            "name": "Hunt for Yenniku",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 570,
+            "name": "Mok'thardin's Enchantment",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
           }
         ]
       }
@@ -3960,7 +4037,7 @@
     {
       "key": "us|scout-zknivez",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 1,
       "profile": {
         "name": "Scout Zknivez",
@@ -4005,7 +4082,7 @@
         "levelsGained": 12,
         "itemLevelGained": 15,
         "honorableKillsGained": 0,
-        "daysTracked": 43.99,
+        "daysTracked": 44.19,
         "levelsPerDay": 0.27
       },
       "snapshots": [
@@ -4173,7 +4250,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -4223,7 +4300,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 821,
@@ -5943,7 +6020,7 @@
     {
       "key": "us|ravtar-bonejaw",
       "firstSeen": "2026-11-10T01:53:57.147Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 2,
       "profile": {
         "name": "Ravtar Bonejaw",
@@ -5988,7 +6065,7 @@
         "levelsGained": 0,
         "itemLevelGained": 0,
         "honorableKillsGained": 0,
-        "daysTracked": 43.99,
+        "daysTracked": 44.19,
         "levelsPerDay": 0
       },
       "snapshots": [
@@ -6019,7 +6096,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -6039,7 +6116,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 95314,
@@ -7093,7 +7170,7 @@
     {
       "key": "us|atlasian-nwen",
       "firstSeen": "2026-11-10T01:54:28.327Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 3,
       "profile": {
         "name": "Atlasian Nwen",
@@ -7101,7 +7178,7 @@
         "race": "Undead",
         "className": "Paladin",
         "ruleset": "PvP",
-        "lastUpdated": "2026-12-23T04:08:04Z",
+        "lastUpdated": "2026-12-24T03:35:44Z",
         "professions": [
           {
             "name": "Mining",
@@ -7129,7 +7206,7 @@
             "max": 75
           }
         ],
-        "level": 34,
+        "level": 35,
         "itemLevel": null,
         "honorableKills": 5
       },
@@ -7141,11 +7218,11 @@
           "Fishing": 0,
           "First Aid": 0
         },
-        "levelsGained": 22,
+        "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 5,
-        "daysTracked": 43.99,
-        "levelsPerDay": 0.5
+        "daysTracked": 44.19,
+        "levelsPerDay": 0.52
       },
       "snapshots": [
         {
@@ -7468,6 +7545,19 @@
             "Fishing": 1,
             "First Aid": 1
           }
+        },
+        {
+          "t": "2026-12-24T06:28:10.122Z",
+          "level": 35,
+          "itemLevel": null,
+          "honorableKills": 5,
+          "skills": {
+            "Mining": 64,
+            "Blacksmithing": 1,
+            "Cooking": 1,
+            "Fishing": 1,
+            "First Aid": 1
+          }
         }
       ],
       "person": "Alexis",
@@ -7478,7 +7568,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -7619,11 +7709,21 @@
             "hd": "screenshots/atlasian-nwen_us/20261221_atlasian-nwen_LEVEL34_HD.png"
           },
           "renderMode": "sd-hd"
+        },
+        {
+          "t": "2026-12-24T06:28:10.122Z",
+          "level": 35,
+          "path": "screenshots/atlasian-nwen_us/20261224_atlasian-nwen_LEVEL35_SD.png",
+          "variants": {
+            "sd": "screenshots/atlasian-nwen_us/20261224_atlasian-nwen_LEVEL35_SD.png",
+            "hd": "screenshots/atlasian-nwen_us/20261224_atlasian-nwen_LEVEL35_HD.png"
+          },
+          "renderMode": "sd-hd"
         }
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 95314,
@@ -7672,6 +7772,10 @@
           {
             "id": 369,
             "name": "A New Plague"
+          },
+          {
+            "id": 629,
+            "name": "The Vile Reef"
           },
           {
             "id": 374,
@@ -7794,6 +7898,10 @@
             "name": "Helcular's Revenge"
           },
           {
+            "id": 569,
+            "name": "The Defense of Grom'gol"
+          },
+          {
             "id": 902,
             "name": "Samophlange"
           },
@@ -7848,6 +7956,10 @@
           {
             "id": 819,
             "name": "Chen's Empty Keg"
+          },
+          {
+            "id": 570,
+            "name": "Mok'thardin's Enchantment"
           },
           {
             "id": 1196,
@@ -10164,6 +10276,21 @@
             "id": 97453,
             "name": "Weed Whacked",
             "firstSeen": "2026-12-23T06:30:12.864Z"
+          },
+          {
+            "id": 629,
+            "name": "The Vile Reef",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 569,
+            "name": "The Defense of Grom'gol",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
+          },
+          {
+            "id": 570,
+            "name": "Mok'thardin's Enchantment",
+            "firstSeen": "2026-12-24T06:28:10.122Z"
           }
         ]
       }
@@ -10171,7 +10298,7 @@
     {
       "key": "us|ignivomous-defenestrata",
       "firstSeen": "2026-11-10T23:12:20.397Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 4,
       "profile": {
         "name": "Ignivomous Defenestrata",
@@ -10222,7 +10349,7 @@
         "levelsGained": 23,
         "itemLevelGained": null,
         "honorableKillsGained": 976,
-        "daysTracked": 43.11,
+        "daysTracked": 43.3,
         "levelsPerDay": 0.53
       },
       "snapshots": [
@@ -10724,7 +10851,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -10844,7 +10971,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 365,
@@ -13866,7 +13993,7 @@
     {
       "key": "us|ravzar-goldhorn",
       "firstSeen": "2026-11-11T06:28:13.565Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 5,
       "profile": {
         "name": "Ravzar Goldhorn",
@@ -13911,7 +14038,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 37,
-        "daysTracked": 42.8,
+        "daysTracked": 43,
         "levelsPerDay": 0.33
       },
       "snapshots": [
@@ -14092,7 +14219,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T03:35:12.156Z",
@@ -14172,7 +14299,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 758,
@@ -16054,7 +16181,7 @@
     {
       "key": "us|holojack-natesdad",
       "firstSeen": "2026-11-12T22:59:23.163Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 6,
       "profile": {
         "name": "Holojack Natesdad",
@@ -16099,7 +16226,7 @@
         "levelsGained": 14,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 41.12,
+        "daysTracked": 41.31,
         "levelsPerDay": 0.34
       },
       "snapshots": [
@@ -16412,7 +16539,7 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "gearCaptures": [
         {
           "t": "2026-11-12T22:59:23.163Z",
@@ -16684,7 +16811,7 @@
       ],
       "captureError": null,
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 92833,
@@ -25192,7 +25319,7 @@
     {
       "key": "us|vivamus-defenestrata",
       "firstSeen": "2026-11-16T06:41:44.518Z",
-      "lastSeen": "2026-12-24T01:46:06.319Z",
+      "lastSeen": "2026-12-24T06:28:10.122Z",
       "slot": 7,
       "profile": {
         "name": "Vivamus Defenestrata",
@@ -25237,8 +25364,8 @@
         "levelsGained": 7,
         "itemLevelGained": null,
         "honorableKillsGained": 0,
-        "daysTracked": 37.79,
-        "levelsPerDay": 0.19
+        "daysTracked": 37.99,
+        "levelsPerDay": 0.18
       },
       "snapshots": [
         {
@@ -25538,9 +25665,9 @@
       "watched": true,
       "status": "ok",
       "message": null,
-      "lastChecked": "2026-12-24T01:46:06.319Z",
+      "lastChecked": "2026-12-24T06:28:10.122Z",
       "questLog": {
-        "updatedAt": "2026-12-24T01:46:06.319Z",
+        "updatedAt": "2026-12-24T06:28:10.122Z",
         "completed": [
           {
             "id": 3902,
