@@ -1,6 +1,5 @@
 import { el, questLink } from './dom.js';
-import { loadQuestCatalog } from './quest-catalog.js';
-import { isOfferedTo, pickupText, questReadiness } from './quest-planner.js';
+import { rewardProgress, setupRewardTable } from './reward-table.js';
 
 /**
  * Bags from quest rewards: item ID, name, slots, kind, and the quests that give it. Several quests
@@ -50,10 +49,7 @@ export const bagRewards = [
   [294110, 'Big Bauble Bag', 22, 'Bag', [99602]],
 ].map(([id, name, slots, kind, quests]) => ({ id, name, slots, kind, quests }));
 
-/**
- * One row per quest, biggest bag first, with each character's progress. `offered` is false when
- * none of the characters can ever take the quest.
- */
+/** One row per quest, biggest bag first, with each character's progress. */
 export function bagQuests(characters, byId) {
   const rows = new Map();
   for (const bag of bagRewards) {
@@ -63,91 +59,26 @@ export function bagQuests(characters, byId) {
     if (!rows.has(key)) rows.set(key, { quests, bags: [] });
     rows.get(key).bags.push(bag);
   }
-  return [...rows.values()].map(({ quests, bags }) => {
-    const progress = characters.map((character) => {
-      const available = quests.filter((quest) => character.profile && isOfferedTo(quest, character.profile));
-      if (!available.length) return { state: 'unavailable' };
-      if (!Array.isArray(character.questLog?.completed)) return { state: 'unknown', quest: available[0] };
-      const results = available.map((quest) => ({ quest, ...questReadiness(quest, character, byId) }));
-      return results.find(({ state }) => state === 'done') ?? results.find(({ state }) => state === 'ready') ?? results[0];
-    });
-    bags.sort((a, b) => b.slots - a.slots);
-    return {
-      bags, progress,
-      quest: progress.find(({ quest }) => quest)?.quest ?? quests[0],
-      offered: progress.some(({ state }) => state !== 'unavailable'),
-    };
-  }).sort((a, b) => b.bags[0].slots - a.bags[0].slots || a.quest.level - b.quest.level);
+  return [...rows.values()].map(({ quests, bags }) => ({
+    bags: bags.sort((a, b) => b.slots - a.slots),
+    ...rewardProgress(quests, characters, byId),
+  })).sort((a, b) => b.bags[0].slots - a.bags[0].slots || a.quest.level - b.quest.level);
 }
 
 const bagText = ({ slots, kind }) => `${slots} slots${kind === 'Bag' ? '' : ` · ${kind}`}`;
 
-function progressCell({ state, detail, steps, quest }, character, chainStart) {
-  const cell = el('td');
-  const first = steps?.length ? `${steps.length} quest${steps.length === 1 ? '' : 's'} first` : '';
-  const [text, more] = {
-    done: ['✓ Done'],
-    ready: ['Ready'],
-    level: [`Level ${detail}`, first],
-    prerequisite: [first || 'Earlier quest first'],
-    requirement: [detail === 'reputation' ? 'Needs reputation' : detail === 'special category' ? 'During the Faire' : `Needs ${detail}`,
-      character.profile.level < quest?.minLevel ? `Level ${quest.minLevel}` : ''],
-    closed: ['No longer offered'],
-    unknown: ['No sync'],
-  }[state] ?? ['—'];
-  if (state === 'unavailable') cell.setAttribute('aria-label', 'Not offered');
-  cell.dataset.progress = state === 'done' ? 'done' : state === 'ready' ? 'partial' : 'none';
-  cell.append(text);
-  if (more) cell.append(el('span', { textContent: more }));
-  // The quest column names the start of the chain, so only mention a later step.
-  if (steps?.length && steps[0].id !== chainStart?.id) cell.append(el('span', {}, 'Next: ', questLink(steps[0])));
-  return cell;
-}
-
-export async function setupBags(characters) {
-  const status = document.getElementById('bags-status');
-  const retry = document.getElementById('bags-retry');
-  const table = document.getElementById('bags-table');
-  const others = document.getElementById('bags-others');
-  retry.addEventListener('click', load);
-  document.getElementById('bags-head').append(...characters.map((character) => el('th', { scope: 'col' },
-    character.profile?.name ?? character.name,
-    el('span', { textContent: `${character.person}${character.profile?.level ? ` · level ${character.profile.level}` : ''}` }))));
-
-  async function load() {
-    retry.hidden = true;
-    status.textContent = 'Loading the quest catalog…';
-    let catalog;
-    try {
-      catalog = await loadQuestCatalog();
-    } catch {
-      status.textContent = 'Could not load the quest catalog.';
-      retry.hidden = false;
-      return;
-    }
-    const rows = bagQuests(characters, new Map(catalog.map((quest) => [quest.id, quest])));
-    const offered = rows.filter((row) => row.offered);
-    const ready = offered.filter(({ progress }) => progress.some(({ state }) => state === 'ready')).length;
-    status.textContent = `${offered.length} bag quests are open to these characters. ${ready} can be picked up now by at least one of them.`;
-    table.hidden = !offered.length;
-    document.getElementById('bags-rows').replaceChildren(...offered.map(({ bags, quest, progress }) => {
-      const where = quest.restricted === 'special category' ? 'Darkmoon Faire'
-        : quest.starts?.length || quest.items?.length ? pickupText(quest) : quest.zone;
-      const chain = progress.map(({ steps }) => steps ?? []).sort((a, b) => b.length - a.length)[0];
-      return el('tr', {},
-        el('th', { scope: 'row' }, ...bags.flatMap((bag) => [el('strong', { textContent: bag.name }), el('span', { textContent: bagText(bag) })])),
-        el('td', { className: 'bag-quest' }, questLink(quest),
-          el('span', { textContent: `Level ${quest.level}${quest.minLevel > 1 ? ` (from ${quest.minLevel})` : ''}` }),
-          ...(where ? [el('span', { textContent: where })] : []),
-          ...(chain?.length ? [el('span', { className: 'bag-chain' }, 'Chain starts with ', questLink(chain[0]),
-            chain[0].starts?.length || chain[0].items?.length ? `: ${pickupText(chain[0])}` : '')] : [])),
-        ...progress.map((result, index) => progressCell(result, characters[index], chain?.[0])));
-    }));
-    const rest = rows.filter((row) => !row.offered);
-    others.hidden = !rest.length;
-    others.replaceChildren(el('summary', { textContent: `${rest.length} more for another faction or class` }),
-      el('ul', {}, ...rest.map(({ bags, quest }) => el('li', {},
-        `${bags.map((bag) => `${bag.name} (${bagText(bag)})`).join(', ')}: `, questLink(quest), `, level ${quest.level}`))));
-  }
-  await load();
+export function setupBags(characters) {
+  return setupRewardTable('bags', characters, {
+    build: (byId) => bagQuests(characters, byId),
+    reward: ({ bags }) => bags.flatMap((bag) => [el('strong', { textContent: bag.name }), el('span', { textContent: bagText(bag) })]),
+    summary: (offered, ready) => `${offered.length} bag quests are open to these characters. ${ready} can be picked up now by at least one of them.`,
+    onRows(rows) {
+      const others = document.getElementById('bags-others');
+      const rest = rows.filter((row) => !row.offered);
+      others.hidden = !rest.length;
+      others.replaceChildren(el('summary', { textContent: `${rest.length} more for another faction or class` }),
+        el('ul', {}, ...rest.map(({ bags, quest }) => el('li', {},
+          `${bags.map((bag) => `${bag.name} (${bagText(bag)})`).join(', ')}: `, questLink(quest), `, level ${quest.level}`))));
+    },
+  });
 }

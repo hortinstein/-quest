@@ -849,20 +849,20 @@ button.quest-box:hover, button.quest-box:focus-visible, button.quest-box[aria-pr
   .legend .quest-box { width: 14px; height: 14px; }
 }
 
-/* Bag rewards */
-.bags-table th span, .bags-table td span { display: block; color: var(--ink-2); font-size: .8rem; font-weight: normal; }
-.bags-table thead th { white-space: normal; min-width: 104px; }
-.bags-table th, .bags-table td { vertical-align: top; }
-.bags-table tbody th { text-align: start; min-width: 150px; white-space: normal; }
-.bags-table tbody th span + strong { display: block; margin-top: 6px; }
-.bags-table td { text-align: center; white-space: normal; }
-.bags-table .bag-quest { text-align: start; min-width: 190px; }
-.bags-table .bag-chain { margin-top: 4px; }
-.bags-table tr > :first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); }
-#bags .table-scroll { margin-block: 8px 12px; }
+/* Quest reward tables: Worth doing and Bags */
+.reward-table th span, .reward-table td span { display: block; color: var(--ink-2); font-size: .8rem; font-weight: normal; }
+.reward-table thead th { white-space: normal; min-width: 104px; }
+.reward-table th, .reward-table td { vertical-align: top; }
+.reward-table tbody th { text-align: start; min-width: 150px; white-space: normal; }
+.reward-table tbody th span + strong { display: block; margin-top: 6px; }
+.reward-table td { text-align: center; white-space: normal; }
+.reward-table .reward-quest { text-align: start; min-width: 190px; }
+.reward-table .reward-chain { margin-top: 4px; }
+.reward-table tr > :first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); }
+#worth .table-scroll, #bags .table-scroll { margin-block: 8px 12px; }
 #bags-others { margin-top: 12px; }
 #bags-others li { margin-block: 4px; }
 @media (max-width: 640px) {
-  .bags-table tbody th { min-width: 96px; max-width: 96px; }
-  .bags-table .bag-quest { min-width: 150px; }
+  .reward-table tbody th { min-width: 96px; max-width: 96px; }
+  .reward-table .reward-quest { min-width: 150px; }
 }

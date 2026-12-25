@@ -92,6 +92,12 @@ pick up, grouped into as few zones as possible, then quests that need earlier qu
 finished, quests that start inside, and quests nobody can take yet. Ticks are stored
 in the browser.
 
+## Worth doing
+
+The Worth doing tab is a hand-picked list of quests whose reward keeps paying off, such as
+experience, travel speed or bag space, with each character's progress. Edit the list in
+`site/worth-doing.js`.
+
 ## Bags
 
 The Bags tab lists every quest known to reward a bag, quiver, ammo pouch or soul bag, with

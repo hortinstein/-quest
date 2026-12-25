@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
+import { worthDoing, worthDoingQuests } from '../site/worth-doing.js';
 import { bagQuests } from '../site/bags.js';
 import { completionMap } from '../site/completion-map.js';
 import { planDungeon } from '../site/dungeon-plan.js';
@@ -159,4 +160,13 @@ test('bag quests show each character their own version and hide none that apply'
     ['Deviate Hide Pack', 1486, true, ['done', 'ready']],
     ["Old Blanchy's Feed Pouch", 151, false, ['unavailable', 'unavailable']],
   ]);
+});
+
+test('worth doing lists quests by required level with each character\'s progress', () => {
+  const quests = [{ ...base, id: 2770, minLevel: 40 }, { ...base, id: 79976, minLevel: 14, allOf: [79975] }, { ...base, id: 79975, minLevel: 14 }];
+  const rows = worthDoingQuests([player('a', 20), player('b', 45, {}, [79975, 79976])], new Map(quests.map((quest) => [quest.id, quest])));
+  assert.deepEqual(rows.map(({ reward, progress }) => [reward, progress.map(({ state }) => state)]), [
+    ['Cozy Sleeping Bag', ['prerequisite', 'done']], ['Carrot on a Stick', ['level', 'ready']],
+  ]);
+  assert.equal(new Set(worthDoing.map(({ quest }) => quest)).size, worthDoing.length);
 });
