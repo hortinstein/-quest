@@ -7,7 +7,9 @@ import { isOfferedTo, pickupText, questReadiness } from './quest-planner.js';
  * on one line are versions of the same quest, for each faction or reputation level.
  *
  * Quests come from QuestieDB's item records, slots from the Forever client's ItemSparse table
- * (build 1.60.1.71619). The client table lacks Ban'ethil Quiver, so its slots come from Wowhead.
+ * (build 1.60.1.71619). QuestieDB has no quest for Hyjal Postal Satchel or Big Bauble Bag, so
+ * those come from published guides. The client table lacks Red Bag and Ban'ethil Quiver, so their
+ * slots come from Wowhead.
  */
 export const bagRewards = [
   [918, 'Deviate Hide Pack', 10, 'Bag', [1486]],
@@ -30,7 +32,9 @@ export const bagRewards = [
   [22244, 'Box of Souls', 16, 'Soul bag', [1795]],
   [22679, 'Supply Bag', 18, 'Bag', [9221, 9223, 9226, 9227]],
   [221498, 'Old Toolbox', 12, 'Bag', [79192]],
+  [226697, 'Red Bag', 16, 'Bag', [84146]],
   [256935, 'Simple Leather Satchel', 6, 'Bag', [92515]],
+  [260307, 'Hyjal Postal Satchel', 18, 'Bag', [93269]],
   [270017, 'Hunting Satchel', 10, 'Bag', [531]],
   [274926, 'Matriarch Quiver', 14, 'Quiver', [96109]],
   [276891, 'Spidersilk Pouch', 12, 'Bag', [96260]],
@@ -43,6 +47,7 @@ export const bagRewards = [
   [280088, 'Soft Saber Sack', 6, 'Bag', [87288]],
   [282286, "Shipwright's Satchel", 6, 'Reagent bag', [97926]],
   [286734, "Ban'ethil Quiver", 10, 'Quiver', [99053]],
+  [294110, 'Big Bauble Bag', 22, 'Bag', [99602]],
 ].map(([id, name, slots, kind, quests]) => ({ id, name, slots, kind, quests }));
 
 /**
