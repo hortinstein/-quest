@@ -1,3 +1,4 @@
+import { setupBags } from './bags.js';
 import { setupDungeons } from './dungeons.js';
 import { setupSleepingBag } from './sleeping-bag.js';
 import { setupWhereToQuest } from './where-to-quest.js';
@@ -523,7 +524,7 @@ function renderControls() {
 }
 
 function setupTabs() {
-  const tabs = [$('progress-tab'), $('leveling-tab'), $('quest-tab'), $('sleeping-bag-tab'), $('dungeons-tab')];
+  const tabs = [$('progress-tab'), $('leveling-tab'), $('quest-tab'), $('bags-tab'), $('sleeping-bag-tab'), $('dungeons-tab')];
   function select(tab) {
     for (const candidate of tabs) {
       const active = candidate === tab;
@@ -585,6 +586,7 @@ async function start() {
   const watched = state.characters.filter((character) => character.watched);
   setupWhereToQuest(watched);
   setupQuestLog(watched);
+  setupBags(watched);
   setupSleepingBag(watched);
   setupDungeons(watched);
 

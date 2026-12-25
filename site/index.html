@@ -21,6 +21,7 @@
       <button id="progress-tab" type="button" role="tab" aria-selected="true" aria-controls="progress">Progress</button>
       <button id="leveling-tab" type="button" role="tab" aria-selected="false" aria-controls="leveling" tabindex="-1">Where to quest</button>
       <button id="quest-tab" type="button" role="tab" aria-selected="false" aria-controls="quests" tabindex="-1">Quest log</button>
+      <button id="bags-tab" type="button" role="tab" aria-selected="false" aria-controls="bags" tabindex="-1">Bags</button>
       <button id="sleeping-bag-tab" type="button" role="tab" aria-selected="false" aria-controls="sleeping-bag" tabindex="-1">Sleeping bag</button>
       <button id="dungeons-tab" type="button" role="tab" aria-selected="false" aria-controls="dungeons" tabindex="-1">Dungeons</button>
     </div>
@@ -161,6 +162,19 @@
       </div>
       <p class="muted">Quest catalog from <a href="https://github.com/Questie/QuestieDB">QuestieDB</a>.
         Additional dialog from <a href="https://thewowdb.com/">TheWoWDB</a> when available.</p>
+    </section>
+    <section id="bags" class="card" role="tabpanel" aria-labelledby="bags-tab" hidden>
+      <h2>Bags from quests</h2>
+      <p id="bags-status" role="status" class="muted"></p>
+      <button id="bags-retry" type="button" hidden>Retry catalog</button>
+      <div class="table-scroll">
+        <table id="bags-table" class="bags-table" aria-label="Quests that reward bags, by character" hidden>
+          <thead><tr id="bags-head"><th scope="col">Bag</th><th scope="col">Quest</th></tr></thead>
+          <tbody id="bags-rows"></tbody>
+        </table>
+      </div>
+      <p class="muted">Some quests offer a choice of rewards, so a finished quest may not mean that character took the bag.</p>
+      <details id="bags-others" hidden></details>
     </section>
     <section id="sleeping-bag" class="card" role="tabpanel" aria-labelledby="sleeping-bag-tab" hidden>
       <h2>Cozy Sleeping Bag</h2>

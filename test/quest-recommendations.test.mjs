@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
+import { bagQuests } from '../site/bags.js';
 import { completionMap } from '../site/completion-map.js';
 import { planDungeon } from '../site/dungeon-plan.js';
 import { dungeonRanges, dungeonEntrances } from '../site/leveling-data.js';
@@ -142,4 +143,20 @@ test('completion map counts each finishable quest once, by region and zone', () 
   assert.deepEqual(barrens.map(({ quest, done, later }) => [quest.id, done.length, later.length]), [[1, 1, 0], [2, 1, 0], [4, 0, 1]]);
   const both = completionMap(quests, [a, b], byId).regions[0].zones[0].entries;
   assert.deepEqual(both.map(({ quest, done }) => [quest.id, done.length]), [[1, 2], [2, 1], [3, 1], [4, 0]]);
+});
+
+test('bag quests show each character their own version and hide none that apply', () => {
+  const alliance = 4294967373;
+  const horde = 8589934770;
+  const quests = [
+    { ...base, id: 2439, raceMask: alliance }, { ...base, id: 2440, raceMask: horde, minLevel: 40 },
+    { ...base, id: 1486 }, { ...base, id: 151, raceMask: alliance },
+  ];
+  const rows = bagQuests([player('a', 20, {}, [1486, 2439]), player('b', 45)], new Map(quests.map((quest) => [quest.id, quest])));
+  // The Alliance version is marked complete too, but does not count for a Horde character.
+  assert.deepEqual(rows.map(({ bags, quest, offered, progress }) => [bags[0].name, quest.id, offered, progress.map(({ state }) => state)]), [
+    ['Thawpelt Sack', 2440, true, ['level', 'ready']],
+    ['Deviate Hide Pack', 1486, true, ['done', 'ready']],
+    ["Old Blanchy's Feed Pouch", 151, false, ['unavailable', 'unavailable']],
+  ]);
 });
