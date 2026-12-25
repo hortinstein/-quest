@@ -92,6 +92,19 @@ pick up, grouped into as few zones as possible, then quests that need earlier qu
 finished, quests that start inside, and quests nobody can take yet. Ticks are stored
 in the browser.
 
+## Worth doing
+
+The Worth doing tab is a hand-picked list of quests whose reward keeps paying off, such as
+experience, travel speed or bag space, with each character's progress. Edit the list in
+`site/worth-doing.js`.
+
+## Bags
+
+The Bags tab lists every quest known to reward a bag, quiver, ammo pouch or soul bag, with
+its slots, pickup and each character's progress. The list is in `site/bags.js`: quests come
+from QuestieDB and slots from the Forever client's `ItemSparse` table, with gaps filled from
+Wowhead and published guides.
+
 ## Quest catalog
 
 The catalog is based on QuestieDB revision
